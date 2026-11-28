@@ -1,0 +1,76 @@
+{
+  "source_project_sha256": "4048cfc65ce59ea3a708d304bd8623257cd8e9bae62dd60a50b8a90cf3e6b67a",
+  "inputs_sha256": {
+    "PACK_INPUTS.json": "22fc0a8e63f0020e3db092882fd48830ee6b6489c6c26ad16e56dfbdafc0f631",
+    "STEADY_ASSUMPTIONS.json": "f5f011db494fae7f5616da28a0b5f126c1aad62c15ee8e7cf57ef6bd53466334"
+  },
+  "initial_SOC_percent": 16.0,
+  "floor_SOC_percent": 5.0,
+  "capacity_source": "exact saved project, not ANL discharge identification",
+  "prior_vehicle_assumptions": {
+    "test_mass_kg": 1757.6704,
+    "additional_mass_kg": 120,
+    "total_mass_kg": 1877.6704,
+    "eta_traction": 0.95,
+    "aux_kw": 0.4,
+    "usable_energy_kwh": 58.5,
+    "soc_energy_linear_approximation": true,
+    "grade_convention": "tan(theta)",
+    "roadload_unchanged_with_extra_mass": true,
+    "accel_rotating_mass_factor": 1.03,
+    "battery_current_limit_omitted": true,
+    "pack_mass_scaling_omitted": true
+  },
+  "generator": {
+    "net_DC_kW": 26.0,
+    "delay_s": 0.5,
+    "ramp_kW_s": 20.0
+  },
+  "checks": [
+    {
+      "speed_kmh": 100,
+      "grade_percent": 4.0,
+      "strategy": "S0",
+      "half_step_max_difference": 9.50297618373952e-11
+    },
+    {
+      "speed_kmh": 100,
+      "grade_percent": 4.0,
+      "strategy": "S2",
+      "half_step_max_difference": 1.695852347438631e-10
+    },
+    {
+      "speed_kmh": 120,
+      "grade_percent": 4.0,
+      "strategy": "S0",
+      "half_step_max_difference": 1.512686864657553e-09
+    },
+    {
+      "speed_kmh": 120,
+      "grade_percent": 4.0,
+      "strategy": "S2",
+      "half_step_max_difference": 3.587619090694716e-10
+    },
+    {
+      "speed_kmh": 120,
+      "grade_percent": 6.0,
+      "strategy": "S0",
+      "half_step_max_difference": 2.485323058465383e-09
+    },
+    {
+      "speed_kmh": 120,
+      "grade_percent": 6.0,
+      "strategy": "S2",
+      "half_step_max_difference": 8.198064449516096e-11
+    }
+  ],
+  "CRUISE_M_runs": 0,
+  "pending": [
+    "BMS/voltage/current constraints at low SOC",
+    "steady DC demand from actual vehicle",
+    "speed performance",
+    "grade and approach",
+    "thermal conditions",
+    "S1/S3/S4 control and hysteresis in the vehicle as required"
+  ]
+}
