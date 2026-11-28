@@ -1,3 +1,6 @@
+> **2026-11-28 최신 재개 지점**
+> 연구 방향은 지속 고부하의 주행성능 유지 경계와 발전 개입 전략 비교다. [배터리 근사 보완](checkpoints/EREV_SUSTAINED_BATTERY_SCREEN_20261128.md)을 완료했다. 다음 실제 실행은 066 30초 신호 확인이다. [컴퓨터 제어 연결 점검](checkpoints/EREV_DESKTOP_CONTROL_CHECK_20261128.md)에서 현재 Linux 제어 표면에 사용자 Windows CRUISE M 창이 없음을 확인했다. 사용자 PC 연결이 필요하다.
+
 > **2026-10-15 재개·원자료 게시 완료:** END9500 원본 CSV3개와 재개기록을 `cdb9301`로 게시하고 원격 파일해시를 대조했습니다. 기존 분석·공통후보·검증기준은 유지했습니다. 다음은 새 후보 **067 전체10122.190356초 실제CRUISE 실행**입니다. [최신 재개 기록](checkpoints/BOLT_SESSION_RESUME_20261015.md). 아래 과거의 원자료 게시 미완료 문구는 이번 배치에 한해 해소됐습니다.
 
 > **2026-10-15 END9500 진단 완료·공통 최종 후보 5건 준비:** 9500초 구간은 기존7기준을 충족했지만 모델이0.9673kWh 더 소비했고 끝점 전압은−10.57V 차이였습니다. 용량·OCV를 유지하고 구동측 유효 손실/공통저항을 보완한 동일모델 확인5건(067→060→058→059→066)을 준비했습니다. 새 후보는 실제CRUISE 실행 전입니다. 원자료 대용량Git 전송은 중단되어 미완료이며 원본 식별자/해시는 기록했습니다. [실행 안내](research/cruise_m_build_20261011/runs/unified_BEV_model_20261014/final_candidate_batch_20261015/START_HERE_KO.md) · [재개 기록](checkpoints/BOLT_BEV_FINAL_CANDIDATE_BATCH_20261015.json)
