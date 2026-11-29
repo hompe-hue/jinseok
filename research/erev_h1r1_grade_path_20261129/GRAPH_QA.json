@@ -1,0 +1,87 @@
+{
+  "graph_validation": "PASS",
+  "explicit_path_connections": {
+    "43198": [
+      {
+        "role1": null,
+        "port1": "Road inclination",
+        "role2": "Environment",
+        "port2": "Road inclination"
+      },
+      {
+        "role1": null,
+        "port1": "Road altitude",
+        "role2": "Environment",
+        "port2": "Road altitude"
+      }
+    ],
+    "70341": [
+      {
+        "role1": "Cycle Run",
+        "port1": "Road inclination",
+        "role2": "Vehicle",
+        "port2": "Road gradient"
+      },
+      {
+        "role1": "Cycle Run",
+        "port1": "Road inclination",
+        "role2": "BMS Monitor",
+        "port2": "Road Inclination Source"
+      },
+      {
+        "role1": "Vehicle",
+        "port1": "Road gradient Out",
+        "role2": "BMS Monitor",
+        "port2": "Road Gradient Actual"
+      },
+      {
+        "role1": "Vehicle",
+        "port1": "Resistance force - inclination",
+        "role2": "BMS Monitor",
+        "port2": "Inclination Resistance Force"
+      },
+      {
+        "role1": "Cycle Run",
+        "port1": "Road altitude",
+        "role2": "BMS Monitor",
+        "port2": "Road Altitude Source"
+      }
+    ],
+    "76296": [
+      {
+        "role1": "Cycle Run",
+        "port1": "Road inclination",
+        "role2": "Vehicle",
+        "port2": "Road gradient"
+      },
+      {
+        "role1": "Cycle Run",
+        "port1": "Road inclination",
+        "role2": "BMS Monitor",
+        "port2": "Road Inclination Source"
+      },
+      {
+        "role1": "Vehicle",
+        "port1": "Road gradient Out",
+        "role2": "BMS Monitor",
+        "port2": "Road Gradient Actual"
+      },
+      {
+        "role1": "Vehicle",
+        "port1": "Resistance force - inclination",
+        "role2": "BMS Monitor",
+        "port2": "Inclination Resistance Force"
+      },
+      {
+        "role1": "Cycle Run",
+        "port1": "Road altitude",
+        "role2": "BMS Monitor",
+        "port2": "Road Altitude Source"
+      }
+    ]
+  },
+  "BMS_input_channel_count": 22,
+  "BMS_input_stc_names_unique": true,
+  "ratio_to_percent_unit_groups_checked": true,
+  "runtime": "PENDING"
+}

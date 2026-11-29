@@ -1,0 +1,12 @@
+{
+  "unchanged_cruise_property_occurrences": 1454,
+  "changed_cruise_properties": [
+    {
+      "type": "cruise.props.vehicle.Settings",
+      "occurrence": 0,
+      "id": "39245"
+    }
+  ],
+  "C_function_physical_maps_profiles_and_solver_preserved_by_full_reversion_QA": true,
+  "runtime": "PENDING"
+}

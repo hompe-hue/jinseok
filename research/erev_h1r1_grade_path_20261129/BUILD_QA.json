@@ -1,0 +1,50 @@
+{
+  "source_sha256": "acb7bef451273d6907b61be11d5be84f88044c592b33a6384ddb82da198f5d6f",
+  "project_sha256": "65c7ad634cd8da0467697a6ea332ff56bee1268a967e8418dd428f4143ed1806",
+  "CRC_ids_references_and_full_structure_after_reversion": "PASS",
+  "vehicle_external_gradient_enabled": true,
+  "cycle_exposed_outputs": [
+    "Road inclination",
+    "Road altitude"
+  ],
+  "internal_exposure_connections_added": 2,
+  "active_and_template_System_connections_added": 10,
+  "monitor_channels_added": [
+    [
+      "Road Inclination Source",
+      "Cycle Run",
+      "Road inclination",
+      "dimensionless~percent"
+    ],
+    [
+      "Road Gradient Actual",
+      "Vehicle",
+      "Road gradient Out",
+      "dimensionless~percent"
+    ],
+    [
+      "Inclination Resistance Force",
+      "Vehicle",
+      "Resistance force - inclination",
+      "force~N"
+    ],
+    [
+      "Road Altitude Source",
+      "Cycle Run",
+      "Road altitude",
+      "length~m"
+    ]
+  ],
+  "source_and_vehicle_gradient_unit": "dimensionless~no",
+  "monitor_gradient_unit": "dimensionless~percent",
+  "gradient_value_rule": "0.04 ratio -> 4 percent display; no hard-coded new gradient function.",
+  "container_addition_counts": {
+    "43231": 4,
+    "43298": 2,
+    "68785": 8,
+    "71036": 5,
+    "76999": 5
+  },
+  "preserved": "120s speed/altitude profiles, 2ms solver/synchronization/output, all C functions/maps/physical parameters/SOC, auxiliary .4kW and generator OFF.",
+  "runtime": "PENDING_ACTUAL_AVL_LOAD_AND_RUN"
+}

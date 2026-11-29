@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/bbb74e4e14a9/outputs/erev_h1r1_grade_path_20261129/evaluate_h1r1.py", line 53, in <module>
+    a=p.parse_args();a.out.mkdir(parents=True,exist_ok=True);run(a.exports,a.out)
+                                                             ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/bbb74e4e14a9/outputs/erev_h1r1_grade_path_20261129/evaluate_h1r1.py", line 14, in run
+    if missing:raise ValueError('Missing four grade-path channels; choose H1R1 result: '+', '.join(sorted(missing)))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: Missing four grade-path channels; choose H1R1 result: Inclination Resistance Force, Road Altitude Source, Road Gradient Actual, Road Inclination Source
