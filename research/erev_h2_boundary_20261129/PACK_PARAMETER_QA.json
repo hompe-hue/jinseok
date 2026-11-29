@@ -1,0 +1,28 @@
+{
+  "saved_cell_curve_to_pack_checks": {
+    "51248": {
+      "kind": "IdleVoltage",
+      "scale_to_pack": 96.0,
+      "max_abs_difference_from_forecast_curve": 0.0
+    },
+    "51824": {
+      "kind": "IdleVoltage",
+      "scale_to_pack": 96.0,
+      "max_abs_difference_from_forecast_curve": 0.0
+    },
+    "51296": {
+      "kind": "OhmicResistanceDischarge",
+      "scale_to_pack": 32.0,
+      "max_abs_difference_from_forecast_curve": 0.0
+    },
+    "51872": {
+      "kind": "OhmicResistanceDischarge",
+      "scale_to_pack": 32.0,
+      "max_abs_difference_from_forecast_curve": 0.0
+    }
+  },
+  "actual_H1R1_coulomb_inferred_capacity_Ah": 180.00045758158905,
+  "forecast_capacity_Ah": 180.0,
+  "actual_H1R1_voltage_OCV_R_max_abs_error_V": 0.003411185811330597,
+  "scope": "Internal stored-model consistency at high SOC; no low-SOC real-car validation."
+}

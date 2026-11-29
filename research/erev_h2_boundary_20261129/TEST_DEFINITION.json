@@ -1,0 +1,38 @@
+{
+  "name": "H2_SOC16_Grade4_OFF",
+  "start_SOC_pct": 16.0,
+  "reference_SOC_pct": 5.0,
+  "end_time_s": 540,
+  "solver_step_s": 0.002,
+  "native_output_every_steps": 5,
+  "native_output_step_s": 0.01,
+  "expected_rows": 54001,
+  "target_speed_time_s": [
+    0,
+    50,
+    540
+  ],
+  "target_speed_kmh": [
+    0,
+    120,
+    120
+  ],
+  "altitude_distance_m": [
+    0,
+    2000,
+    20000
+  ],
+  "altitude_m": [
+    0,
+    0,
+    720
+  ],
+  "performance_assessment_start_s": 100.0,
+  "under_speed_threshold_kmh": 1.0,
+  "under_speed_persistence_s": 1.0,
+  "crossing_time_difference_tolerance_s": 15.0,
+  "SOC_RMSE_until_reference_tolerance_pp": 0.25,
+  "voltage_model_max_abs_residual_tolerance_V": 0.5,
+  "OCV_energy_closure_tolerance_kWh": 0.02,
+  "scope": "Internal saved-model reserve/energy/power consistency outside existing real-data SOC validation window. Not real-car low-SOC validation."
+}

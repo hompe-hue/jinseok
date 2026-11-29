@@ -1,0 +1,24 @@
+{
+  "evidence_class": "OFFLINE_SAVED_MODEL_FORECAST_NOT_ACTUAL_H2",
+  "initial_SOC_pct": 16.0,
+  "reference_SOC_pct": 5.0,
+  "actual_approach_source": "H1R1 actual observed total DC 0-120s at high SOC; low-SOC demand may differ.",
+  "constant_extension_DC_kW": 49.25052269465226,
+  "reference_crossing_time_s": 503.6486954647128,
+  "predicted_SOC2_time_s": 627.6715288367193,
+  "selected_end_time_s": 540,
+  "predicted_SOC_at_end_pct": 4.1244225021714165,
+  "floor_OCV_energy_kWh": 6.613507486426499,
+  "floor_terminal_energy_kWh": 6.384024201436358,
+  "floor_I2R_energy_kWh": 0.22948328498922319,
+  "energy_closure_error_kWh": -9.174883075502294e-13,
+  "half_max_step_crossing_difference_s": 7.878267638261605e-07,
+  "ignored_in_forecast": [
+    "BMS/voltage/current limiting",
+    "speed-controller/DC changes at low SOC",
+    "thermal dynamics",
+    "generator"
+  ],
+  "meaning": "SOC5% is a research reserve reference, not an imposed cutoff or a demonstrated physical speed-failure SOC.",
+  "actual_H2_status": "PENDING"
+}

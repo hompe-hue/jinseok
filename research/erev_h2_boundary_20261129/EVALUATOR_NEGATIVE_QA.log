@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/bbb74e4e14a9/outputs/erev_h2_boundary_20261129/evaluate_h2.py", line 109, in <module>
+    evaluate(a.exports,a.out,Path(__file__).resolve().parent)
+  File "/workspace/scratch/bbb74e4e14a9/outputs/erev_h2_boundary_20261129/evaluate_h2.py", line 30, in evaluate
+    assert abs(t[0])<1e-9 and abs(t[-1]-definition['end_time_s'])<=.01000001,'Requires complete H2 mission, not the prior H1R1 run'
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Requires complete H2 mission, not the prior H1R1 run

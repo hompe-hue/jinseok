@@ -1,0 +1,50 @@
+{
+  "source_sha256": "65c7ad634cd8da0467697a6ea332ff56bee1268a967e8418dd428f4143ed1806",
+  "project_sha256": "c45dd500068e79cefb41ec4ec60735663c759bd5a87c34e9bbec3870d479f806",
+  "CRC_reference_ID_and_full_reversion_structure_checks": "PASS",
+  "scalar_changes": {
+    "51245": [
+      "value",
+      "92.85225410468092",
+      "16.0"
+    ],
+    "51821": [
+      "value",
+      "92.85225410468092",
+      "16.0"
+    ],
+    "79183": [
+      "value",
+      "120.0",
+      "540.0"
+    ],
+    "79185": [
+      "output_after_every",
+      "1",
+      "5"
+    ]
+  },
+  "array_changes": {
+    "40669": [
+      0.0,
+      50.0,
+      540.0
+    ],
+    "42786": [
+      0.0,
+      2000.0,
+      20000.0
+    ],
+    "42791": [
+      0.0,
+      0.0,
+      720.0
+    ]
+  },
+  "profile_label": "H2_SOC16_Grade4_OFF",
+  "integration_step_s": 0.002,
+  "logging_step_s": 0.01,
+  "expected_rows": 54001,
+  "preserved": "Grade source/vehicle wiring and observers; all physical maps, parameters, mass, battery curves, C functions and generator OFF. No cutoff imposed at SOC5%.",
+  "runtime": "PENDING_ACTUAL_AVL_LOAD_AND_RUN"
+}
