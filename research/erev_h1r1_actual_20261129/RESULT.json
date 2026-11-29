@@ -1,0 +1,276 @@
+{
+  "status": "SCREEN_WINDOW_QUALITY_PASS",
+  "checks": {
+    "native_max_dt_2ms": true,
+    "generator_OFF_nine_channels": true,
+    "desired_speed_profile_matches": true,
+    "DC_balance_under_0p1_kW": true,
+    "wheel_storage_boundary_under_1e-8_kW": true,
+    "FL_Tomega_under_1e-5_W": true,
+    "FR_Tomega_under_1e-5_W": true,
+    "grade_power_uplift_sanity_within_10pct": true
+  },
+  "max_step_s": 0.0020000000000095497,
+  "max_DC_balance_residual_kW": 3.9271218206238245e-06,
+  "windows": {
+    "flat": {
+      "window_s": [
+        70.0,
+        80.0
+      ],
+      "rows": 5001,
+      "quality_checks": {
+        "speed_within_1kmh_at_least_95pct": true,
+        "speed_temporal_sd_at_most_0p25_kmh": true,
+        "abs_mean_accel_at_most_0p02_m_s2": true,
+        "prelimit_reconstruction_at_least_95pct": true,
+        "correct_distance_region": true
+      },
+      "quality_pass": true,
+      "statistics": {
+        "speed_kmh": {
+          "time_weighted_mean": 120.10771262124385,
+          "time_sample_mean": 120.10771463886694,
+          "time_sample_sd_ddof1": 0.0329753580497199,
+          "min": 120.060167344202,
+          "max": 120.17543816462668
+        },
+        "observed_total_DC_kW": {
+          "time_weighted_mean": 25.523262468475217,
+          "time_sample_mean": 25.523259762349063,
+          "time_sample_sd_ddof1": 0.04412403930784969,
+          "min": 25.43260103320671,
+          "max": 25.58685722991808
+        },
+        "battery_discharge_kW": {
+          "time_weighted_mean": 25.5232635751402,
+          "time_sample_mean": 25.52326086903423,
+          "time_sample_sd_ddof1": 0.04412370343838036,
+          "min": 25.432602827537487,
+          "max": 25.586857850900724
+        },
+        "motor_shaft_kW": {
+          "time_weighted_mean": 22.355006265418485,
+          "time_sample_mean": 22.355003519658858,
+          "time_sample_sd_ddof1": 0.04477464840226945,
+          "min": 22.263009649811632,
+          "max": 22.41953979327277
+        },
+        "front_wheel_input_kW": {
+          "time_weighted_mean": 22.357172239499857,
+          "time_sample_mean": 22.35716953443979,
+          "time_sample_sd_ddof1": 0.04411085800648577,
+          "min": 22.266539445935038,
+          "max": 22.42074902227044
+        },
+        "front_wheel_to_vehicle_kW": {
+          "time_weighted_mean": 22.360756627717407,
+          "time_sample_mean": 22.360753990009485,
+          "time_sample_sd_ddof1": 0.04301237649925018,
+          "min": 22.272380771435593,
+          "max": 22.422750129397638
+        },
+        "available_discharge_kW": {
+          "time_weighted_mean": 191.06248079699395,
+          "time_sample_mean": 191.06248079216195,
+          "time_sample_sd_ddof1": 0.023389199540311822,
+          "min": 191.02196066607937,
+          "max": 191.10295259790223
+        }
+      },
+      "verified_prelimit_DC_sample_mean_kW": 25.523291717311157,
+      "SOC_start_end_pct": [
+        92.06476187070572,
+        91.9644221074561
+      ],
+      "observed_DC_energy_kWh": 0.07089795130132005,
+      "distance_m": [
+        1496.5276095336112,
+        1830.1601445920837
+      ],
+      "mean_DC_minus_26kW": -0.47673753152478326
+    },
+    "grade4": {
+      "window_s": [
+        100.0,
+        120.0
+      ],
+      "rows": 10001,
+      "quality_checks": {
+        "speed_within_1kmh_at_least_95pct": true,
+        "speed_temporal_sd_at_most_0p25_kmh": true,
+        "abs_mean_accel_at_most_0p02_m_s2": true,
+        "prelimit_reconstruction_at_least_95pct": true,
+        "correct_distance_region": true
+      },
+      "quality_pass": true,
+      "statistics": {
+        "speed_kmh": {
+          "time_weighted_mean": 119.89301818168792,
+          "time_sample_mean": 119.89301445298278,
+          "time_sample_sd_ddof1": 0.06317686286833517,
+          "min": 119.74242756642082,
+          "max": 119.96902723723515
+        },
+        "observed_total_DC_kW": {
+          "time_weighted_mean": 49.25052269465226,
+          "time_sample_mean": 49.250526954858245,
+          "time_sample_sd_ddof1": 0.07239150278736195,
+          "min": 49.16335229150016,
+          "max": 49.422905737926904
+        },
+        "battery_discharge_kW": {
+          "time_weighted_mean": 49.25052135176773,
+          "time_sample_mean": 49.2505256119249,
+          "time_sample_sd_ddof1": 0.0723906984128138,
+          "min": 49.16335190820486,
+          "max": 49.4229024589883
+        },
+        "motor_shaft_kW": {
+          "time_weighted_mean": 45.587472770309724,
+          "time_sample_mean": 45.587477014403945,
+          "time_sample_sd_ddof1": 0.07210377084336926,
+          "min": 45.50065383520682,
+          "max": 45.75918207802159
+        },
+        "front_wheel_input_kW": {
+          "time_weighted_mean": 45.585348524470035,
+          "time_sample_mean": 45.585352694764914,
+          "time_sample_sd_ddof1": 0.07085066719779977,
+          "min": 45.50003818242592,
+          "max": 45.75407310468845
+        },
+        "front_wheel_to_vehicle_kW": {
+          "time_weighted_mean": 45.58183319073432,
+          "time_sample_mean": 45.58183723890147,
+          "time_sample_sd_ddof1": 0.06877695358366288,
+          "min": 45.49901936202868,
+          "max": 45.74561845881967
+        },
+        "available_discharge_kW": {
+          "time_weighted_mean": 190.59428690275078,
+          "time_sample_mean": 190.59428693903877,
+          "time_sample_sd_ddof1": 0.09002524261614328,
+          "min": 190.43871765626255,
+          "max": 190.750581981121
+        }
+      },
+      "verified_prelimit_DC_sample_mean_kW": 49.25049965871282,
+      "SOC_start_end_pct": [
+        91.62625364660218,
+        91.23385054909004
+      ],
+      "observed_DC_energy_kWh": 0.27361401497029036,
+      "distance_m": [
+        2494.600751743517,
+        3160.6730749761764
+      ],
+      "mean_DC_minus_26kW": 23.25052269465226
+    }
+  },
+  "measured_grade_wheel_uplift_kW": 23.221076563016915,
+  "reference_grade_addition_kW": 22.964113955692305,
+  "grade_uplift_relative_difference": 0.011189746219706177,
+  "scope": "Actual load-screen only; temporal SD is not repeated-trial uncertainty. No generator-ON fuel/SOC sustainability or low-SOC duration validation.",
+  "frozen_H1_status": "SCREEN_WINDOW_QUALITY_PASS",
+  "grade_path_checks": {
+    "flat_source_gradient_matches_expected_pct": true,
+    "flat_applied_gradient_matches_expected_pct": true,
+    "flat_source_to_vehicle_matches_pct": true,
+    "flat_altitude_table_observed_within_0p1m": true,
+    "flat_force_magnitude_matches_applied_grade": true,
+    "grade4_source_gradient_matches_expected_pct": true,
+    "grade4_applied_gradient_matches_expected_pct": true,
+    "grade4_source_to_vehicle_matches_pct": true,
+    "grade4_altitude_table_observed_within_0p1m": true,
+    "grade4_force_magnitude_matches_applied_grade": true
+  },
+  "grade_path_windows": {
+    "flat": {
+      "observed_checks": {
+        "source_gradient_matches_expected_pct": true,
+        "applied_gradient_matches_expected_pct": true,
+        "source_to_vehicle_matches_pct": true,
+        "altitude_table_observed_within_0p1m": true,
+        "force_magnitude_matches_applied_grade": true
+      },
+      "observed_statistics": {
+        "Road Inclination Source": {
+          "unit": "%",
+          "time_weighted_mean": 0.0,
+          "time_sample_sd_ddof1": 0.0,
+          "minimum": 0.0,
+          "maximum": 0.0
+        },
+        "Road Gradient Actual": {
+          "unit": "%",
+          "time_weighted_mean": 0.0,
+          "time_sample_sd_ddof1": 0.0,
+          "minimum": 0.0,
+          "maximum": 0.0
+        },
+        "Inclination Resistance Force": {
+          "unit": "N",
+          "time_weighted_mean": 0.0,
+          "time_sample_sd_ddof1": 0.0,
+          "minimum": -0.0,
+          "maximum": -0.0
+        },
+        "Road Altitude Source": {
+          "unit": "m",
+          "time_weighted_mean": 0.0,
+          "time_sample_sd_ddof1": 0.0,
+          "minimum": 0.0,
+          "maximum": 0.0
+        }
+      }
+    },
+    "grade4": {
+      "observed_checks": {
+        "source_gradient_matches_expected_pct": true,
+        "applied_gradient_matches_expected_pct": true,
+        "source_to_vehicle_matches_pct": true,
+        "altitude_table_observed_within_0p1m": true,
+        "force_magnitude_matches_applied_grade": true
+      },
+      "observed_statistics": {
+        "Road Inclination Source": {
+          "unit": "%",
+          "time_weighted_mean": 4.0000000805235905,
+          "time_sample_sd_ddof1": 3.4892271657825576e-08,
+          "minimum": 4.00000004674439,
+          "maximum": 4.000000188852937
+        },
+        "Road Gradient Actual": {
+          "unit": "%",
+          "time_weighted_mean": 4.0000000805235905,
+          "time_sample_sd_ddof1": 3.4892271657825576e-08,
+          "minimum": 4.00000004674439,
+          "maximum": 4.000000188852937
+        },
+        "Inclination Resistance Force": {
+          "unit": "N",
+          "time_weighted_mean": -688.9234325172617,
+          "time_sample_sd_ddof1": 5.999925772297621e-06,
+          "minimum": -688.9234511451127,
+          "maximum": -688.9234267087346
+        },
+        "Road Altitude Source": {
+          "unit": "m",
+          "time_weighted_mean": 33.10156377591255,
+          "time_sample_sd_ddof1": 7.6927583354282225,
+          "minimum": 19.7840300697406,
+          "maximum": 46.426922999047
+        }
+      }
+    }
+  },
+  "force_sign_scope": "Raw signed force retained. Magnitude checked against m*g*sin(atan(grade)); original positive wheel-uplift check independently verifies uphill work.",
+  "altitude_unit_normalization": {
+    "original_csv_unit": "km",
+    "evaluated_unit": "m",
+    "scale_factor": 1000.0,
+    "raw_CSV_changed": false,
+    "physical_tolerance_m_unchanged": 0.1
+  }
+}

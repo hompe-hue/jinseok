@@ -1,0 +1,56 @@
+{
+  "evidence_class": "OFFLINE_GEOMETRIC_AND_MAP_REFERENCE_ONLY_NOT_ACTUAL_RESULT",
+  "roadload_N_coeff_at_kmh": [
+    126.329494,
+    0.557775,
+    0.033456276
+  ],
+  "source_mass_fields_kg": {
+    "curb": 1625.0,
+    "gross": 1757.6704,
+    "absolute_additional_load": 132.6704,
+    "curb_plus_absolute_load": 1757.6704,
+    "further_EREV_mass_added": 0
+  },
+  "wheel_radius_m": 0.323,
+  "gear_ratio": 7.05,
+  "target_speed_kmh": 120,
+  "g_m_s2": 9.80665,
+  "altitude_table": {
+    "distance_m": [
+      0,
+      2000,
+      6000
+    ],
+    "altitude_m": [
+      0,
+      0,
+      160
+    ],
+    "post_break_dh_ds": 0.04
+  },
+  "grade_geometry_scope": "Reference tan(theta)=0.04. Altitude-table distance coordinate versus road-length convention must be checked in actual component outputs; sin-versus-tan changes grade by ~0.08% relatively.",
+  "flat_wheel_roadload_power_kW": 22.501095613333334,
+  "grade_wheel_power_addition_kW_geometric_reference": 22.964113955692305,
+  "grade_total_wheel_roadload_power_kW": 45.46520956902564,
+  "target_motor_rpm": 6947.63064271122,
+  "windows_s": {
+    "flat": [
+      70,
+      80
+    ],
+    "grade4": [
+      100,
+      120
+    ]
+  },
+  "runtime": "PENDING",
+  "criteria_predeclared": {
+    "speed_error_band_kmh": 1,
+    "fraction_in_band_min": 0.95,
+    "temporal_speed_sd_max_kmh": 0.25,
+    "abs_time_mean_accel_max_m_s2": 0.02,
+    "prelimit_verified_fraction_min": 0.95,
+    "grade_power_uplift_relative_sanity_tolerance": 0.1
+  }
+}

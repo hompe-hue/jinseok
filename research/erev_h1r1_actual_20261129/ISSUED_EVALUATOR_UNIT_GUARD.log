@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/bbb74e4e14a9/outputs/erev_h1r1_actual_20261129/evaluate_h1r1.py", line 53, in <module>
+    a=p.parse_args();a.out.mkdir(parents=True,exist_ok=True);run(a.exports,a.out)
+                                                             ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/bbb74e4e14a9/outputs/erev_h1r1_actual_20261129/evaluate_h1r1.py", line 15, in run
+    assert all(units[c].strip()==unit for c,unit in CHANNELS.items()),'Retain original observed units'
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Retain original observed units

@@ -1,0 +1,17 @@
+{
+  "flat": {
+    "mean_mechanical_residual_kW": -4.406398040937704e-05,
+    "max_abs_mechanical_residual_kW": 7.18342476985212e-05,
+    "mean_gravity_power_kW": 0.0
+  },
+  "grade4": {
+    "mean_mechanical_residual_kW": 3.898551707959932e-05,
+    "max_abs_mechanical_residual_kW": 9.378295067818954e-05,
+    "mean_gravity_power_kW": 22.943641561271242
+  },
+  "conditional_26kW_bus_arithmetic": {
+    "flat_26_minus_demand_kW": 0.47673753152478326,
+    "grade_demand_minus_26_kW": 23.25052269465226,
+    "scope": "Power arithmetic from an OFF run; not generator-ON SOC sustainability or fuel validation."
+  }
+}
