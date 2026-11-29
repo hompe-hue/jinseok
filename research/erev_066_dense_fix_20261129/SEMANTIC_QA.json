@@ -1,0 +1,17 @@
+{
+  "unchanged_cruise_property_occurrences": 1453,
+  "changed_cruise_property_occurrences": [
+    {
+      "type": "cruise.props.tasks.tasks_settings.SolverSettings",
+      "occurrence": 8,
+      "serializer_id": "79207"
+    },
+    {
+      "type": "cruise.props.tasks.tasks_settings.DomainSynchronization",
+      "occurrence": 1,
+      "serializer_id": "79174"
+    }
+  ],
+  "counts_and_types_unchanged": true,
+  "runtime": "PENDING"
+}

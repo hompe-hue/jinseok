@@ -1,0 +1,47 @@
+{
+  "source_sha256": "4048cfc65ce59ea3a708d304bd8623257cd8e9bae62dd60a50b8a90cf3e6b67a",
+  "corrected_project_sha256": "5761583ce9f5e3a11a8c026ef0783260056335c3131169e9a13c7eead20fb75f",
+  "archive_CRC": "PASS",
+  "backward_references_unique_ids": "PASS",
+  "full_structure_equal_after_reverting_exact_five_fields": true,
+  "changes": {
+    "79175": [
+      "value",
+      "0.01",
+      "0.002",
+      "global synchronization, seconds"
+    ],
+    "79208": [
+      "value",
+      "0.01",
+      "0.002",
+      "global fixed timestep, seconds"
+    ],
+    "79209": [
+      "value",
+      "0.01",
+      "0.002",
+      "global initial timestep, seconds"
+    ],
+    "79211": [
+      "value",
+      "10.0",
+      "2.0",
+      "global maximum timestep, milliseconds"
+    ],
+    "79207": [
+      "time_step_type",
+      "auto",
+      "fixed",
+      "global timestep selection"
+    ]
+  },
+  "output_every_steps": 1,
+  "end_time_s": 30,
+  "global_sync_s": 0.002,
+  "global_fixed_step_s": 0.002,
+  "unchanged": "All physical maps, initial SOC, speed trace, C functions, data bus wiring and domain-specific settings.",
+  "runtime_status": "PENDING_ACTUAL_AVL_LOAD_AND_RUN",
+  "expected_rows_if_native_2ms_inclusive": 15001,
+  "original_loop_warnings": "Not removed; no Signal Decoupling inserted."
+}

@@ -1,5 +1,5 @@
-> **2026-11-28 최신 재개 지점**
-> 연구 방향은 지속 고부하의 주행성능 유지 경계와 발전 개입 전략 비교다. [배터리 근사 보완](checkpoints/EREV_SUSTAINED_BATTERY_SCREEN_20261128.md)을 완료했다. 다음 실제 실행은 066 30초 신호 확인이다. [컴퓨터 제어 연결 점검](checkpoints/EREV_DESKTOP_CONTROL_CHECK_20261128.md)에서 현재 Linux 제어 표면에 사용자 Windows CRUISE M 창이 없음을 확인했다. 사용자 PC 연결이 필요하다.
+> **2026-11-29 최신 재개 지점**
+> [066 실제 30초 분석](checkpoints/EREV_066_ACTUAL_SIGNAL_GATE_20261129.md)에서 발전 OFF·DC 수지·FL/FR 휠 경계를 확인했다. Consumer Power Total은 보조부하 0.4 kW이며 총 DC 수요는 모터 DC와 합산한다. CSV는 10 ms여서 원래 ≤2 ms 기록 조건은 보류다. 원인이었던 전역 10 ms 설정을 수정한 [전역 2 ms PROJ·실행 안내](checkpoints/EREV_066_GLOBAL2MS_READY_20261129.md)를 준비했다. 다음은 해당 파일 30초 1회 또는 기존 Job의 원시 ≤2 ms 재내보내기이며, 이후 지속 고부하 경계식 검증과 S0–S4 비교로 이어간다. 실제 수정본 AVL 실행은 미완료다. [배터리 근사 보완](checkpoints/EREV_SUSTAINED_BATTERY_SCREEN_20261128.md)은 완료 상태로 보존한다. 아래 과거 배치의 다음 작업을 현재 재개 지점으로 사용하지 않는다.
 
 > **2026-10-15 재개·원자료 게시 완료:** END9500 원본 CSV3개와 재개기록을 `cdb9301`로 게시하고 원격 파일해시를 대조했습니다. 기존 분석·공통후보·검증기준은 유지했습니다. 다음은 새 후보 **067 전체10122.190356초 실제CRUISE 실행**입니다. [최신 재개 기록](checkpoints/BOLT_SESSION_RESUME_20261015.md). 아래 과거의 원자료 게시 미완료 문구는 이번 배치에 한해 해소됐습니다.
 
