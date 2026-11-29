@@ -1,0 +1,35 @@
+{
+  "method": "Exact matching of native exported timestamps rounded to 9 decimals; no interpolation. Descriptive two-discretization comparison, not convergence proof or trial repeatability.",
+  "n_10ms": 3001,
+  "n_2ms": 15001,
+  "comparisons": {
+    "actual_speed_kmh": {
+      "matched_native_times": 3001,
+      "max_abs_delta": 0.00541124722861,
+      "mean_delta": -2.968414852117551e-05
+    },
+    "total_observed_DC_kW": {
+      "matched_native_times": 3001,
+      "max_abs_delta": 0.053760592799999785,
+      "mean_delta": -0.0018540906150086578
+    },
+    "motor_shaft_kW": {
+      "matched_native_times": 3001,
+      "max_abs_delta": 0.0501984714999999,
+      "mean_delta": -0.0018010141006093848
+    },
+    "front_wheel_input_sum_kW": {
+      "matched_native_times": 3001,
+      "max_abs_delta": 0.04964788220000038,
+      "mean_delta": -0.0017813252263924396
+    },
+    "soc_pct": {
+      "matched_native_times": 3001,
+      "max_abs_delta": 2.875970000104644e-05,
+      "mean_delta": -6.166946017971516e-06
+    }
+  },
+  "battery_DC_energy_10ms_kWh": 0.03506499902825418,
+  "battery_DC_energy_2ms_kWh": 0.03504958666802264,
+  "energy_delta_pct_of_10ms": -0.04395368789009974
+}

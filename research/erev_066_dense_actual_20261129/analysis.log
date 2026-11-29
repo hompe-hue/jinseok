@@ -1,0 +1,23 @@
+{
+  "status": "SIGNAL_GATE_PASS",
+  "sample_count": 15001,
+  "dt_max_s": 0.0020000000000024443,
+  "peak_observed_total_DC_kW": 16.03065572298469,
+  "min_observed_power_margin_kW": 175.68418999425444,
+  "max_abs_DC_bus_residual_kW": 3.979171709134199e-06,
+  "SOC_start_end_pct": [
+    92.85225410468092,
+    92.80312524741258
+  ],
+  "energy_by_trapezoid_kWh": {
+    "battery_discharge_kW": 0.03504958666802264,
+    "motor_DC_kW": 0.0317162539641707,
+    "auxiliary_kW": 0.0033333333333333335,
+    "motor_shaft_kW": 0.027871633459642886,
+    "motor_loss_kW": 0.0038446205045278136,
+    "front_wheel_input_sum_kW": 0.027596926048333446,
+    "front_wheel_to_vehicle_sum_kW": 0.027142323190045836,
+    "front_wheel_rotation_storage_kW": 0.00045460285828760973,
+    "motor_to_wheel_port_difference_kW": 0.000274707411309441
+  }
+}
