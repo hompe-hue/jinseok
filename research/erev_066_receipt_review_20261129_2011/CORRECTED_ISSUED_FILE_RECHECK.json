@@ -1,0 +1,94 @@
+{
+  "issued_corrected_project_sha256": "5761583ce9f5e3a11a8c026ef0783260056335c3131169e9a13c7eead20fb75f",
+  "global_synchronization_s": 0.002,
+  "global_solver": {
+    "type": "cruise.props.tasks.tasks_settings.SolverSettings",
+    "fields": {
+      "solver_type": {
+        "tag": "compose",
+        "type": "cruise.props.tasks.tasks_settings.SolverType",
+        "items": [
+          "explicit"
+        ]
+      },
+      "time_step_type": {
+        "tag": "compose",
+        "type": "cruise.props.tasks.tasks_settings.TimeStepType",
+        "items": [
+          "fixed"
+        ]
+      },
+      "fixed_step_size": {
+        "type": "act.units.Amount",
+        "fields": {
+          "unit": {
+            "tag": "compose",
+            "type": "act.units.Unit",
+            "items": [
+              "time~s"
+            ]
+          },
+          "fixed_unit": false,
+          "value": 0.002
+        }
+      },
+      "initial_time_step": {
+        "type": "act.units.Amount",
+        "fields": {
+          "unit": {
+            "tag": "compose",
+            "type": "act.units.Unit",
+            "items": [
+              "time~s"
+            ]
+          },
+          "fixed_unit": false,
+          "value": 0.002
+        }
+      },
+      "min_time_step": {
+        "type": "act.units.Amount",
+        "fields": {
+          "unit": {
+            "tag": "compose",
+            "type": "act.units.Unit",
+            "items": [
+              "time~ms"
+            ]
+          },
+          "fixed_unit": false,
+          "value": null
+        }
+      },
+      "max_time_step": {
+        "type": "act.units.Amount",
+        "fields": {
+          "unit": {
+            "tag": "compose",
+            "type": "act.units.Unit",
+            "items": [
+              "time~ms"
+            ]
+          },
+          "fixed_unit": false,
+          "value": 2.0
+        }
+      },
+      "calculation_accuracy": {
+        "type": "cruise.props.tasks.tasks_settings.CalculationAccuracySelection",
+        "fields": {
+          "active": "normal",
+          "user_defined": 1e-05
+        }
+      },
+      "solver": {
+        "tag": "compose",
+        "type": "cruise.props.tasks.tasks_settings.Solver",
+        "items": [
+          "automatic"
+        ]
+      }
+    }
+  },
+  "identity_limit": "Issued file only; new log and CSV do not prove which saved project executed."
+}
