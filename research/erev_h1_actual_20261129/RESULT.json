@@ -1,0 +1,175 @@
+{
+  "status": "SCREEN_REVIEW_REQUIRED",
+  "checks": {
+    "native_max_dt_2ms": true,
+    "generator_OFF_nine_channels": true,
+    "desired_speed_profile_matches": true,
+    "DC_balance_under_0p1_kW": true,
+    "wheel_storage_boundary_under_1e-8_kW": true,
+    "FL_Tomega_under_1e-5_W": true,
+    "FR_Tomega_under_1e-5_W": true,
+    "grade_power_uplift_sanity_within_10pct": false
+  },
+  "max_step_s": 0.0020000000000095497,
+  "max_DC_balance_residual_kW": 3.9271218206238245e-06,
+  "windows": {
+    "flat": {
+      "window_s": [
+        70.0,
+        80.0
+      ],
+      "rows": 5001,
+      "quality_checks": {
+        "speed_within_1kmh_at_least_95pct": true,
+        "speed_temporal_sd_at_most_0p25_kmh": true,
+        "abs_mean_accel_at_most_0p02_m_s2": true,
+        "prelimit_reconstruction_at_least_95pct": true,
+        "correct_distance_region": true
+      },
+      "quality_pass": true,
+      "statistics": {
+        "speed_kmh": {
+          "time_weighted_mean": 120.10771262124385,
+          "time_sample_mean": 120.10771463886694,
+          "time_sample_sd_ddof1": 0.0329753580497199,
+          "min": 120.060167344202,
+          "max": 120.17543816462668
+        },
+        "observed_total_DC_kW": {
+          "time_weighted_mean": 25.523262468475217,
+          "time_sample_mean": 25.523259762349063,
+          "time_sample_sd_ddof1": 0.04412403930784969,
+          "min": 25.43260103320671,
+          "max": 25.58685722991808
+        },
+        "battery_discharge_kW": {
+          "time_weighted_mean": 25.5232635751402,
+          "time_sample_mean": 25.52326086903423,
+          "time_sample_sd_ddof1": 0.04412370343838036,
+          "min": 25.432602827537487,
+          "max": 25.586857850900724
+        },
+        "motor_shaft_kW": {
+          "time_weighted_mean": 22.355006265418485,
+          "time_sample_mean": 22.355003519658858,
+          "time_sample_sd_ddof1": 0.04477464840226945,
+          "min": 22.263009649811632,
+          "max": 22.41953979327277
+        },
+        "front_wheel_input_kW": {
+          "time_weighted_mean": 22.357172239499857,
+          "time_sample_mean": 22.35716953443979,
+          "time_sample_sd_ddof1": 0.04411085800648577,
+          "min": 22.266539445935038,
+          "max": 22.42074902227044
+        },
+        "front_wheel_to_vehicle_kW": {
+          "time_weighted_mean": 22.360756627717407,
+          "time_sample_mean": 22.360753990009485,
+          "time_sample_sd_ddof1": 0.04301237649925018,
+          "min": 22.272380771435593,
+          "max": 22.422750129397638
+        },
+        "available_discharge_kW": {
+          "time_weighted_mean": 191.06248079699395,
+          "time_sample_mean": 191.06248079216195,
+          "time_sample_sd_ddof1": 0.023389199540311822,
+          "min": 191.02196066607937,
+          "max": 191.10295259790223
+        }
+      },
+      "verified_prelimit_DC_sample_mean_kW": 25.523291717311157,
+      "SOC_start_end_pct": [
+        92.06476187070572,
+        91.9644221074561
+      ],
+      "observed_DC_energy_kWh": 0.07089795130132005,
+      "distance_m": [
+        1496.5276095336112,
+        1830.1601445920837
+      ],
+      "mean_DC_minus_26kW": -0.47673753152478326
+    },
+    "grade4": {
+      "window_s": [
+        100.0,
+        120.0
+      ],
+      "rows": 10001,
+      "quality_checks": {
+        "speed_within_1kmh_at_least_95pct": true,
+        "speed_temporal_sd_at_most_0p25_kmh": true,
+        "abs_mean_accel_at_most_0p02_m_s2": true,
+        "prelimit_reconstruction_at_least_95pct": true,
+        "correct_distance_region": true
+      },
+      "quality_pass": true,
+      "statistics": {
+        "speed_kmh": {
+          "time_weighted_mean": 120.0029184103837,
+          "time_sample_mean": 120.00291851408461,
+          "time_sample_sd_ddof1": 0.0017400553803080569,
+          "min": 120.0008327604912,
+          "max": 120.0070782863074
+        },
+        "observed_total_DC_kW": {
+          "time_weighted_mean": 25.66332624075285,
+          "time_sample_mean": 25.66332610231055,
+          "time_sample_sd_ddof1": 0.002322843562449891,
+          "min": 25.65777298798372,
+          "max": 25.66611037058659
+        },
+        "battery_discharge_kW": {
+          "time_weighted_mean": 25.663326271007104,
+          "time_sample_mean": 25.66332613256587,
+          "time_sample_sd_ddof1": 0.0023228255282018344,
+          "min": 25.65777306134427,
+          "max": 25.66611037922157
+        },
+        "motor_shaft_kW": {
+          "time_weighted_mean": 22.497142047521162,
+          "time_sample_mean": 22.497141907024073,
+          "time_sample_sd_ddof1": 0.0023573263369604473,
+          "min": 22.49150636182967,
+          "max": 22.499967510346387
+        },
+        "front_wheel_input_kW": {
+          "time_weighted_mean": 22.497200669570514,
+          "time_sample_mean": 22.497200531156647,
+          "time_sample_sd_ddof1": 0.0023223728341445213,
+          "min": 22.491648547460585,
+          "max": 22.49998423749046
+        },
+        "front_wheel_to_vehicle_kW": {
+          "time_weighted_mean": 22.49729768097282,
+          "time_sample_mean": 22.4972975460064,
+          "time_sample_sd_ddof1": 0.0022645296102884174,
+          "min": 22.49188384505926,
+          "max": 22.500011918605686
+        },
+        "available_discharge_kW": {
+          "time_weighted_mean": 190.7789668919264,
+          "time_sample_mean": 190.77896689770716,
+          "time_sample_sd_ddof1": 0.04665363840113069,
+          "min": 190.69823030003457,
+          "max": 190.85981911087083
+        }
+      },
+      "verified_prelimit_DC_sample_mean_kW": 25.663326966238238,
+      "SOC_start_end_pct": [
+        91.76274188366428,
+        91.56066984407826
+      ],
+      "observed_DC_energy_kWh": 0.14257403467084917,
+      "distance_m": [
+        2496.9646255380867,
+        3163.647505595815
+      ],
+      "mean_DC_minus_26kW": -0.3366737592471516
+    }
+  },
+  "measured_grade_wheel_uplift_kW": 0.13654105325541366,
+  "reference_grade_addition_kW": 22.964113955692305,
+  "grade_uplift_relative_difference": -0.9940541553870156,
+  "scope": "Actual load-screen only; temporal SD is not repeated-trial uncertainty. No generator-ON fuel/SOC sustainability or low-SOC duration validation."
+}

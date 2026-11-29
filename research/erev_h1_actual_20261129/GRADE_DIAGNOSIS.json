@@ -1,0 +1,13 @@
+{
+  "late_window_s": [
+    100,
+    120
+  ],
+  "residual_kW": {
+    "mean": -1.1917984263952912e-06,
+    "std": 7.106311597612016e-07,
+    "min": -2.890483174472838e-06,
+    "max": -1.8175256610332424e-07
+  },
+  "interpretation": "Late wheel-to-vehicle power is explained by saved flat roadload and inertia; no ~23 kW gravity contribution observed. This is an internal model diagnosis."
+}

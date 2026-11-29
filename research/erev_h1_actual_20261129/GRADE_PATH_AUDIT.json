@@ -1,0 +1,50 @@
+{
+  "issued_project_sha256": "acb7bef451273d6907b61be11d5be84f88044c592b33a6384ddb82da198f5d6f",
+  "vehicle_settings": {
+    "type": "cruise.props.vehicle.Settings",
+    "fields": {
+      "front_axle_load_limited": false,
+      "driving_resistance_input_options": {
+        "tag": "compose",
+        "type": "cruise.props.vehicle.DrivingResistanceInputOptionsConst",
+        "items": [
+          "standard"
+        ]
+      },
+      "lifting_effect_consideration": false,
+      "cornering": false,
+      "crosswind_influence": false,
+      "road_gradient_from_data_bus": false,
+      "pfa_activation": false,
+      "hitch_forces_from_data_bus": false,
+      "velocity_prescription": {
+        "tag": "compose",
+        "type": "cruise.props.vehicle.VelocityPrescriptionConst",
+        "items": [
+          "none"
+        ]
+      },
+      "acceleration_prescription": false
+    }
+  },
+  "cycle_run_exposed_ports": [
+    "Driver.Accelerator pedal",
+    "Driver.Brake pedal",
+    "Driver.Desired gear Out",
+    "Driver.Start switch Out",
+    "Environment.Distance",
+    "Driver.Current vehicle velocity",
+    "Driver.Desired gear",
+    "Air Density",
+    "Road friction coefficient",
+    "Ambient temperature",
+    "Desired velocity"
+  ],
+  "connections_to_Vehicle_Road_gradient": {
+    "70341": [],
+    "76296": []
+  },
+  "source_and_vehicle_gradient_unit": "dimensionless~no",
+  "force_output_unit": "force~N",
+  "conclusion": "Issued H1 lacks an explicit environment-inclination to external-vehicle-gradient path; actual exports show no grade gravitational work."
+}
