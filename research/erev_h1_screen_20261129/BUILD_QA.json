@@ -1,0 +1,66 @@
+{
+  "source_sha256": "5761583ce9f5e3a11a8c026ef0783260056335c3131169e9a13c7eead20fb75f",
+  "project_sha256": "acb7bef451273d6907b61be11d5be84f88044c592b33a6384ddb82da198f5d6f",
+  "CRC_unique_ID_backward_reference_and_full_reversion_structure_checks": "PASS",
+  "edits": {
+    "serialized_arrays": {
+      "40669": [
+        0.0,
+        50.0,
+        120.0
+      ],
+      "40674": [
+        0.0,
+        120.0,
+        120.0
+      ],
+      "40678": [
+        1,
+        1,
+        1
+      ],
+      "40682": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "40686": [
+        1,
+        1,
+        0
+      ],
+      "40690": [
+        0.0,
+        120.0,
+        120.0
+      ],
+      "40694": [
+        0.0,
+        120.0,
+        120.0
+      ],
+      "42786": [
+        0.0,
+        2000.0,
+        6000.0
+      ],
+      "42791": [
+        0.0,
+        0.0,
+        160.0
+      ]
+    },
+    "end_s": [
+      30,
+      120
+    ],
+    "profile_display_name": "H1_120_Flat_Grade4_OFF"
+  },
+  "active_cycle_environment_id": "42596",
+  "slope_mode_already_altitude_preserved": true,
+  "global_step_and_sync_s": 0.002,
+  "output_every_steps": 1,
+  "expected_native_rows": 60001,
+  "preserved": "C functions, battery SOC, physical maps/parameters, roadload, auxiliary load, wiring, generator OFF, all solver settings.",
+  "runtime": "PENDING_ACTUAL_CRUISE_M_LOAD_AND_RUN"
+}

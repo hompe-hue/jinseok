@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/bbb74e4e14a9/outputs/erev_h1_screen_20261129/evaluate_h1.py", line 106, in <module>
+    evaluate(a.exports,a.out,reference)
+  File "/workspace/scratch/bbb74e4e14a9/outputs/erev_h1_screen_20261129/evaluate_h1.py", line 30, in evaluate
+    assert abs(t[0])<1e-9 and abs(t[-1]-120)<.00200001,'Requires the full actual 0-120 second H1 run'
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Requires the full actual 0-120 second H1 run

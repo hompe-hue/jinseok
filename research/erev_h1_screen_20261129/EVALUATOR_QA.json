@@ -1,0 +1,6 @@
+{
+  "syntax_compilation": "PASS",
+  "actual_wrong_30second_source_rejected": true,
+  "reason": "Requires full actual H1 0-120 s; previous 066 gate data cannot be counted as H1 evidence.",
+  "positive_runtime_test": "PENDING_ACTUAL_H1_EXPORTS"
+}

@@ -1,0 +1,31 @@
+{
+  "unchanged_property_occurrences": 1450,
+  "changed": [
+    {
+      "type": "cruise.props.tasks.profile.VelocityProfileTime",
+      "occurrence": 0,
+      "id": "40662"
+    },
+    {
+      "type": "cruise.props.tasks.profile.General",
+      "occurrence": 0,
+      "id": "40699"
+    },
+    {
+      "type": "cruise.props.tasks.environment.Altitude",
+      "occurrence": 0,
+      "id": "42779"
+    },
+    {
+      "type": "cruise.props.tasks.tasks_settings.SimulationTime",
+      "occurrence": 1,
+      "id": "79180"
+    },
+    {
+      "type": "cruise.props.tasks.tasks_settings.EndTimeSelection",
+      "occurrence": 1,
+      "id": "79182"
+    }
+  ],
+  "runtime": "PENDING"
+}
