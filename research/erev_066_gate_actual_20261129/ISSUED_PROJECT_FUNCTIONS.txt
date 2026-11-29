@@ -1,0 +1,163 @@
+#define pwr_dis a[0]
+#define pwr_cha a[1]
+#define v a[2]
+#define i_batt a[3]
+#define i_gen a[4]
+#define i_cons_1 a[5]
+#define i_cons_2 a[6]
+#define i_cons_3 a[7]
+#define i_cons_4 a[8]
+#define i_cons_5 a[9]
+#define i_lim_mot y[0]
+#define i_lim_gen y[1]
+#define i_cons y[2]
+#define pwr_cons y[3]
+/* Warm static surrogate candidate. These are modelling assumptions, not OEM BMS values.
+   pwr_dis/pwr_cha ports convert their kW map outputs to W here.
+   Generator current is negative when delivering to the DC bus. */
+double den = max(1.0, v);
+double dis_cap = min(530.0, max(0.0, pwr_dis / den));
+double cha_cap = min(160.0, max(0.0, pwr_cha / den));
+i_cons = i_cons_1 + i_cons_2 + i_cons_3 + i_cons_4 + i_cons_5;
+pwr_cons = i_cons * v;
+/* Voltage bounds are already used in the SOC power maps.
+   Do not add a discontinuous voltage trip to this algebraic current loop. */
+i_lim_mot = max(0.0, dis_cap - i_gen - i_cons);
+/* Preserve the calibrated vehicle regen battery-power cap (40 kW).
+   Battery charge acceptance remains separate for future range-extender control.
+   Account for generator delivery so two sources cannot independently spend the charge budget. */
+i_lim_gen = max(0.0, min(40000.0 / den, cha_cap + i_gen) + i_cons);
+
+
+#define soc_actual_in    a[0]
+#define soc_re_on        a[1]
+#define soc_re_off       a[2]
+#define pwr_dis          a[3]
+#define pwr_margin       a[4]
+#define pwr_hysteresis   a[5]
+#define pwr_em_in        a[6]
+#define pwr_cons_in      a[7]
+#define v_actual         a[8]
+#define v_cruise         a[9]
+#define v_cruise_hyst    a[10]
+#define ice_n_des        a[11]
+#define ice_n_actual_in  a[12]
+#define ice_t_in         a[13]
+#define start_switch     a[14]
+
+#define soc_out             y[0]
+#define soc_actual_out      y[1]
+#define ice_switch          y[2]
+#define ice_n_out           y[3]
+#define ice_n_actual_out    y[4]
+#define ice_t_out           y[5]
+#define gen_switch          y[6]
+#define pwr_em_out          y[7]
+#define pwr_cons_out        y[8]
+#define pwr_tot             y[9]
+#define pwr_boost_on        y[10]
+#define operating_mode_out  y[11]
+
+/* Local variables. */
+double soc_max, operating_mode, pwr_boost_off;
+
+/* Operating modes. */
+double mode_eDrive = 0;
+double mode_charge = 1;
+double mode_power = 2;
+double mode_cruise = 3;
+
+/* Cruising velocity hysteresis thresholds. */
+double v_cruise_on = max(0, v_cruise + v_cruise_hyst);
+double v_cruise_off = max(0, v_cruise - v_cruise_hyst);
+
+/* Target SOC for power and cruise modes. */
+soc_max = soc_re_on + 0.8 * (soc_re_off - soc_re_on);
+
+/* Forward actual values. */
+soc_actual_out = soc_actual_in;
+ice_n_actual_out = ice_n_actual_in;
+pwr_em_out = pwr_em_in;
+pwr_cons_out = pwr_cons_in;
+pwr_tot = max(0, pwr_em_out + pwr_cons_out);
+soc_out = soc_actual_out;
+
+/* Power boost hysteresis thresholds. */
+pwr_boost_on = max(0, pwr_dis - pwr_margin);
+pwr_boost_off =
+    (1 - max(0.01, pwr_hysteresis)) * pwr_boost_on;
+
+/* Original EREV mode selection. */
+if (operating_mode_out == mode_eDrive)
+{
+    if (pwr_tot > pwr_boost_on)
+        operating_mode_out = mode_power;
+    else if (v_actual >= v_cruise_on)
+        operating_mode_out = mode_cruise;
+    else if (soc_actual_out < soc_re_on)
+        operating_mode_out = mode_charge;
+}
+else if (operating_mode_out == mode_power)
+{
+    if (v_actual >= v_cruise_on)
+        operating_mode_out = mode_cruise;
+    else if (pwr_tot < pwr_boost_off)
+        operating_mode_out = mode_eDrive;
+}
+else if (operating_mode_out == mode_cruise)
+{
+    if (v_actual <= v_cruise_off)
+    {
+        if (pwr_tot > pwr_boost_on)
+            operating_mode_out = mode_power;
+        else
+            operating_mode_out = mode_eDrive;
+    }
+}
+else if (operating_mode_out == mode_charge)
+{
+    if (pwr_tot > pwr_boost_on)
+        operating_mode_out = mode_power;
+    else if (v_actual >= v_cruise_on)
+        operating_mode_out = mode_cruise;
+    else if (soc_actual_out > soc_re_off)
+        operating_mode_out = mode_eDrive;
+}
+
+/* Initialization: electric drive. */
+if (realTime <= 0.0)
+{
+    operating_mode = mode_eDrive;
+    operating_mode_out = mode_eDrive;
+}
+
+/*
+BEV baseline: force electric-only mode at every evaluation.
+Remove the following assignment when restoring EREV operation.
+*/
+operating_mode_out = mode_eDrive;
+
+/* Range extender active. */
+if ((operating_mode_out == mode_charge) ||
+    (operating_mode_out == mode_power) ||
+    (operating_mode_out == mode_cruise))
+{
+    gen_switch = 1;
+    ice_switch = 2;
+    ice_n_out = ice_n_des;
+    ice_t_out = ice_t_in;
+
+    if ((operating_mode_out == mode_power) ||
+        (operating_mode_out == mode_cruise))
+    {
+        soc_out = soc_max;
+    }
+}
+/* Range extender off: retain the original speed-reference handling. */
+else
+{
+    gen_switch = 0;
+    ice_switch = 0;
+    ice_n_out = ice_n_actual_out;
+    ice_t_out = 0;
+}

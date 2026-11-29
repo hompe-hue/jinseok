@@ -1,0 +1,242 @@
+{
+  "issued_project_sha256": "4048cfc65ce59ea3a708d304bd8623257cd8e9bae62dd60a50b8a90cf3e6b67a",
+  "zip_CRC": "PASS",
+  "global_synchronization": {
+    "type": "cruise.props.tasks.tasks_settings.DomainSynchronization",
+    "fields": {
+      "synchronization_time": {
+        "type": "act.units.Amount",
+        "fields": {
+          "unit": {
+            "tag": "compose",
+            "type": "act.units.Unit",
+            "items": [
+              "time~s"
+            ]
+          },
+          "fixed_unit": false,
+          "value": 0.01
+        }
+      },
+      "synchronization_auto": false
+    }
+  },
+  "global_solver": {
+    "type": "cruise.props.tasks.tasks_settings.SolverSettings",
+    "fields": {
+      "solver_type": {
+        "tag": "compose",
+        "type": "cruise.props.tasks.tasks_settings.SolverType",
+        "items": [
+          "explicit"
+        ]
+      },
+      "time_step_type": {
+        "tag": "compose",
+        "type": "cruise.props.tasks.tasks_settings.TimeStepType",
+        "items": [
+          "auto"
+        ]
+      },
+      "fixed_step_size": {
+        "type": "act.units.Amount",
+        "fields": {
+          "unit": {
+            "tag": "compose",
+            "type": "act.units.Unit",
+            "items": [
+              "time~s"
+            ]
+          },
+          "fixed_unit": false,
+          "value": 0.01
+        }
+      },
+      "initial_time_step": {
+        "type": "act.units.Amount",
+        "fields": {
+          "unit": {
+            "tag": "compose",
+            "type": "act.units.Unit",
+            "items": [
+              "time~s"
+            ]
+          },
+          "fixed_unit": false,
+          "value": 0.01
+        }
+      },
+      "min_time_step": {
+        "type": "act.units.Amount",
+        "fields": {
+          "unit": {
+            "tag": "compose",
+            "type": "act.units.Unit",
+            "items": [
+              "time~ms"
+            ]
+          },
+          "fixed_unit": false,
+          "value": null
+        }
+      },
+      "max_time_step": {
+        "type": "act.units.Amount",
+        "fields": {
+          "unit": {
+            "tag": "compose",
+            "type": "act.units.Unit",
+            "items": [
+              "time~ms"
+            ]
+          },
+          "fixed_unit": false,
+          "value": 10.0
+        }
+      },
+      "calculation_accuracy": {
+        "type": "cruise.props.tasks.tasks_settings.CalculationAccuracySelection",
+        "fields": {
+          "active": "normal",
+          "user_defined": 1e-05
+        }
+      },
+      "solver": {
+        "tag": "compose",
+        "type": "cruise.props.tasks.tasks_settings.Solver",
+        "items": [
+          "automatic"
+        ]
+      }
+    }
+  },
+  "template_cooling_solver_id": "78964",
+  "template_cooling_solver": {
+    "type": "cruise.props.tasks.tasks_settings.SolverSettings",
+    "fields": {
+      "solver_type": {
+        "tag": "compose",
+        "type": "cruise.props.tasks.tasks_settings.SolverType",
+        "items": [
+          "explicit"
+        ]
+      },
+      "time_step_type": {
+        "tag": "compose",
+        "type": "cruise.props.tasks.tasks_settings.TimeStepType",
+        "items": [
+          "fixed"
+        ]
+      },
+      "fixed_step_size": {
+        "type": "act.units.Amount",
+        "fields": {
+          "unit": {
+            "tag": "compose",
+            "type": "act.units.Unit",
+            "items": [
+              "time~ms"
+            ]
+          },
+          "fixed_unit": false,
+          "value": 1.0
+        }
+      },
+      "initial_time_step": {
+        "type": "act.units.Amount",
+        "fields": {
+          "unit": {
+            "tag": "compose",
+            "type": "act.units.Unit",
+            "items": [
+              "time~ms"
+            ]
+          },
+          "fixed_unit": false,
+          "value": null
+        }
+      },
+      "min_time_step": {
+        "type": "act.units.Amount",
+        "fields": {
+          "unit": {
+            "tag": "compose",
+            "type": "act.units.Unit",
+            "items": [
+              "time~ms"
+            ]
+          },
+          "fixed_unit": false,
+          "value": null
+        }
+      },
+      "max_time_step": {
+        "type": "act.units.Amount",
+        "fields": {
+          "unit": {
+            "tag": "compose",
+            "type": "act.units.Unit",
+            "items": [
+              "time~ms"
+            ]
+          },
+          "fixed_unit": false,
+          "value": 10.0
+        }
+      },
+      "calculation_accuracy": {
+        "type": "cruise.props.tasks.tasks_settings.CalculationAccuracySelection",
+        "fields": {
+          "active": "normal",
+          "user_defined": 1e-05
+        }
+      },
+      "solver": {
+        "tag": "compose",
+        "type": "cruise.props.tasks.tasks_settings.Solver",
+        "items": [
+          "automatic"
+        ]
+      }
+    }
+  },
+  "output_settings": {
+    "type": "cruise.props.tasks.tasks_settings.OutputSettings",
+    "fields": {
+      "results_output": {
+        "tag": "compose",
+        "type": "cruise.props.tasks.tasks_settings.ResultsOutputConst",
+        "items": [
+          "all_elements"
+        ]
+      },
+      "output_detail_level": {
+        "tag": "compose",
+        "type": "cruise.props.tasks.tasks_settings.OutputDetailLevel",
+        "items": [
+          "standard"
+        ]
+      },
+      "output_after_every": 1,
+      "output_after_every_3d": 100,
+      "text_report": {
+        "tag": "compose",
+        "type": "cruise.props.tasks.tasks_settings.TextReportsOutputConst",
+        "items": [
+          "level_2"
+        ]
+      },
+      "solver_output": true,
+      "sankey_data": false,
+      "energy_flow_diagram": true,
+      "model_flow_diagram": true,
+      "disable_initial_values_in_results": false,
+      "collect_cpu_performance_data": {
+        "opaque_type": "ACT_DELEGATE",
+        "scope": "Excluded non-property/UI graph; not compared"
+      }
+    }
+  },
+  "max_abs_target_trace_vs_embedded_066_kmh": 5.10880227011512e-12,
+  "identity_limit": "Issued archive inspected; executed saved PROJ/EFM was not provided."
+}

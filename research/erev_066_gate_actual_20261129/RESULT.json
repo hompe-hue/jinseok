@@ -1,0 +1,86 @@
+{
+  "status": "PHYSICAL_SIGNAL_CHECKS_PASS_DENSE_GATE_PENDING",
+  "sample_count": 3001,
+  "time_interval_s": [
+    0.0,
+    30.0
+  ],
+  "dt_min_s": 0.00999999999999801,
+  "dt_max_s": 0.010000000000001563,
+  "strict_original_gate_checks": {
+    "full_window": true,
+    "native_at_most_2ms": false,
+    "generator_off": true,
+    "dc_balance_all_under_0p1_kW": true,
+    "map_residual_eligible_under_0p1_kW": true,
+    "motor_shaft_observed_under_0p1_kW": true,
+    "generator_off_all_nine_channels": true,
+    "consumer_signal_is_auxiliary_only_this_run": true,
+    "wheel_FL_Tomega_under_1e-5_W": true,
+    "wheel_FL_energy_boundary_under_1e-5_W": true,
+    "wheel_FR_Tomega_under_1e-5_W": true,
+    "wheel_FR_energy_boundary_under_1e-5_W": true,
+    "left_right_equal_export_values": true
+  },
+  "original_gate_metrics": {
+    "samples": 3001,
+    "end_s": 30.0,
+    "max_step_s": 0.010000000000001563,
+    "eligible": 1010,
+    "verified": 1010,
+    "max_dc_balance_residual_kW": 0.0010242613863498118,
+    "max_map_reconstruction_residual_kW": 7.105427357601002e-15,
+    "observed_charge_signal_min": 21.4069814422611,
+    "observed_charge_signal_max": 21.857174821009558
+  },
+  "consumer_power_semantics": "Auxiliary branch only: constant +0.4 kW. Add Motor DC Actual once.",
+  "observed_total_DC_formula": "Motor DC Actual + Consumer Power Total; compare with -BMS.Power only when generator OFF.",
+  "prelimit_request_scope": "Q1 in-map reconstruction only, positive speed/torque, unchanged drive load and original residual checks. Observed DC is not an unconstrained demand after limiting.",
+  "charge_available": {
+    "minimum_kW": 21.4069814422611,
+    "maximum_kW": 21.857174821009558,
+    "sign": "Positive acceptance capacity in this high-SOC run; charge limiting/regeneration not exercised."
+  },
+  "max_abs_DC_bus_residual_kW": 0.0010242613863498118,
+  "max_abs_motor_loss_balance_residual_kW": 6.661338147750939e-15,
+  "min_observed_power_margin_kW": 175.66387410782252,
+  "peak_observed_total_DC_kW": 16.05095403483813,
+  "wheel_checks": {
+    "FL": {
+      "max_abs_Tomega_residual_W": 2.7284841053187847e-12,
+      "max_abs_dynamic_plus_static_minus_kinetic_W": 1.9184653865522705e-12
+    },
+    "FR": {
+      "max_abs_Tomega_residual_W": 2.7284841053187847e-12,
+      "max_abs_dynamic_plus_static_minus_kinetic_W": 1.9184653865522705e-12
+    }
+  },
+  "wheel_boundary": "Dynamic power = positive mechanical wheel input; -Static power = positive output to vehicle; their difference is wheel rotational storage. Dynamic out power equals Static power within export numerical precision.",
+  "max_abs_front_pair_dynamic_minus_out_minus_storage_kW": 4.274358644806853e-15,
+  "max_motor_to_wheel_port_difference_kW": 0.1406899502209935,
+  "motor_to_wheel_difference_scope": "Aggregate intervening drivetrain effects and numerical timing; cannot allocate losses versus storage from these exports alone.",
+  "energy_by_trapezoid_kWh": {
+    "battery_discharge_kW": 0.03506499902825418,
+    "motor_DC_kW": 0.03173166267165145,
+    "auxiliary_kW": 0.0033333333333333335,
+    "motor_shaft_kW": 0.02788662620802977,
+    "motor_loss_kW": 0.0038450364636216853,
+    "front_wheel_input_sum_kW": 0.027611754895639475,
+    "front_wheel_to_vehicle_sum_kW": 0.02715688080368011,
+    "front_wheel_rotation_storage_kW": 0.0004548740919593717,
+    "motor_to_wheel_port_difference_kW": 0.00027487131239028827
+  },
+  "SOC_start_end_pct": [
+    92.85225410468092,
+    92.80315180768424
+  ],
+  "statistics_scope": "3001 time samples from ONE run, ddof=1 temporal SD. Not repeated experimental runs, not parameter uncertainty or confidence intervals.",
+  "identity_scope": "CSV time axes match; target profile and issued project inspected separately. No executed saved PROJ/EFM/hash in user exports; exact run identity remains unverified.",
+  "source_sha256": {
+    "BMS.csv": "137996aaf6dc5722dd2ca87df3fc8966e359b217403d00361984ed5ec0bf8c28",
+    "RangeExtender.csv": "c7f154bb9fe09645bfcc66459fd598530a73e3018526b984efd677817c78f7db",
+    "Vehicle.csv": "88233fec12800b20c9258cf72b3a0201fdef31f5da9993245690d260b947273a",
+    "Wheel_FL.csv": "809c8569e4a981053dd8269d663d5da5e1087bafd0bb86fa1ac8da961bde9bf1",
+    "Wheel_FR.csv": "ae7a1b996650e0d8f06fb9b3b7ba113bbbb4ca04a8beeb1dd0fd256022809ccc"
+  }
+}

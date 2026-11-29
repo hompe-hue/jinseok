@@ -1,0 +1,85 @@
+CRUISE M R2025.2.0 [x64]
+Copyright (C) 2025 AVL List GmbH
+https://www.avl.com
+Built on Oct 27 2025 12:17:17
+Git revision c27b16bbb7e3015c5f8f736d4fa2c5db155448c5
+
+Kernel input file: C:/CRUISEM/simulation/BEV_066_Driv~gnalGate_30s/REEV_MBE.Cycle_Run.ANL61905060/input/model.asix
+[message][simulation] Time used for 'Component reading': 0.55 seconds.
+[message][simulation] Time used for 'Equation system buildup': 0.00 seconds.
+[message][simulation] Simulation start time: Sun, 29.11.2026 19:16:23
+[message][simulation] Online monitoring active.
+[warning][Co-Simulation master - Solver 0(solver settings: Global)(Co-Simulation master)] The current component contains 2 loop(s).
+The details (port-name, component-name additional information):
+Loop contains:
+    (OUT_PORT_4, 'Range Extender Control/Mode Selector' channel name 'ICE Speed Actual Out')
+    (OUT_PORT_3, 'Range Extender Control/Mode Selector' channel name 'ICE Speed Target')
+    (OUT_VALUE, 'Range Extender Control/Speed Control' channel name 'Output value')
+    (OUT_PORT_1, 'Range Extender Control/Generator LS Output' channel name 'PID Out')
+    (OUT_PORT_3, 'Vehicle Current Analysis' channel name 'Consumer Power Total')
+    (OUT_PORT_6, 'Range Extender Control/Mode Selector' channel name 'Generator Switch')
+    (OUT_CURRENT, 'Range Extender/Generator' channel name 'Current')
+Loop contains:
+    (OUT_CURRENT, 'E-Motor' channel name 'Current')
+    (OUT_PORT_0, 'E-Motor Control/Control' channel name 'Load Signal Mod')
+    (OUT_PORT_1, 'E-Motor Control/Control' channel name 'Switch')
+Suggested solution: Add a Signal Decoupling component in the loop(s). Result may vary w.r.t. location of Signal decoupling. No general rule can be given here.
+[message][simulation] Time used for 'License checkout': 0.28 seconds.
+[warning][Wheel RR(Wheel)] Inport: Friction Coefficient at time = 0: value was too small (value = 0 none, new_value = min = 2.22507e-308 none, warning-number = 1)
+[warning][Wheel RL(Wheel)] Inport: Friction Coefficient at time = 0: value was too small (value = 0 none, new_value = min = 2.22507e-308 none, warning-number = 1)
+[warning][Wheel FR(Wheel)] Inport: Friction Coefficient at time = 0: value was too small (value = 0 none, new_value = min = 2.22507e-308 none, warning-number = 1)
+[warning][Wheel FL(Wheel)] Inport: Friction Coefficient at time = 0: value was too small (value = 0 none, new_value = min = 2.22507e-308 none, warning-number = 1)
+[message][Wheel RR(Wheel)] Inport: Friction Coefficient at time = 0: Value is valid again (value = 1 none, min-value = 2.22507e-308 none, max-value = inf none), warning-counter is reset for this constraint.
+[message][Wheel RL(Wheel)] Inport: Friction Coefficient at time = 0: Value is valid again (value = 1 none, min-value = 2.22507e-308 none, max-value = inf none), warning-counter is reset for this constraint.
+[message][Wheel FR(Wheel)] Inport: Friction Coefficient at time = 0: Value is valid again (value = 1 none, min-value = 2.22507e-308 none, max-value = inf none), warning-counter is reset for this constraint.
+[message][Wheel FL(Wheel)] Inport: Friction Coefficient at time = 0: Value is valid again (value = 1 none, min-value = 2.22507e-308 none, max-value = inf none), warning-counter is reset for this constraint.
+[message][simulation] Time used for 'Initialization': 0.57 seconds.
+[message][simulation] Simulation started.
+[message][simulation] Simulation ended.
+[message][simulation] Time used for 'Simulation': 0.69 seconds.
+[message][simulation] Real-time factor: 0.022885
+[message][simulation] Writing results (directory: C:/CRUISEM/simulation/BEV_066_Driv~gnalGate_30s/REEV_MBE.Cycle_Run.ANL61905060/results).
+[message][simulation] Writing curve results.
+[warning][Range Extender/Generator(Electric motor)] The MFD result port 'MFD Thermal' is undefined in the model. IMPRESS M may not display the Model Flow Diagram. Port is removed.
+[warning][Range Extender/Generator(Electric motor)] The MFD result port 'MFD Thermal' is undefined in the model. IMPRESS M may not display the Model Flow Diagram. Port is removed.
+NOTE: Further occurrences of this warning will be omitted.
+[warning][Vehicle(Vehicle)] The MFD result port 'MFD Thermal' is undefined in the model. IMPRESS M may not display the Model Flow Diagram. Port is removed.
+[warning][Vehicle(Vehicle)] The MFD result port 'MFD Thermal' is undefined in the model. IMPRESS M may not display the Model Flow Diagram. Port is removed.
+NOTE: Further occurrences of this warning will be omitted.
+[warning][Brake FL(Brake)] The MFD result port 'MFD Thermal' is undefined in the model. IMPRESS M may not display the Model Flow Diagram. Port is removed.
+[warning][Brake FL(Brake)] The MFD result port 'MFD Thermal' is undefined in the model. IMPRESS M may not display the Model Flow Diagram. Port is removed.
+NOTE: Further occurrences of this warning will be omitted.
+[warning][Brake FR(Brake)] The MFD result port 'MFD Thermal' is undefined in the model. IMPRESS M may not display the Model Flow Diagram. Port is removed.
+[warning][Brake FR(Brake)] The MFD result port 'MFD Thermal' is undefined in the model. IMPRESS M may not display the Model Flow Diagram. Port is removed.
+NOTE: Further occurrences of this warning will be omitted.
+[warning][Final Drive(Single ratio transmission)] The MFD result port 'MFD Thermal' is undefined in the model. IMPRESS M may not display the Model Flow Diagram. Port is removed.
+[warning][Final Drive(Single ratio transmission)] The MFD result port 'MFD Thermal' is undefined in the model. IMPRESS M may not display the Model Flow Diagram. Port is removed.
+NOTE: Further occurrences of this warning will be omitted.
+[warning][Wheel FL(Wheel)] The MFD result port 'MFD Thermal' is undefined in the model. IMPRESS M may not display the Model Flow Diagram. Port is removed.
+[warning][Wheel FL(Wheel)] The MFD result port 'MFD Thermal' is undefined in the model. IMPRESS M may not display the Model Flow Diagram. Port is removed.
+NOTE: Further occurrences of this warning will be omitted.
+[warning][Wheel FR(Wheel)] The MFD result port 'MFD Thermal' is undefined in the model. IMPRESS M may not display the Model Flow Diagram. Port is removed.
+[warning][Wheel FR(Wheel)] The MFD result port 'MFD Thermal' is undefined in the model. IMPRESS M may not display the Model Flow Diagram. Port is removed.
+NOTE: Further occurrences of this warning will be omitted.
+[warning][Brake RL(Brake)] The MFD result port 'MFD Thermal' is undefined in the model. IMPRESS M may not display the Model Flow Diagram. Port is removed.
+[warning][Brake RL(Brake)] The MFD result port 'MFD Thermal' is undefined in the model. IMPRESS M may not display the Model Flow Diagram. Port is removed.
+NOTE: Further occurrences of this warning will be omitted.
+[warning][Brake RR(Brake)] The MFD result port 'MFD Thermal' is undefined in the model. IMPRESS M may not display the Model Flow Diagram. Port is removed.
+[warning][Brake RR(Brake)] The MFD result port 'MFD Thermal' is undefined in the model. IMPRESS M may not display the Model Flow Diagram. Port is removed.
+NOTE: Further occurrences of this warning will be omitted.
+[warning][Wheel RL(Wheel)] The MFD result port 'MFD Thermal' is undefined in the model. IMPRESS M may not display the Model Flow Diagram. Port is removed.
+[warning][Wheel RL(Wheel)] The MFD result port 'MFD Thermal' is undefined in the model. IMPRESS M may not display the Model Flow Diagram. Port is removed.
+NOTE: Further occurrences of this warning will be omitted.
+[warning][Wheel RR(Wheel)] The MFD result port 'MFD Thermal' is undefined in the model. IMPRESS M may not display the Model Flow Diagram. Port is removed.
+[warning][Wheel RR(Wheel)] The MFD result port 'MFD Thermal' is undefined in the model. IMPRESS M may not display the Model Flow Diagram. Port is removed.
+NOTE: Further occurrences of this warning will be omitted.
+[message][simulation] Copying model snapshot: C:/CRUISEM/simulation/BEV_066_Driv~gnalGate_30s/REEV_MBE.Cycle_Run.ANL61905060/input/REEV_MBE.efm -> C:/CRUISEM/simulation/BEV_066_Driv~gnalGate_30s/REEV_MBE.Cycle_Run.ANL61905060/results/REEV_MBE.efm.
+[message][simulation] Curve result writing successful.
+[message][simulation] Writing series results.
+[message][simulation] Series result writing successful.
+[message][simulation] Generating text report (level: 2, filename: C:/CRUISEM/simulation/BEV_066_Driv~gnalGate_30s/REEV_MBE.Cycle_Run.ANL61905060/results/summary.xml).
+[message][simulation] Text report generation successful.
+[message][simulation] Result writing successful.
+[message][simulation] Time used for 'Result writing': 0.42 seconds.
+[message][simulation] Average real-time factor: 0.0368739
+[warning][simulation] 27 warning(s) occurred during simulation
