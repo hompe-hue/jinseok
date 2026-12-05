@@ -1,0 +1,18 @@
+{
+  "date_KST": "2026-12-05",
+  "archive_sha256": "04f5b3e7b4d9993190feed4080232ad392a26f9a5ab30d4c10ab7a25fd726c97",
+  "files": [
+    {
+      "name": "EREV_H3_26kW_Coupled_540s_20261205.zip",
+      "library_file_id": "libfile_6546dfbe20bc819187ddccf74b983ba4",
+      "file_id": "file_000000008dc881fdb29bb39841da76ce",
+      "version": 0
+    },
+    {
+      "name": "EREV_H3_26kW_Coupled_540s.proj",
+      "library_file_id": "libfile_446e50f864608191988f2892c70dc1a6",
+      "file_id": "file_00000000e55081fd97812fc215841f75",
+      "version": 0
+    }
+  ]
+}

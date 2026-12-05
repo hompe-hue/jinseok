@@ -1,0 +1,15 @@
+{
+  "scope": "Analytic waveform unit fixture only, not CRUISE result",
+  "reference_waveform": {
+    "source26kW_steady": true,
+    "source_profile_unshifted_RMSE_under0p1kW": true,
+    "source_OFF_before100_and_after536": true
+  },
+  "generator_OFF_negative_fixture": {
+    "source26kW_steady": false,
+    "source_profile_unshifted_RMSE_under0p1kW": false,
+    "source_OFF_before100_and_after536": true
+  },
+  "false_accept_generator_OFF": false,
+  "actual_AVL_results": null
+}

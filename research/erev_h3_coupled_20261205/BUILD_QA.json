@@ -1,0 +1,200 @@
+{
+  "status": "STATIC_GRAFT_PASS_RUNTIME_PENDING",
+  "H2_source_sha256": "c45dd500068e79cefb41ec4ec60735663c759bd5a87c34e9bbec3870d479f806",
+  "validated_request_source_project_sha256": "88a52de6fb54cdd655a9c04949deea79f8f3edbc1c6bb3715345f522b66cbb19",
+  "unchanged_FMU_sha256": "6cca9fd6f20595387df9924d27dfccc9540efa712409664667477002571d6294",
+  "output_project_sha256": "3f244acbe71ac50dd9ec721ed6ec245c19d63386f2f900dc2dfaba5df1462b62",
+  "external_dependency_mapping": {
+    "35577": "35081",
+    "35916": "35420",
+    "35714": "35218",
+    "35734": "35238",
+    "35770": "35274",
+    "35775": "35279",
+    "35777": "35281",
+    "35778": "35282",
+    "35779": "35283",
+    "35780": "35284",
+    "35782": "35286",
+    "35784": "35288",
+    "35785": "35289",
+    "35786": "35290",
+    "35787": "35291",
+    "35790": "35294",
+    "38008": "37512",
+    "57371": "56871",
+    "71082": "646",
+    "71464": "646"
+  },
+  "added_connections": [
+    [
+      "Electrical FMU 1",
+      "I_terminal_A",
+      "Vehicle Current Analysis",
+      "Generator Current"
+    ],
+    [
+      "Electrical FMU 1",
+      "P_terminal_W",
+      "BMS ECM",
+      "Generator Power"
+    ],
+    [
+      "HV Bus",
+      "Node",
+      "Electrical FMU 1",
+      "Plus"
+    ],
+    [
+      "Ground",
+      "Ground",
+      "Electrical FMU 1",
+      "Minus"
+    ],
+    [
+      "E-Motor",
+      "Electric power",
+      "Request Interface",
+      "Motor Power"
+    ],
+    [
+      "Power Consumer",
+      "Power loss",
+      "Request Interface",
+      "Consumer Power"
+    ],
+    [
+      "BMS ECM",
+      "Max. Power Charge",
+      "Request Interface",
+      "Charge Acceptance"
+    ],
+    [
+      "HV Battery",
+      "Voltage Out",
+      "Request Interface",
+      "Bus Voltage"
+    ],
+    [
+      "Request Interface",
+      "Request ON",
+      "Electrical FMU 1",
+      "request_on"
+    ],
+    [
+      "Request Interface",
+      "Load W",
+      "Electrical FMU 1",
+      "P_load_W"
+    ],
+    [
+      "Request Interface",
+      "Charge Available W",
+      "Electrical FMU 1",
+      "P_charge_available_W"
+    ],
+    [
+      "Request Interface",
+      "Protection OFF",
+      "Electrical FMU 1",
+      "protection_off"
+    ],
+    [
+      "Request Interface",
+      "Request ON",
+      "Generator Monitor",
+      "Request ON"
+    ],
+    [
+      "Request Interface",
+      "Load W",
+      "Generator Monitor",
+      "Load W"
+    ],
+    [
+      "Request Interface",
+      "Charge Available W",
+      "Generator Monitor",
+      "Charge Available W"
+    ],
+    [
+      "Electrical FMU 1",
+      "P_target_W",
+      "Generator Monitor",
+      "Target W"
+    ],
+    [
+      "Electrical FMU 1",
+      "P_generated_W",
+      "Generator Monitor",
+      "Generated W"
+    ],
+    [
+      "Electrical FMU 1",
+      "P_terminal_W",
+      "Generator Monitor",
+      "Terminal Power W"
+    ],
+    [
+      "Electrical FMU 1",
+      "I_terminal_A",
+      "Generator Monitor",
+      "Terminal Current A"
+    ],
+    [
+      "Electrical FMU 1",
+      "state",
+      "Generator Monitor",
+      "State"
+    ],
+    [
+      "Electrical FMU 1",
+      "start_count",
+      "Generator Monitor",
+      "Start Count"
+    ],
+    [
+      "Electrical FMU 1",
+      "on_elapsed_s",
+      "Generator Monitor",
+      "ON Elapsed s"
+    ],
+    [
+      "Electrical FMU 1",
+      "off_elapsed_s",
+      "Generator Monitor",
+      "OFF Elapsed s"
+    ],
+    [
+      "Electrical FMU 1",
+      "protection_active",
+      "Generator Monitor",
+      "Protection Active"
+    ],
+    [
+      "Electrical FMU 1",
+      "E_generated_J",
+      "Generator Monitor",
+      "Generated Energy J"
+    ]
+  ],
+  "rewired_aggregate_ids": [
+    "77372",
+    "78018"
+  ],
+  "full_semantic_reversion_check": "PASS",
+  "no_duplicate_dangling_or_forward_references": "PASS",
+  "added_three_roles_only": [
+    "Electrical FMU 1",
+    "Request Interface",
+    "Generator Monitor"
+  ],
+  "vehicle_physics_mission_road_path_all_original_code_and_solver": "PRESERVED",
+  "C_function": "only new donor request interface clock changed to100..535s",
+  "real_CRUISE_M_runs_this_build": 0,
+  "runtime": "PENDING_LOAD_CONVERGENCE_AND_EXPORTS",
+  "data_connection_direction_checks": 23,
+  "electrical_terminal_connections": 2,
+  "cached_FMU_experiment_end_s": 540,
+  "FMU_default_experiment_note": "Bundled XML default16s unchanged to preserve accepted FMU hash. It is a nonbinding default; explicit project end540 and offline FMI setup/step replay are verified separately."
+}

@@ -1,0 +1,7 @@
+{
+  "delivered_sources_reproduce_identical_PROJ": true,
+  "PROJ_sha256": "3f244acbe71ac50dd9ec721ed6ec245c19d63386f2f900dc2dfaba5df1462b62",
+  "original_H2_zero_generator_motor_current_limit_formula_max_error_A": 2.8421709430404007e-13,
+  "scope": "Reproducibility and existing signal meaning, not actual H3 validation",
+  "actual_H3_CRUISE_Jobs": 0
+}

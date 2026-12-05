@@ -1,0 +1,21 @@
+{
+  "status": "OFFLINE_LONG_REPLAY_PASS",
+  "checks": {
+    "complete_540s_without_FMI_error": true,
+    "one_start": true,
+    "steady26kW": true,
+    "off_before_request": true,
+    "off_after536s": true,
+    "terminal_sign": true,
+    "profile_RMSE_under100W": true,
+    "compiled_C_request_edges_load_sum_and_160A_charge_cap": true
+  },
+  "samples": 270001,
+  "FMI_step_s": 0.002,
+  "source_input": "Actual H2 voltage/load time histories linearly sampled at2ms, held across each communication step",
+  "scope": "Open-loop input replay and compiled interface only. Does not solve the vehicle/battery/DC bus; no CRUISE execution or physical performance/fuel claim.",
+  "CRUISE_jobs": 0,
+  "FMU_original_default_experiment_stop_s": 16,
+  "explicit_FMI_stop_s": 540,
+  "profile_RMSE_W": 3.6717068987552968
+}

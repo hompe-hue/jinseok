@@ -1,0 +1,33 @@
+{
+  "stage": "H3_vehicle_source_coupling_gate",
+  "initial_SOC_pct": 16,
+  "end_time_s": 540,
+  "integration_and_FMU_sync_s": 0.002,
+  "output_step_s": 0.01,
+  "expected_rows": 54001,
+  "request_on_s": 100,
+  "request_off_s": 535,
+  "startup_delay_s": 0.5,
+  "rise_kW_per_s": 20,
+  "fall_kW_per_s": 50,
+  "max_net_DC_kW": 26,
+  "minimum_on_s": 10,
+  "minimum_off_s": 5,
+  "steady_window_s": [
+    103,
+    534
+  ],
+  "expected_bus_balance_max_abs_kW": 0.1,
+  "steady_generation_tolerance_kW": 0.1,
+  "terminal_profile_RMSE_tolerance_kW": 0.1,
+  "steady_speed_error_tolerance_kmh": 1,
+  "original_H2_preserved": true,
+  "native_range_extender": "forced OFF",
+  "external_protection_request": 0,
+  "fuel": "not yet evaluated; later warm-map postprocessing only in supported domain",
+  "actual_runtime": "PENDING",
+  "count": "additional one coupling Job; core S0-S4 remaining15; no strategy comparison completed",
+  "frozen_before_actual_run": "2026-12-05",
+  "evaluation_reference": "evaluate_h3.py; thresholds in this script are fixed before actual H3 submission",
+  "scope": "One clock-requested coupled source run; not S0-S4 and not complete fuel/engine validation"
+}
