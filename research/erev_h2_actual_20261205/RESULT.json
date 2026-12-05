@@ -1,0 +1,51 @@
+{
+  "status": "RESERVE_BOUNDARY_MODEL_CHECK_PASS",
+  "checks": {
+    "native_logging_max_10ms": true,
+    "generator_OFF": true,
+    "target_profile": true,
+    "DC_balance_under_0p1_kW": true,
+    "wheel_storage_boundary_under_1e-8_kW": true,
+    "FL_Tomega_under_1e-5_W": true,
+    "FR_Tomega_under_1e-5_W": true,
+    "nonempty_uphill_window": true,
+    "grade_source_and_apply_4pct": true,
+    "source_to_vehicle_grade": true,
+    "altitude_path": true,
+    "grade_force_magnitude": true,
+    "saved_OCV_R_voltage_consistency": true,
+    "prelimit_qualification_before_reference": true,
+    "SOC5_reference_observed": true,
+    "SOC5_time_consistency": true,
+    "SOC_trajectory_consistency": true,
+    "no_persistent_speed_failure_before_SOC5": true,
+    "OCV_terminal_I2R_energy_closure": true
+  },
+  "samples": 54001,
+  "max_logging_step_s": 0.010000000000104592,
+  "SOC_start_end_pct": [
+    16.0,
+    4.150380392086968
+  ],
+  "SOC5_reference_crossing": {
+    "interpolated_time_s": 504.63321188982303,
+    "first_sample_time_s": 504.64,
+    "bracket_width_s": 0.009999999999990905
+  },
+  "offline_reference_time_s": 503.6486954647128,
+  "crossing_time_difference_s": 0.9845164251102574,
+  "SOC_trajectory_RMSE_pp": 0.011786298639993795,
+  "persistent_speed_failure_from_t100": null,
+  "speed_failure_before_SOC_reference": false,
+  "speed_event_censoring": "No persistent event observed through mission end",
+  "qualified_requested_DC_exceeds_available_count_before_reference": 0,
+  "max_voltage_model_residual_V": 0.004075203238755876,
+  "energy_until_last_native_SOC_ge_5": {
+    "OCV_draw_kWh": 6.613461945077082,
+    "terminal_kWh": 6.384426238121781,
+    "I2R_kWh": 0.22897991801496193,
+    "closure_error_kWh": -5.57889403394185e-05
+  },
+  "meaning": "SOC5% reserve reference, not a forced stop or proof of physical performance loss. Internal saved-model check outside real-data SOC validation range.",
+  "temporal_statistics_scope": "Any means/SD describe one time history, not independent repeat trials."
+}

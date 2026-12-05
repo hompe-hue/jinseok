@@ -1,0 +1,38 @@
+{
+  "date_KST": "2026-12-05",
+  "actual_job_count": 1,
+  "same_job_identity": "User submission and matching native time/channel data; no new Job Log or executed project supplied, so hash linkage remains unverified",
+  "replacement": "bms 4(1).csv replaces unreadable bms 4.csv; zero additional Jobs",
+  "files": [
+    {
+      "path": "inputs/BMS.csv",
+      "uploaded_name": "bms 4(1).csv",
+      "sha256": "aa6c1a0a62a250b8a346440226e7a3293ef456deafa1a7c5e8bc2ae39aaa228c",
+      "size_bytes": 21253290
+    },
+    {
+      "path": "inputs/Vehicle.csv",
+      "uploaded_name": "vehicle monitor in 4.csv",
+      "sha256": "a3f12047ebd0eb7a16ee510e3d1777e241299cfb8bf4a956dc15c1a778e8101c",
+      "size_bytes": 11072956
+    },
+    {
+      "path": "inputs/RangeExtender.csv",
+      "uploaded_name": "range extender 4.csv",
+      "sha256": "81d6db5a83e087efbaf8624125312a7a320688af9ecd145c0b424d1d5b621221",
+      "size_bytes": 5895468
+    },
+    {
+      "path": "inputs/Wheel_FL.csv",
+      "uploaded_name": "Wheel FL Mechanical 4.csv",
+      "sha256": "6ecb0395becb5da58ae9b69c783b72ab30ba65332d1642c35a6e3601c7b74534",
+      "size_bytes": 13224382
+    },
+    {
+      "path": "inputs/Wheel_FR.csv",
+      "uploaded_name": "Wheel FR Mechanical 4.csv",
+      "sha256": "f7adc03aa8a4126aaac7d7eb2df8506a7f0f998179a8dbd75d7b580bfaade376",
+      "size_bytes": 13224382
+    }
+  ]
+}
