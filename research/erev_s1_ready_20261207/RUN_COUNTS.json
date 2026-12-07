@@ -1,0 +1,10 @@
+{
+  "core_valid_cases": 2,
+  "core_total": 15,
+  "core_remaining": 13,
+  "next_actual": "EREV_Grade4_120_S1_720s.proj",
+  "next_end_s": 720,
+  "remaining_after_valid_S1": 12,
+  "S1_static_preflight_is_not_actual": true,
+  "conditional_sensitivity_extension": "not_activated"
+}

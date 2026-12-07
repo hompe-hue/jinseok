@@ -1,0 +1,94 @@
+{
+  "status": "S1_STATIC_READY_ACTUAL_PENDING",
+  "source_S0_project_sha256": "f39da0f922f5df4ff7bc960fe2d329b89cdbb052c46297a2aea26b6bd736ca7f",
+  "project_sha256": "337ca4039fd7866fca6c7b1758d867a5e5ec4536fb76a7b09723433bf4b4399c",
+  "FMU_sha256": "2190a29d3ce0d6f19843db5282f1ed7ffb6783b1f25182731b0446f8586cc625",
+  "hardware_and_mission_unchanged_semantic_reversion": "PASS",
+  "changes_only": [
+    "Request Interface ports and C body",
+    "Generator Monitor eight observation inputs",
+    "12 data bus observation/control wires"
+  ],
+  "input_count": 9,
+  "output_count": 15,
+  "Generator_monitor_channels": 24,
+  "inputs": [
+    [
+      "Drive Load Prelimit",
+      "E-Drive Control",
+      "E-Motor Load Signal",
+      "dimensionless~percent"
+    ],
+    [
+      "Motor Torque Maximum",
+      "E-Motor",
+      "Maximum torque motor",
+      "moment~Nm"
+    ],
+    [
+      "Motor Angular Speed",
+      "E-Motor",
+      "Speed",
+      "ang_vel~rad_s"
+    ],
+    [
+      "Vehicle Long Acceleration",
+      "Vehicle",
+      "Acceleration Out",
+      "acceleration~m_s2"
+    ]
+  ],
+  "new_observer_outputs": [
+    [
+      "SOC Request",
+      "dimensionless~no"
+    ],
+    [
+      "Power Request",
+      "dimensionless~no"
+    ],
+    [
+      "S1 Low Since s",
+      "time~s"
+    ],
+    [
+      "Prelimit Wheel Request W",
+      "power~W"
+    ],
+    [
+      "EMS Long Acceleration",
+      "acceleration~m_s2"
+    ],
+    [
+      "EMS Drive Load",
+      "dimensionless~percent"
+    ],
+    [
+      "EMS Motor Torque Max",
+      "moment~Nm"
+    ],
+    [
+      "EMS Motor Speed",
+      "ang_vel~rad_s"
+    ]
+  ],
+  "C_fixture_coverage": [
+    "initial_OFF",
+    "strict35kW_ON",
+    "strict30kW_OFF_boundary",
+    "continuous1s_release",
+    "independent_SOC6to8_latch",
+    "power_request_does_not_contaminate_SOC_latch"
+  ],
+  "C_parser_scope": "General GCC only; existing double/if/fabs/min/max syntax, no long/casts; actual AVL execution pending",
+  "guide": "Version2 guide pages13–14; ON35kW,OFF below30kW1s,SOC6/8 andFMUminON10/OFF5 preserved; no new threshold calibration",
+  "mapping": "Current torque request before E-Motor current limit, subtract current rotating kinetic power; net front wheel-to-vehicle boundary, not DC and not postlimit power",
+  "equivalent_rotating_inertia_kgm2": 0.11216699300839997,
+  "valid_mapping_domain": "forward straight no-slip traction, fixed radius0.323,ratio7.05,lossless/zero-inertia finaldrive,differential loss deactivated,front inertias1.75each,motor0.041748",
+  "offline_mapping_p99_error_kW": 0.011129201495517833,
+  "offline_mapping_max_error_kW": 0.19905078905662776,
+  "offline_first35kW_s": 33.68,
+  "offline_error_scope": "10ms recorded traces use finite-difference acceleration for audit; issued model uses live Vehicle Acceleration Out, no finite difference/no future data",
+  "count": "Still2of15 complete,13remaining; next S1 is one ofexisting15,not a separate pilot",
+  "actual_AVL": "NOT_RUN"
+}

@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "Python_syntax": "PASS",
+  "S1_power_contract_on_compiled_controller_FMI_offline_native10ms_outputs": {
+    "S1_power_latch_OFF1s_with_native_sampling_tolerance": true
+  },
+  "scope": "Only observer release/latch check tested on the independent compiled offline trace; no synthetic full-vehicle result submitted as an actual case",
+  "original_S0_S2_evaluator_sha256_unchanged": "c9c271c9662a7ef5e5a996a5c3e3eb53bfcf3e4d972e260b6a441917bb38cad7"
+}

@@ -1,0 +1,76 @@
+{
+  "frozen_before_actual_cases": "2026-12-07",
+  "mission": "existing120kmh4pct10min candidate",
+  "approach_s": [
+    0,
+    120
+  ],
+  "sustained_s": [
+    120,
+    720
+  ],
+  "physical_end_s": 720,
+  "target_time_s": [
+    0,
+    50,
+    720
+  ],
+  "target_kmh": [
+    0,
+    120,
+    120
+  ],
+  "initial_SOC_pct": 16,
+  "grade_pct": 4,
+  "road_flat_distance_m": 2000,
+  "road_profile_extension_m": 40000,
+  "source_net_max_kW": 26,
+  "strategies": {
+    "S0": [
+      6,
+      8
+    ],
+    "S2": [
+      15,
+      18
+    ],
+    "S1": [
+      6,
+      8
+    ]
+  },
+  "hysteresis_boundary_convention": "ON atSOC<=threshold,OFF atSOC>=threshold; initialOFF; retain request within band",
+  "SOC_input_sync_tolerance_pp": 0.001,
+  "sync_tolerance_basis": "530A/(36*180Ah)*(2ms+10ms)=0.0009815pp, rounded upward to0.001pp",
+  "native_output_step_s": 0.01,
+  "expected_rows": 72001,
+  "research_outcomes": {
+    "SOC5": "reserve violation below5, separately record crossing reference5",
+    "speed_failure": "target-actual>=2kmh for>=1s, from original research definition; different role from prior H3 1kmh settled validation",
+    "wheel_shortfall": "offline same-goal reference minus actual netwheel>1kW for>=0.1s; current steady mission only",
+    "DC_feasibility": "qualified prelimit requestedDC -availableBattery -physicalGen >1kW for>=0.1s; report coverage"
+  },
+  "source_input_reference": "Accepted H2 OFF load and R2 identical mechanical trajectory0..540; constant measured300..500s steady tail thereafter, used only offline not bycontrollers",
+  "no_forced_SOC5_stop": true,
+  "research_count": "two of existing15; valid execution can have failed mission goal",
+  "terminal_resource_rule": "report storage/SOC difference if endSOC differs by>0.1pp; no equal-resource fuel ranking until normalization",
+  "native_fuel_zero": "Not virtual-source fuel; full fuel comparison not enabled",
+  "S1_power_request": {
+    "ON_strictly_over_W": 35000,
+    "OFF_strictly_below_W": 30000,
+    "OFF_continuous_s": 1,
+    "minimum_source_ON_OFF_s": [
+      10,
+      5
+    ],
+    "observer_release_time_tolerance_s": 0.012,
+    "observer_release_tolerance_basis": "10ms export +2ms communication; hidden steps cannot be timed exactly from10ms exports",
+    "no_posthoc_threshold_selection": true,
+    "wheel_boundary": "Current-kinematic front net wheel-to-vehicle request from pre-current-limit torque minus current rotating inertia; straight forward no-slip M0 only",
+    "mapping_validation_max_kW": 0.25,
+    "mapping_validation_p99_kW": 0.025,
+    "mapping_tolerance_basis": "Frozen before S1 run; old S0 10ms finite-difference mapping max0.19905/p990.01113; allow native timing and derivative sampling; not real vehicle accuracy",
+    "signal_input_alignment": "within adjacent native BMS sample envelope plus1e-6 after0.02s",
+    "accel_velocity_integral_max_m_s": 0.05
+  }
+}

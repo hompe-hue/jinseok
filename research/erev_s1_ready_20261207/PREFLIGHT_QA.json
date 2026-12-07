@@ -1,0 +1,30 @@
+{
+  "status": "OFFLINE_S1_SCREEN_PASS",
+  "compiled_controller_and_FMI": "complete720s fixed2ms without FMI errors",
+  "predicted_end_SOC_pct": 8.220328957789917,
+  "predicted_min_SOC_pct": 8.220328957789917,
+  "predicted_starts": 2.0,
+  "request_changes": [
+    {
+      "time_s": 33.676,
+      "request": 1.0,
+      "SOC_pct": 15.713490330062243,
+      "prelimit_netwheel_kW": 35.00150195132182
+    },
+    {
+      "time_s": 52.384,
+      "request": 0.0,
+      "SOC_pct": 15.491316360036377,
+      "prelimit_netwheel_kW": 23.934228239781834
+    },
+    {
+      "time_s": 85.702,
+      "request": 1.0,
+      "SOC_pct": 15.10098749416207,
+      "prelimit_netwheel_kW": 35.01147010636248
+    }
+  ],
+  "scope": "Offline replay, NOT AVL vehicle execution and NOT a research case. Saved S0 same-mission DC/load/speed interpolated at2ms; OCV/R discharge table used also during possible brief charge, Euler coulomb step2ms. No driver, thermal, motor or full battery dynamics solved. Actual controller uses live Vehicle Acceleration Out; finite-difference S0 acceleration is only the offline audit input. No replay file is connected to the issued controller.",
+  "safety_screen": "Forecast minimumSOC>0.5 is issuance screen only, not OEM lower limit or model forced stop.",
+  "new_CRUISE_jobs": 0
+}
