@@ -1,0 +1,135 @@
+{
+  "status": "OFFLINE_MISSION_AND_CONTROLLER_PREFLIGHT_PASS",
+  "forecast": [
+    {
+      "strategy": "S0",
+      "predicted_request_time_s": 462.8626566791817,
+      "SOC5_crossing_absolute_s": 552.1169592675457,
+      "SOC5_crossing_from_mission120_s": 432.11695926754567,
+      "predicted_end_SOC_pct": 3.1371529386596126,
+      "predicted_end_above0p5_safety_screen": true,
+      "predicted_reserve5_through720": false,
+      "predicted_generator_kWh": 1.8487974789594688,
+      "predicted_battery_terminal_kWh": 7.474696809733408,
+      "scope": "Offline OCV/R and Coulomb screen driven by actual H2 load0..540 plus measured steady tail; no new vehicle simulation"
+    },
+    {
+      "strategy": "S2",
+      "predicted_request_time_s": 75.6017351033258,
+      "SOC5_crossing_absolute_s": null,
+      "SOC5_crossing_from_mission120_s": null,
+      "predicted_end_SOC_pct": 8.11764378094577,
+      "predicted_end_above0p5_safety_screen": true,
+      "predicted_reserve5_through720": true,
+      "predicted_generator_kWh": 4.6456819143367545,
+      "predicted_battery_terminal_kWh": 4.677812354482745,
+      "scope": "Offline OCV/R and Coulomb screen driven by actual H2 load0..540 plus measured steady tail; no new vehicle simulation"
+    }
+  ],
+  "controller_tests": [
+    {
+      "strategy": "S0",
+      "explicit_buffer_hysteresis_sequence": "PASS",
+      "samples": [
+        [
+          0.0,
+          16.0,
+          0
+        ],
+        [
+          1.0,
+          6.1,
+          0
+        ],
+        [
+          2.0,
+          6.0,
+          1
+        ],
+        [
+          3.0,
+          6.5,
+          1
+        ],
+        [
+          4.0,
+          7.99,
+          1
+        ],
+        [
+          5.0,
+          8.0,
+          0
+        ],
+        [
+          6.0,
+          6.5,
+          0
+        ],
+        [
+          7.0,
+          5.9,
+          1
+        ]
+      ],
+      "scope": "compiled controller intent using retained y[] buffer; AVL integration persistence/compliance remains to be verified in the actual case"
+    },
+    {
+      "strategy": "S2",
+      "explicit_buffer_hysteresis_sequence": "PASS",
+      "samples": [
+        [
+          0.0,
+          16.0,
+          0
+        ],
+        [
+          1.0,
+          15.1,
+          0
+        ],
+        [
+          2.0,
+          15.0,
+          1
+        ],
+        [
+          3.0,
+          15.5,
+          1
+        ],
+        [
+          4.0,
+          17.99,
+          1
+        ],
+        [
+          5.0,
+          18.0,
+          0
+        ],
+        [
+          6.0,
+          15.5,
+          0
+        ],
+        [
+          7.0,
+          14.9,
+          1
+        ]
+      ],
+      "scope": "compiled controller intent using retained y[] buffer; AVL integration persistence/compliance remains to be verified in the actual case"
+    }
+  ],
+  "measured_DC_tail_kW": 49.12775918715165,
+  "unchanged_pack_capacity_Ah": 180.0,
+  "source_data": "Actual generator-OFF H2 native load from the accepted same plant",
+  "limitations": [
+    "Constant measured tail after540 assumes same unconstrained120kmh4pct state",
+    "Discharge OCV/R also used for brief possible charging segment; not an independent charge identification",
+    "No thermal/BMS/motor/driver dynamics solved offline",
+    "Forecast is not actual speed retention; no hard cutoff at5 imposed in PROJ"
+  ],
+  "new_CRUISE_jobs": 0
+}

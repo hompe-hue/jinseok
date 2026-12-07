@@ -1,0 +1,98 @@
+{
+  "status": "SOC_PAIR_STATIC_READY_ACTUAL_PENDING",
+  "source_R2_project_sha256": "007edd30bdf44d134e1edf75cfa81b22f630867d4c029c20c23dccc4efc644b6",
+  "source_R2_numeric_status": "Actual original30/30 accepted before this stage",
+  "variants": [
+    {
+      "strategy": "S0",
+      "ON_pct": 6.0,
+      "OFF_pct": 8.0,
+      "file": "EREV_Grade4_120_S0_720s.proj",
+      "project_sha256": "f39da0f922f5df4ff7bc960fe2d329b89cdbb052c46297a2aea26b6bd736ca7f",
+      "semantic_reversion": "PASS",
+      "new_data_connections": [
+        [
+          "BMS ECM",
+          "SoC Average",
+          "Request Interface",
+          "SOC Actual"
+        ],
+        [
+          "Request Interface",
+          "EMS SOC Actual",
+          "Generator Monitor",
+          "EMS SOC Actual"
+        ]
+      ],
+      "SOC_unit": "dimensionless~percent",
+      "mission_scalar_array_changes": {
+        "end_s": 720,
+        "velocity_time_s": [
+          0,
+          50,
+          720
+        ],
+        "altitude_distance_m": [
+          0,
+          2000,
+          40000
+        ],
+        "altitude_m": [
+          0,
+          0,
+          1520
+        ]
+      },
+      "actual_AVL_run": "NOT_RUN"
+    },
+    {
+      "strategy": "S2",
+      "ON_pct": 15.0,
+      "OFF_pct": 18.0,
+      "file": "EREV_Grade4_120_S2_720s.proj",
+      "project_sha256": "723be8953f034d4a5f5ceca7aeeb664ef478cc4282d528af7733ad6ccde3a546",
+      "semantic_reversion": "PASS",
+      "new_data_connections": [
+        [
+          "BMS ECM",
+          "SoC Average",
+          "Request Interface",
+          "SOC Actual"
+        ],
+        [
+          "Request Interface",
+          "EMS SOC Actual",
+          "Generator Monitor",
+          "EMS SOC Actual"
+        ]
+      ],
+      "SOC_unit": "dimensionless~percent",
+      "mission_scalar_array_changes": {
+        "end_s": 720,
+        "velocity_time_s": [
+          0,
+          50,
+          720
+        ],
+        "altitude_distance_m": [
+          0,
+          2000,
+          40000
+        ],
+        "altitude_m": [
+          0,
+          0,
+          1520
+        ]
+      },
+      "actual_AVL_run": "NOT_RUN"
+    }
+  ],
+  "new_FMU_sha256": "2190a29d3ce0d6f19843db5282f1ed7ffb6783b1f25182731b0446f8586cc625",
+  "FMU_change": "Only DefaultExperiment.stopTime540.002->720.002; DLL/SO/source byte-identical",
+  "mission_reference": "Existing120kmh4pct10min candidate;0..120s approach/settling and120..720s sustained600s",
+  "road_extension_reason": "Original20km endpoint would be exceeded by720s at120kmh; extend same4pct slope to40km, not a new gradient",
+  "original_CASE_name": "ANL61905060 preserved",
+  "research_case_count": "two of existing fifteen, no extra coupling test",
+  "new_CRUISE_runs": 0
+}

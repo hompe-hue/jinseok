@@ -1,0 +1,13 @@
+{
+  "total_core_cases": 15,
+  "accepted_core_cases": 0,
+  "prepared_this_batch": [
+    "120kmh4pct10min/S0",
+    "120kmh4pct10min/S2"
+  ],
+  "next_run": "S0 only,720s",
+  "remaining_core_cases": 15,
+  "new_coupling_tests_added": 0,
+  "other_mission_candidates": "not yet issued; existing100kmh4pct10min and120kmh6pct15min candidates retained for later preselection",
+  "conditional_extra": "not activated"
+}

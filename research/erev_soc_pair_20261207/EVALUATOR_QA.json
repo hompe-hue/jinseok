@@ -1,0 +1,7 @@
+{
+  "Python_syntax": "PASS",
+  "persistent_event0p1s_boundary_fixture": "PASS",
+  "actual_strategy_cases": "NOT_RUN",
+  "positive_full_case_fixture": "not fabricated",
+  "controller_test_scope": "compiled C intended output buffer persistence; actual AVL integration must be checked in the first comparison case"
+}
