@@ -1,0 +1,83 @@
+{
+  "status": "VALID_RESEARCH_CASE",
+  "strategy": "S2",
+  "integrity_checks": {
+    "native_full720s_10ms_aligned": true,
+    "initial_SOC16": true,
+    "target_profile": true,
+    "native_RE_OFF": true,
+    "SOC_model_domain0to100": true,
+    "SOC_input_matches_BMS_after_initialization": true,
+    "exact_hysteresis_from_observed_input": true,
+    "start_counter_nonnegative_monotonic": true,
+    "DC_balance_max0p1kW": true,
+    "Plus_VI_consistency": true,
+    "same_bus_voltage": true,
+    "source_load_input": true,
+    "source_cap26p1kW": true,
+    "current_accounting_in_motor_limit_main": true,
+    "grade_source_and_apply4pct_main": true,
+    "road_altitude_same4pct_past20km": true,
+    "grade_force_main": true,
+    "wheel_storage_boundary": true,
+    "OCV_R_voltage_residual0p5V": true,
+    "OCV_energy_closure0p02kWh": true,
+    "FL_Tomega": true,
+    "FR_Tomega": true
+  },
+  "mission_outcome": {
+    "SOC5_reference_time_s": null,
+    "SOC5_reference_elapsed_from120_s": null,
+    "SOC_reserve5_satisfied_entire_main": true,
+    "persistent_speed_failure_atleast2kmh_1s": null,
+    "goal_reference_wheel_shortfall_over1kW_0p1s": null,
+    "qualified_DC_infeasibility_over1kW_0p1s": null,
+    "qualified_DC_main_coverage_fraction": 1.0,
+    "speed_event_scope": "None means no observed persistent event through720s, not infinite endurance",
+    "wheel_reference_scope": "Offline same-goal steady mission reference, not a live prelimit wheel signal; not provided to either controller",
+    "SOC5_scope": "Reserve criterion, not a forced model stop or proof of physical speed failure"
+  },
+  "mission_goal_all_satisfied": true,
+  "observed_reserve_speed_wheel_goal_satisfied": true,
+  "aggregate_unknown_rule": "null if the observed base goals pass but DC qualification coverage is below95%; unknown is not success",
+  "initial_end_SOC_pct": [
+    16.0,
+    8.117557757607273
+  ],
+  "starts": 1.0,
+  "phase_energy": {
+    "approach": {
+      "battery_terminal_kWh": 0.8231309437760618,
+      "generator_terminal_kWh": 0.31231025395516454,
+      "load_terminal_kWh": 1.135441199808448
+    },
+    "sustained": {
+      "battery_terminal_kWh": 3.8547203156015852,
+      "generator_terminal_kWh": 4.333332644200884,
+      "load_terminal_kWh": 8.18805323665717
+    },
+    "whole": {
+      "battery_terminal_kWh": 4.677851259377647,
+      "generator_terminal_kWh": 4.645642898156049,
+      "load_terminal_kWh": 9.323494436465618
+    }
+  },
+  "OCV_draw_kWh": 4.760875346589948,
+  "I2R_kWh": 0.08301321027394089,
+  "closure_kWh": -1.0876938360659949e-05,
+  "maximum_DC_residual_kW": 3.325161834766277e-06,
+  "fuel": "NOT_EVALUATED; native RE fuel0 is not zero virtual-source fuel",
+  "terminal_SOC_comparison_rule": "If pair difference exceeds0.1pp, report OCV storage difference; do not compare fuel as equal terminal resource",
+  "forecast_scope": "Separate offline predictions; no post-fit correction of actual traces",
+  "provenance": "Current Job Log/saved project hash review separate from numeric case integrity",
+  "count_rule": "A valid complete case counts toward15 even if its mission reserve goal fails; invalid data/controller integrity does not count",
+  "input_sha256": {
+    "BMS": "da4c6651468c5951e2c76d515f2d1a589235269968fd1fc7248d90848cc4f3cb",
+    "Vehicle": "079ef732cfe889d001c4f523eda60fea4b71342c727bc6adcea8f05031527cf9",
+    "RangeExtender": "f73b80833bcb376f081466ffbe8df6172b4d301180a091566d49d3fe15d09cbb",
+    "Wheel_FL": "2683e4d7cf1d57def419bb71595c9c1640f88ec580bc10b1a8b8da77855fd78e",
+    "Wheel_FR": "cd2f6ac80bbb2ef3b40d13ac004a141be6a1ba7bee0e9d0b817a209488faac1e",
+    "Generator": "2b6b7e210bd218602deb1a0ab354e5688e8887ba168ddc5ad93a2321eaaa01a1",
+    "FMU_Plus": "65ed12276b39cfafd552706891997f3b33741c0214126544c9542a72cfd81445"
+  }
+}

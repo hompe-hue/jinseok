@@ -1,0 +1,12 @@
+{
+  "core_valid_cases": 2,
+  "core_planned_cases": 15,
+  "core_remaining": 13,
+  "completed": [
+    "120kmh_4pct_600s_S0",
+    "120kmh_4pct_600s_S2"
+  ],
+  "next_stage": "Prepare remaining existing strategy with verified causal signal mapping; no new AVL run issued in this checkpoint",
+  "extra_sensitivity_extension": "conditional_not_activated",
+  "additional_S0_or_S2_run_required": false
+}

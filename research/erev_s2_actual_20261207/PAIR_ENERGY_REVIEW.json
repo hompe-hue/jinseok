@@ -1,0 +1,10 @@
+{
+  "extra_S2_generation_kWh": 2.796847904652053,
+  "S2_retained_OCV_energy_vs_S0_kWh": 2.9504202094453174,
+  "S2_lower_I2R_kWh": 0.15353301516026535,
+  "S2_minus_S0_end_SOC_pp": 4.980502002610972,
+  "S2_minus_S0_load_kWh": 1.6054233498152826e-09,
+  "stored_energy_identity_residual_kWh": 3.928963299909549e-05,
+  "interpretation": "Earlier generation retains battery reserve; unequal terminal resource; not total vehicle energy savings or fuel ranking",
+  "qualification": "Low-SOC model extrapolation, not real EREV performance validation"
+}

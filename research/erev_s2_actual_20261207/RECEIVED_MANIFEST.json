@@ -1,0 +1,37 @@
+{
+  "BMS": {
+    "uploaded_name": "bms 8.csv",
+    "sha256": "da4c6651468c5951e2c76d515f2d1a589235269968fd1fc7248d90848cc4f3cb",
+    "bytes": 28625858
+  },
+  "Vehicle": {
+    "uploaded_name": "vehicle monitor in 8.csv",
+    "sha256": "079ef732cfe889d001c4f523eda60fea4b71342c727bc6adcea8f05031527cf9",
+    "bytes": 14768844
+  },
+  "RangeExtender": {
+    "uploaded_name": "range extender 8.csv",
+    "sha256": "f73b80833bcb376f081466ffbe8df6172b4d301180a091566d49d3fe15d09cbb",
+    "bytes": 7874647
+  },
+  "Wheel_FL": {
+    "uploaded_name": "Wheel FL Mechanical 8.csv",
+    "sha256": "2683e4d7cf1d57def419bb71595c9c1640f88ec580bc10b1a8b8da77855fd78e",
+    "bytes": 17671398
+  },
+  "Wheel_FR": {
+    "uploaded_name": "Wheel FR Mechanical 8.csv",
+    "sha256": "cd2f6ac80bbb2ef3b40d13ac004a141be6a1ba7bee0e9d0b817a209488faac1e",
+    "bytes": 17671398
+  },
+  "Generator": {
+    "uploaded_name": "generator 8.csv",
+    "sha256": "2b6b7e210bd218602deb1a0ab354e5688e8887ba168ddc5ad93a2321eaaa01a1",
+    "bytes": 13610579
+  },
+  "FMU_Plus": {
+    "uploaded_name": "fmu plus 8.csv",
+    "sha256": "65ed12276b39cfafd552706891997f3b33741c0214126544c9542a72cfd81445",
+    "bytes": 5704446
+  }
+}
