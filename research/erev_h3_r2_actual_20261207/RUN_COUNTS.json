@@ -1,0 +1,19 @@
+{
+  "R2_actual_received_Jobs": 1,
+  "R2_numeric_accepted_Jobs": 1,
+  "R2_full_checks": [
+    30,
+    30
+  ],
+  "H3_coupling_successful_requirement_remaining": 0,
+  "S0_S4_completed": 0,
+  "S0_S4_core_remaining": 15,
+  "planned_new_successful_runs": 15,
+  "historical_attempts_separately_retained": [
+    "original H3 completed540s strict29/30",
+    "R1 failed initialization/parser",
+    "R2 current540s strict30/30"
+  ],
+  "additional_warning_only_rerun_requested": false,
+  "conditional_sensitivity_extension_rework": "not activated"
+}

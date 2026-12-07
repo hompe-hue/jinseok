@@ -1,0 +1,13 @@
+{
+  "scope": "supplemental observation, not changed primary criteria",
+  "actual_clock_max_difference_from_export_time_s": 1.7165575627586804e-09,
+  "raw_index_max_difference_from_export_nominal_index": 8.582719601690769e-07,
+  "request_reconstructed_from_raw_index_mismatches": 0,
+  "at100": {
+    "export_time_s": 100.0,
+    "observed_realTime_s": 99.99999999994834,
+    "observed_raw_index": 49999.99999997417,
+    "observed_request": 1.0
+  },
+  "actual_AVL_operation_evidence": "Full540s15-channel Generator plus other physical CSV with R2 raw clock expression; supports successful execution of this controller syntax. No executed snapshot hash supplied."
+}

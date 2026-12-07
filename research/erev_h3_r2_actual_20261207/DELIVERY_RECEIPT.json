@@ -1,0 +1,21 @@
+{
+  "operation": "create_library_file",
+  "status": "succeeded",
+  "path": "/논문/EREV_H3R2_Actual_PASS_20261207.zip",
+  "file_id": "file_00000000a9588211886b12fdc63473ef",
+  "library_file_id": "libfile_214f9fb3bd6c8191aa67bec821448176",
+  "file_name": "EREV_H3R2_Actual_PASS_20261207.zip",
+  "current_version_number": 0,
+  "restored_from_version_number": null,
+  "xattrs": [
+    {
+      "name": "user.library-file-version",
+      "value": "0"
+    }
+  ],
+  "directory_id": "6ac36ee055bc8191b96f4edc927b6e6c",
+  "mime_type": "application/zip",
+  "library_artifact_type": "other",
+  "file_size_bytes": 30702225,
+  "external_connectors_accessed": false
+}

@@ -1,0 +1,57 @@
+{
+  "files": [
+    {
+      "path": "inputs/BMS.csv",
+      "uploaded_name": "bms 6.csv",
+      "library_file_id": "libfile_93437dac1538819188736642ebf53656",
+      "sha256": "b8f5a93d66c35f80cd967a6dd659ef4cc1782c6fc48bf4e89861be555c2ffc75",
+      "size_bytes": 21338715
+    },
+    {
+      "path": "inputs/Vehicle.csv",
+      "uploaded_name": "vehicle monitor in 6.csv",
+      "library_file_id": "libfile_0e71fd5e4ac48191b412e4d9559162e8",
+      "sha256": "70e3fc425a6ee75cf8cf0fb1c4dbfa191df8d53dccae9e31a7ade83548826299",
+      "size_bytes": 11072685
+    },
+    {
+      "path": "inputs/RangeExtender.csv",
+      "uploaded_name": "range extender 6.csv",
+      "library_file_id": "libfile_87d48579f7d48191bf6bf1a94f1e7c2b",
+      "sha256": "b45b2999c660bb1d58d12ccb248666685eecf0a05551bcf6dd73e32b06273e3d",
+      "size_bytes": 5914615
+    },
+    {
+      "path": "inputs/Wheel_FL.csv",
+      "uploaded_name": "Wheel FL Mechanical 6.csv",
+      "library_file_id": "libfile_5ab42b28d5c881918b571b8134a0baeb",
+      "sha256": "6ecb0395becb5da58ae9b69c783b72ab30ba65332d1642c35a6e3601c7b74534",
+      "size_bytes": 13224382
+    },
+    {
+      "path": "inputs/Wheel_FR.csv",
+      "uploaded_name": "Wheel FR Mechanical 6.csv",
+      "library_file_id": "libfile_020e30ca974081918c85d22ed98c5712",
+      "sha256": "f7adc03aa8a4126aaac7d7eb2df8506a7f0f998179a8dbd75d7b580bfaade376",
+      "size_bytes": 13224382
+    },
+    {
+      "path": "inputs/Generator.csv",
+      "uploaded_name": "generator 6.csv",
+      "library_file_id": "libfile_8ace0609250481918b7c947df10ccab4",
+      "sha256": "befd0f40b08bab07911552f947dccf6156f4c58847e6ec7c7c9f2659eb8a4805",
+      "size_bytes": 9073342
+    },
+    {
+      "path": "inputs/FMU_Plus.csv",
+      "uploaded_name": "fmu plus 6.csv",
+      "library_file_id": "libfile_121cdc35c9808191b2c79ce743060b06",
+      "sha256": "a0c38fa590dce4c517b13e9c137ddfb926ec077352b3e00e63e3680eabcc020c",
+      "size_bytes": 4059263
+    }
+  ],
+  "same_job": "User submission and aligned native traces; no new R2 Job Log or executed PROJ/EFM in this submission",
+  "issued_R2_project_sha256": "007edd30bdf44d134e1edf75cfa81b22f630867d4c029c20c23dccc4efc644b6",
+  "issued_FMU_sha256": "a9d24a2e63a63d5cb4292060c306e4b64323981e2a3a0cc5720d73e3b727b347",
+  "warning_audit": "No current R2 Job Log supplied; absence of16s metadata warning not independently verified; do not reuse original H3 or failed R1 logs"
+}

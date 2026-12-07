@@ -1,0 +1,10 @@
+{
+  "H2_OFF_battery_terminal_kWh": 6.867106471975591,
+  "R2_motor_aux_terminal_demand_kWh": 6.867106472474942,
+  "R2_battery_terminal_kWh": 3.7318678840932624,
+  "R2_generator_terminal_kWh": 3.1352383988297112,
+  "R2_sources_sum_kWh": 6.867106282922974,
+  "SOC_end_OFF_pct": 4.15038039209,
+  "SOC_end_R2_pct": 9.715190925632069,
+  "claim": "Source allocation and battery reserve retention under same mission; do not call reduced battery draw a reduction in total vehicle energy or fuel economy improvement."
+}
