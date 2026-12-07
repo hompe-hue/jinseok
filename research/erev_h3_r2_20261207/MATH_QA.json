@@ -1,0 +1,16 @@
+{
+  "status": "OFFLINE_EQUIVALENCE_PASS_AVL_PARSE_PENDING",
+  "checks": {
+    "all_control_outputs_identical_to_R1": true,
+    "all_R2_requests_match_frozen_ideal_on_native_grid": true,
+    "realTime_observer_unchanged": true,
+    "raw_step_observer_exact_expression": true,
+    "boundary_and_roundoff_control_equivalence": true
+  },
+  "samples": 270001,
+  "R2_frozen_native_request_mismatches": 0,
+  "R1_to_R2_control_differences": 0,
+  "observer_change": "y5 raw double coordinate, no integer cast; observation only",
+  "limitations": "GCC checks arithmetic, not CRUISE C-subset syntax. Actual AVL parse and full30-gate run remain pending.",
+  "new_CRUISE_jobs": 0
+}

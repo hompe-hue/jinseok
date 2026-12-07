@@ -1,0 +1,11 @@
+{
+  "original_H3_completed540s": 1,
+  "original_H3_strict_accepted": 0,
+  "R1_actual_failed_initialization_attempts": 1,
+  "R1_completed540s": 0,
+  "R2_actual_attempts": 0,
+  "corrective_successful_runs_still_needed": 1,
+  "core_S0_S4_remaining": 15,
+  "planned_new_successful_runs": 16,
+  "new_physical_conditions_added": 0
+}

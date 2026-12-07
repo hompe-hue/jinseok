@@ -1,0 +1,46 @@
+{
+  "results": [
+    {
+      "operation": "create_library_file",
+      "status": "succeeded",
+      "path": "/논문/EREV_H3R2_ParserFix540_20261207.zip",
+      "file_id": "file_00000000a0788211857cdf2272e9d391",
+      "library_file_id": "libfile_8f87d9a13c648191aee2811f27d327ca",
+      "file_name": "EREV_H3R2_ParserFix540_20261207.zip",
+      "current_version_number": 0,
+      "restored_from_version_number": null,
+      "xattrs": [
+        {
+          "name": "user.library-file-version",
+          "value": "0"
+        }
+      ],
+      "directory_id": "6ac36ee055bc8191b96f4edc927b6e6c",
+      "mime_type": "application/zip",
+      "library_artifact_type": "other",
+      "file_size_bytes": 9701286
+    },
+    {
+      "operation": "create_library_file",
+      "status": "succeeded",
+      "path": "/논문/EREV_H3R2_ParserFix540.proj",
+      "file_id": "file_0000000093b48211a028ee3b0cc524cc",
+      "library_file_id": "libfile_e8521a54bb6081918b36fdd384e6087b",
+      "file_name": "EREV_H3R2_ParserFix540.proj",
+      "current_version_number": 0,
+      "restored_from_version_number": null,
+      "xattrs": [
+        {
+          "name": "user.library-file-version",
+          "value": "0"
+        }
+      ],
+      "directory_id": "6ac36ee055bc8191b96f4edc927b6e6c",
+      "mime_type": "application/zip",
+      "library_artifact_type": "other",
+      "file_size_bytes": 1564276
+    }
+  ],
+  "warnings": [],
+  "external_connectors_accessed": false
+}

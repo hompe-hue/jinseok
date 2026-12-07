@@ -1,0 +1,21 @@
+{
+  "status": "R2_SINGLE_BODY_STATIC_REPAIR_PASS_AVL_PARSE_PENDING",
+  "source_R1_project_sha256": "982635b2e7faefaaccbcedd5dd0afbc0ac0fad4a12adbb7bd078f51fcb811510",
+  "candidate_project_sha256": "007edd30bdf44d134e1edf75cfa81b22f630867d4c029c20c23dccc4efc644b6",
+  "unchanged_FMU_sha256": "a9d24a2e63a63d5cb4292060c306e4b64323981e2a3a0cc5720d73e3b727b347",
+  "project_semantic_change": "Only Request Interface c_function.function_editor body; all other IDs/references/values reversion-identical",
+  "removed_syntax": [
+    "long declaration",
+    "long cast",
+    "L integer constant suffix",
+    "double cast"
+  ],
+  "used_syntax": "double declaration, real arithmetic, comparisons, && and ternary; no new math function",
+  "control_semantics": "R1 integer-threshold decision is algebraically equivalent for nonnegative 0..540s clock domain",
+  "observation_semantics": "y5 now raw double step coordinate realTime/0.002; same port name and units, no feedback",
+  "FMU_mission_solver_maps_ports_evaluator": "UNCHANGED_FROM_R1",
+  "actual_AVL_parser": "NOT_RUN; previous general-C checks were not sufficient proof",
+  "existing_double_example_scope": "Issued vehicle controller already uses double den = max(...); supports the choice but does not certify R2 parsing",
+  "native_R1_failure": "retained",
+  "new_CRUISE_jobs": 0
+}
