@@ -1,0 +1,39 @@
+{
+  "status": "H3R1_STATIC_REPAIR_PASS_ACTUAL_PENDING",
+  "source_project_sha256": "3f244acbe71ac50dd9ec721ed6ec245c19d63386f2f900dc2dfaba5df1462b62",
+  "candidate_project_sha256": "982635b2e7faefaaccbcedd5dd0afbc0ac0fad4a12adbb7bd078f51fcb811510",
+  "source_FMU_sha256": "6cca9fd6f20595387df9924d27dfccc9540efa712409664667477002571d6294",
+  "candidate_FMU_sha256": "a9d24a2e63a63d5cb4292060c306e4b64323981e2a3a0cc5720d73e3b727b347",
+  "project_semantic_changes": [
+    "Isolated H3 Request Interface y0 clock: fixed2ms rounded index; same100/535s edges",
+    "FMU file reference and two cached path copies to unique new H3R1 filename",
+    "Cached FMU default stop540.002s, one2ms guard beyond mission540s",
+    "Two observation-only C outputs and Generator Monitor inputs/wires expose actual realTime and nominal step index"
+  ],
+  "observers": [
+    "Request Clock Actual s",
+    "Request Clock Index"
+  ],
+  "FMU_semantic_changes": [
+    "DefaultExperiment.stopTime16->540.002; no other metadata change"
+  ],
+  "unchanged_binary_source_hashes": {
+    "binaries/win64/EREV_Request26.dll": "4542b365765b61482b37087c8f2439edb591fea2b80549213d314f4569932a99",
+    "binaries/linux64/EREV_Request26.so": "1de97d57612eb48326ee64532c22b9e938aee13a8f7d2268c4f76b3f86887c50",
+    "sources/EREV_Request26.c": "d761d2d98a64a66f5c927e5c69d41eeb897529ecd0cafb482e67e7594bc7f3d8"
+  },
+  "complete_project_semantic_reversion": "PASS",
+  "FMU_metadata_reversion_and_all_other_entries_byte_identity": "PASS",
+  "ID_reference_and_CRC": "PASS",
+  "physical_mission_end_s": 540,
+  "nominal_on_off_s": [
+    100,
+    535
+  ],
+  "fixed_sync_s": 0.002,
+  "native_logging_s": 0.01,
+  "full_frozen_evaluator_sha256": "3875fcb8a233c8774fab50b9df522cb7e7be907dc7f0bceb878891f64807016f",
+  "original_actual_result": "29/30 FAIL retained, not relabelled",
+  "candidate_actual_result": "NOT_RUN",
+  "new_CRUISE_jobs_in_this_build": 0
+}

@@ -1,0 +1,46 @@
+{
+  "results": [
+    {
+      "operation": "create_library_file",
+      "status": "succeeded",
+      "path": "/논문/EREV_H3R1_ClockStop540_20261207.zip",
+      "file_id": "file_00000000bbb082099c961358eee3a16f",
+      "library_file_id": "libfile_8471fa449c508191be06928daa3021a9",
+      "file_name": "EREV_H3R1_ClockStop540_20261207.zip",
+      "current_version_number": 0,
+      "restored_from_version_number": null,
+      "xattrs": [
+        {
+          "name": "user.library-file-version",
+          "value": "0"
+        }
+      ],
+      "directory_id": "6ac36ee055bc8191b96f4edc927b6e6c",
+      "mime_type": "application/zip",
+      "library_artifact_type": "other",
+      "file_size_bytes": 10707286
+    },
+    {
+      "operation": "create_library_file",
+      "status": "succeeded",
+      "path": "/논문/EREV_H3R1_ClockStop540.proj",
+      "file_id": "file_00000000b97c8209b78c7517c01d79d5",
+      "library_file_id": "libfile_83de7f7e44a08191b765f2d66a65ce26",
+      "file_name": "EREV_H3R1_ClockStop540.proj",
+      "current_version_number": 0,
+      "restored_from_version_number": null,
+      "xattrs": [
+        {
+          "name": "user.library-file-version",
+          "value": "0"
+        }
+      ],
+      "directory_id": "6ac36ee055bc8191b96f4edc927b6e6c",
+      "mime_type": "application/zip",
+      "library_artifact_type": "other",
+      "file_size_bytes": 1564372
+    }
+  ],
+  "warnings": [],
+  "external_connectors_accessed": false
+}

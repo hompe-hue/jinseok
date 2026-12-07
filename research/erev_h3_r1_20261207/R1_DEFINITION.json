@@ -1,0 +1,51 @@
+{
+  "stage": "H3R1 corrective coupling check; same H3 stage, not S0-S4",
+  "source_actual_result": "original H3 strict29/30 retained",
+  "new_actual_runs": 0,
+  "next_actual_runs_needed": 1,
+  "mission_end_s": 540,
+  "output_step_s": 0.01,
+  "rows": 54001,
+  "solver_sync_and_request_step_s": 0.002,
+  "initial_SOC_pct": 16,
+  "target_kmh": [
+    0,
+    120,
+    120
+  ],
+  "target_time_s": [
+    0,
+    50,
+    540
+  ],
+  "grade_after_2km_pct": 4,
+  "request_on_off_s": [
+    100,
+    535
+  ],
+  "clock": "nearest nominal fixed2ms index; no changed100/535 thresholds",
+  "FMU_default_stop_guard_s": 540.002,
+  "reason_for_guard": "one fixed2ms communication step beyond mission end to avoid roundoff crossing an equal metadata boundary; physical mission remains540s",
+  "generator_max_net_DC_kW": 26,
+  "start_delay_s": 0.5,
+  "rise_kW_s": 20,
+  "fall_kW_s": 50,
+  "min_on_off_s": [
+    10,
+    5
+  ],
+  "generator_monitor_inputs": 15,
+  "added_observers": [
+    "Request Clock Actual s",
+    "Request Clock Index"
+  ],
+  "primary_frozen_evaluator": "protocol/evaluate_h3.py, unchanged30 gates",
+  "evaluator_sha256": "3875fcb8a233c8774fab50b9df522cb7e7be907dc7f0bceb878891f64807016f",
+  "supplemental_R1_audit": [
+    "clock observer consistency with documented2ms grid",
+    "current Job Log no configured-stop16 warning",
+    "newFMU filename and expected hashes"
+  ],
+  "counts_after_acceptance": "S0-S4 remaining15; original failed attempt retained historically",
+  "conditional_extra": "not activated"
+}

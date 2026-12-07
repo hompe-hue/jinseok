@@ -1,0 +1,23 @@
+{
+  "status": "OFFLINE_COMPILED_CLOCK_PASS",
+  "checks": {
+    "repaired_nominal_matches_all_frozen_request_samples": true,
+    "repaired_accumulated_matches_all_frozen_request_samples": true,
+    "load_charge_protection_outputs_unchanged": true,
+    "zero_before100": true,
+    "zero_at_and_after535": true,
+    "observer_time_is_exact_input": true,
+    "observer_index_matches_fixed_grid": true,
+    "compiled_edge_roundoff_examples_plus_minus_1e_minus8_s": true
+  },
+  "samples": 270001,
+  "fixed_step_s": 0.002,
+  "original_accumulated_mismatch_count": 1,
+  "repaired_accumulated_mismatch_count": 0,
+  "original_mismatch_nominal_times_s": [
+    100.0
+  ],
+  "maximum_accumulated_time_error_s": 1.7166144061775412e-09,
+  "scope": "Linux compiled C-body clock fixtures only. Actual CRUISE output scheduling, model load and R1 thirty-gate acceptance remain untested. Original real29/30 result unchanged.",
+  "new_CRUISE_jobs": 0
+}
