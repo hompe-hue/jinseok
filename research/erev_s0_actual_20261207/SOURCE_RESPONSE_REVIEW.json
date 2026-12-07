@@ -1,0 +1,30 @@
+{
+  "scope": "Supplemental observed source response; frozen evaluator unchanged",
+  "request_ON_first_export_s": 462.86,
+  "source_first_over10W_export_s": 463.37,
+  "source_first_over25p99kW_export_s": 464.67,
+  "source_full_after_request_s": 1.8100000000000023,
+  "observed_start_count": 1.0,
+  "protection_max": 1.0,
+  "protection_active_export_times_s": [
+    0.0
+  ],
+  "protection_after_initialization_max": 0.0,
+  "target_while_requested_min_max_W": [
+    26000.0,
+    26000.0
+  ],
+  "physical_generation_settled_min_max_kW": [
+    25.99999450960673,
+    25.99999492653148
+  ],
+  "observed_states": [
+    0.0,
+    1.0,
+    2.0,
+    3.0
+  ],
+  "current_Job_Log": "NOT_SUPPLIED",
+  "executed_saved_project_hash": "NOT_SUPPLIED",
+  "same_job_evidence": "User submitted set; exact aligned native times, labels, physical energy balance. Not independently identified by a Job ID."
+}
