@@ -1,0 +1,62 @@
+{
+  "received": [
+    {
+      "path": "inputs/BMS.csv",
+      "uploaded_name": "bms 5.csv",
+      "library_file_id": "libfile_b2111852793c8191b2c44d9de5c707d5",
+      "sha256": "70e3a31f8883d8f887d7b98d95c63aa441df567aeba537842475bca88ddf621e",
+      "size_bytes": 21339401
+    },
+    {
+      "path": "inputs/Vehicle.csv",
+      "uploaded_name": "vehicle monitor in 5.csv",
+      "library_file_id": "libfile_c3b66ff6241881919e8c6691f8954dbf",
+      "sha256": "0370270f5a49c3aa726432e77a88edff4a421bed3eb32e9bf6eb37d66fbf31c3",
+      "size_bytes": 11072894
+    },
+    {
+      "path": "inputs/RangeExtender.csv",
+      "uploaded_name": "range extender 5.csv",
+      "library_file_id": "libfile_08de431478408191b8f7fc6107727ea2",
+      "sha256": "9a6bb5df019a1e4226314789e116074f879e873045c0ba5b4d77d98a2bcd022f",
+      "size_bytes": 5914414
+    },
+    {
+      "path": "inputs/Wheel_FL.csv",
+      "uploaded_name": "Wheel FL Mechanical 5.csv",
+      "library_file_id": "libfile_cb3b308a98b48191889a7615359a5347",
+      "sha256": "6ecb0395becb5da58ae9b69c783b72ab30ba65332d1642c35a6e3601c7b74534",
+      "size_bytes": 13224382
+    },
+    {
+      "path": "inputs/Wheel_FR.csv",
+      "uploaded_name": "Wheel FR Mechanical 5.csv",
+      "library_file_id": "libfile_88c397bf55648191b53656452c17d6c9",
+      "sha256": "f7adc03aa8a4126aaac7d7eb2df8506a7f0f998179a8dbd75d7b580bfaade376",
+      "size_bytes": 13224382
+    },
+    {
+      "path": "inputs/Generator.csv",
+      "uploaded_name": "generator 5.csv",
+      "library_file_id": "libfile_91c28a451cdc8191a789c73984e21426",
+      "sha256": "9054864c2f6087c2a9f2489e8fad5e9c472571b4643b1c39cd10b1d511175b0a",
+      "size_bytes": 7080476
+    },
+    {
+      "path": "inputs/FMU_Plus.csv",
+      "uploaded_name": "fmu plus 5.csv",
+      "library_file_id": "libfile_9d135d6d7e688191abff5008457cc7e2",
+      "sha256": "ee8189ca1d61e2bb3a5d17e63dfcae5aee82c98b4011a085c1dc046a173ab9f2",
+      "size_bytes": 4059267
+    }
+  ],
+  "same_Job": "User submission plus exact native axes; independent Job identity unverified",
+  "missing_terminal_reconstruction": "NOT PERFORMED",
+  "Job_Log": {
+    "path": "JOB_LOG_USER_TEXT.log",
+    "source": "User pasted current Job Log, saved UTF-8/LF; not a byte-for-byte original exported logfile",
+    "sha256": "08b103f8d9bf7d56cc6ddcfc0773f6180c7ccbe04d9e2cb8437ee2305b6cb02c",
+    "start_time_KST": "2026-12-07T09:30:03+09:00"
+  },
+  "executed_saved_PROJ_or_EFM": "not supplied; log project path supports linkage but not cryptographic project identity"
+}

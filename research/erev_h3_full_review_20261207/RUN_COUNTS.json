@@ -1,0 +1,14 @@
+{
+  "actual_H3_original_Jobs": 1,
+  "additional_CSV_and_log_new_Jobs": 0,
+  "completed_to540s_Jobs": 1,
+  "original_full_frozen_accepted": 0,
+  "original_frozen_passed_checks": 29,
+  "original_frozen_total_checks": 30,
+  "core_S0_S4_accepted": 0,
+  "core_S0_S4_remaining": 15,
+  "planned_corrective_H3R1_run": 1,
+  "currently_planned_new_runs": 16,
+  "reason_for_extra_run": "Preserve original exact request-edge gate; prospectively verify deterministic fixed-step clock repair and corrected FMU stop metadata together. Not a repeat for failed physical DC balance.",
+  "conditional_sensitivity_extension_rework": "not activated"
+}

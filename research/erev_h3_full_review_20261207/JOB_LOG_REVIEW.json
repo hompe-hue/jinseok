@@ -1,0 +1,26 @@
+{
+  "reported_warning_count": 29,
+  "completion": "Simulation ended; curve/series/text/result writing successful; seven native CSV end540s",
+  "FMU_stop_time_warning": {
+    "root": "Issued FMU modelDescription.xml DefaultExperiment stopTime16; project cached end540 did not remove this warning",
+    "observed_effect": "Warning did not stop this run: native source output active100..535s and all CSV end540s",
+    "action": "Correct only FMU metadata in a new, separately hashed R1; preserve DLL/SO/source and old results"
+  },
+  "co_simulation_loop": {
+    "count": 1,
+    "components": [
+      "E-Motor Current",
+      "E-Motor Control/Control Load Signal Mod",
+      "E-Motor Control/Control Switch"
+    ],
+    "action": "Retain structure. Numeric checks do not prove time-step/loop convergence; no unrequested Signal Decoupling or physical parameter change"
+  },
+  "initial_wheel_mu": {
+    "event": "0 at initialization, restored to1 at same t0 according to log",
+    "action": "Retain initial warning and recovery; no unsupported friction edit"
+  },
+  "MFD_Thermal": {
+    "event": "Undefined thermal result ports during result writing; message concerns MFD display",
+    "action": "Do not call this a thermal model validation or claim a dynamic failure from display warning alone"
+  }
+}
