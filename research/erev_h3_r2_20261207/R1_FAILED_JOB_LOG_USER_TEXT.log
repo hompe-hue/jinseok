@@ -1,0 +1,47 @@
+CRUISE M R2025.2.0 [x64]
+Copyright (C) 2025 AVL List GmbH
+https://www.avl.com
+Built on Oct 27 2025 12:17:17
+Git revision c27b16bbb7e3015c5f8f736d4fa2c5db155448c5
+
+Kernel input file: C:/CRUISEM/EREV_H3R1_ClockStop540_20261207 (1)/simulation/EREV_H3R1_ClockStop540/REEV_MBE.Cycle_Run.ANL61905060/input/model.asix
+[message][simulation] Time used for 'Component reading': 0.58 seconds.
+[message][simulation] Time used for 'Equation system buildup': 0.00 seconds.
+[message][simulation] Simulation start time: Mon, 07.12.2026 10:37:09
+[message][simulation] Online monitoring active.
+[warning][Co-Simulation master - Global solver 1(solver settings: Global)(Co-Simulation master)] The current component contains 1 loop(s).
+The details (port-name, component-name additional information):
+Loop contains:
+    (OUT_CURRENT, 'E-Motor' channel name 'Current')
+    (OUT_PORT_0, 'E-Motor Control/Control' channel name 'Load Signal Mod')
+    (OUT_PORT_1, 'E-Motor Control/Control' channel name 'Switch')
+Suggested solution:
+    Add a Signal Decoupling component in the loop(s). Result may vary w.r.t. location of Signal decoupling. No general rule can be given here.
+[message][simulation] Time used for 'License checkout': 0.16 seconds.
+[warning][Wheel RR(Wheel)] Inport: Friction Coefficient at time = 0: value was too small (value = 0 none, new_value = min = 2.22507e-308 none, warning-number = 1)
+[warning][Wheel RL(Wheel)] Inport: Friction Coefficient at time = 0: value was too small (value = 0 none, new_value = min = 2.22507e-308 none, warning-number = 1)
+[warning][Wheel FR(Wheel)] Inport: Friction Coefficient at time = 0: value was too small (value = 0 none, new_value = min = 2.22507e-308 none, warning-number = 1)
+[warning][Wheel FL(Wheel)] Inport: Friction Coefficient at time = 0: value was too small (value = 0 none, new_value = min = 2.22507e-308 none, warning-number = 1)
+[fatal error][Request Interface(C-Function)] Syntax error:
+ Parser error message :
+      1:
+      2:  int cFunction3(double realTime, double a[4], double y[6]) {
+      3:  /* H3 coupling gate: same H2 vehicle, one controlled source interval. Powers W. */
+      4:  /* This isolated H3 test uses the preserved fixed 2 ms communication grid.
+      5:     Round its nominal nonnegative sample index to remove floating-point drift.
+      6:     50000 * 0.002 = 100 s; 267500 * 0.002 = 535 s. */
+X     7:  long h3_sample_index = (long)(realTime / 0.002 + 0.5);
+      8:  y[0] = (h3_sample_index >= 50000L && h3_sample_index < 267500L) ? 1.0 : 0.0;
+      9:  y[1] = a[0] + a[1];
+     10:  /* Existing model current ceiling; not an OEM-identified BMS value. */
+     11:  y[2] = min(fabs(a[2]), 160.0 * max(0.0, a[3]));
+     12:  y[3] = 0.0; /* No injected external fault; existing FMU voltage guard retained. */
+
+line 7: in 'long h3_sample_index'
+line 7, before 'h3_sample_index': syntax error
+1 errors
+
+Suggested solution:
+    Check parser error message.
+[fatal error][simulation] Simulation failed.
+[warning][simulation] 5 warning(s) occurred during simulation

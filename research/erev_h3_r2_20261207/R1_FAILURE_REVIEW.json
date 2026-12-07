@@ -1,0 +1,16 @@
+{
+  "stage": "R1 actual initialization failure review",
+  "start_time_KST": "2026-12-07T10:37:09+09:00",
+  "actual_attempts": 1,
+  "completed_to540s": 0,
+  "fatal_component": "Request Interface C-Function",
+  "reported_error": "Parser rejects long declaration at line7",
+  "scope": "C-subset compatibility failure, not battery/vehicle/DC balance result",
+  "responsibility": "Generated R1 used long, casts and L constants after only general-C offline compilation; this was insufficient evidence of AVL parser compatibility",
+  "no_R1_full_CSV_expected": true,
+  "original_H3_actual_29of30": "preserved",
+  "successful_corrective_case_still_required": 1,
+  "S0_S4_remaining": 15,
+  "planned_new_successful_runs": 16,
+  "log_provenance": "User-pasted text transcribed with normalized whitespace; not an original byte-identical logfile"
+}
