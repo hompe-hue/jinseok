@@ -1,0 +1,78 @@
+{
+  "status": "H3_PARTIAL_REVIEW_REQUIRED",
+  "available_checks_passed": 19,
+  "available_checks_total": 20,
+  "pending_count": 10,
+  "SOC_start_end_pct": [
+    16.0,
+    9.715165556499908
+  ],
+  "SOC_end_difference_from_H2_pp": 5.5647851644099084,
+  "energy_kWh": {
+    "battery_terminal_discharge": 3.7318823290703254,
+    "battery_I2R": 0.07251979895717084,
+    "OCV_draw": 3.804417970375717,
+    "closure": -1.5842348220829194e-05,
+    "H2_terminal_discharge": 6.867106471975591
+  }
+}
+{
+  "boundary": "Generator Monitor channels only, not measured Plus physical result channels",
+  "monitor_waveform_checks": {
+    "source26kW_steady": true,
+    "source_profile_unshifted_RMSE_under0p1kW": true,
+    "source_OFF_before100_and_after536": true
+  },
+  "monitor_profile_RMSE_kW": 0.005003656003042603,
+  "maximum_monitor_based_DC_balance_kW": 0.049968602798436734,
+  "maximum_monitor_current_limit_residual_steady_A": 2.2737367544323206e-13,
+  "monitor_sign_max_W": 0.0,
+  "reported_generation_kWh": 3.1352244444444444,
+  "monitor_power_integral_kWh": 3.135224444444445,
+  "state_changes": [
+    {
+      "sample_time_s": 0.0,
+      "state": 0,
+      "generated_monitor_kW": 0.0,
+      "request_ON": 0.0
+    },
+    {
+      "sample_time_s": 100.01,
+      "state": 1,
+      "generated_monitor_kW": 0.0,
+      "request_ON": 1.0
+    },
+    {
+      "sample_time_s": 100.51,
+      "state": 2,
+      "generated_monitor_kW": 0.12,
+      "request_ON": 1.0
+    },
+    {
+      "sample_time_s": 101.81,
+      "state": 3,
+      "generated_monitor_kW": 26.0,
+      "request_ON": 1.0
+    },
+    {
+      "sample_time_s": 535.01,
+      "state": 4,
+      "generated_monitor_kW": 25.6,
+      "request_ON": 0.0
+    },
+    {
+      "sample_time_s": 535.53,
+      "state": 0,
+      "generated_monitor_kW": 0.0,
+      "request_ON": 0.0
+    }
+  ],
+  "raw_bytes_equal_to_H2": {
+    "BMS": false,
+    "Vehicle": false,
+    "RangeExtender": false,
+    "Wheel_FL": true,
+    "Wheel_FR": true
+  },
+  "same_wheel_hash_note": "FL/FR are byte-identical to submitted H2 wheels. Identical mechanical output is possible with unchanged unconstrained demand and deterministic model. Same-Job provenance cannot be proven from matching hashes/times; new Job Log and saved project/EFM requested."
+}

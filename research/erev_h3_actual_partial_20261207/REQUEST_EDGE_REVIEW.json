@@ -1,0 +1,66 @@
+{
+  "strict_frozen_gate": "FAIL, retained",
+  "mismatches": [
+    {
+      "export_time_s": 100.0,
+      "expected_request": 1.0,
+      "observed_request": 0.0
+    }
+  ],
+  "observed_first_ON_s": 100.01,
+  "observed_first_OFF_after_ON_s": 535.0,
+  "record_step_s": 0.01,
+  "issued_component_and_sync_step_s": 0.002,
+  "interpretation": "Single boundary mismatch is compatible with communication/output quantization and floating-point clock evaluation; actual kernel timing is not independently established. No clock tolerance or frozen criteria were changed.",
+  "compiled_C_accumulated_time_example": [
+    {
+      "index": 49999,
+      "nominal_time_s": 99.998,
+      "accumulated_time_s": 99.99799999994835,
+      "error_s": -5.1656456889759284e-11,
+      "compiled_request_ON": 0.0,
+      "ideal_nominal_request_ON": 0.0
+    },
+    {
+      "index": 50000,
+      "nominal_time_s": 100.0,
+      "accumulated_time_s": 99.99999999994834,
+      "error_s": -5.1656456889759284e-11,
+      "compiled_request_ON": 0.0,
+      "ideal_nominal_request_ON": 1.0
+    },
+    {
+      "index": 50001,
+      "nominal_time_s": 100.002,
+      "accumulated_time_s": 100.00199999994834,
+      "error_s": -5.1656456889759284e-11,
+      "compiled_request_ON": 1.0,
+      "ideal_nominal_request_ON": 1.0
+    },
+    {
+      "index": 267499,
+      "nominal_time_s": 534.998,
+      "accumulated_time_s": 534.9980000011727,
+      "error_s": 1.1726797310984693e-09,
+      "compiled_request_ON": 1.0,
+      "ideal_nominal_request_ON": 1.0
+    },
+    {
+      "index": 267500,
+      "nominal_time_s": 535.0,
+      "accumulated_time_s": 535.0000000011727,
+      "error_s": 1.1726797310984693e-09,
+      "compiled_request_ON": 0.0,
+      "ideal_nominal_request_ON": 0.0
+    },
+    {
+      "index": 267501,
+      "nominal_time_s": 535.0020000000001,
+      "accumulated_time_s": 535.0020000011726,
+      "error_s": 1.1725660442607477e-09,
+      "compiled_request_ON": 0.0,
+      "ideal_nominal_request_ON": 0.0
+    }
+  ],
+  "next_evidence": "same-Job physical FMU Plus export, current Job Log and executed saved PROJ/EFM; retain this strict failure and separate any later justified protocol erratum"
+}
