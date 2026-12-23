@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-23",
+  "source_commit": "21830e3bb22b3122a752eab6023c1203493052f1",
+  "scope": "Backup verification, no simulation or strategy change",
+  "archive_validation": {
+    "EREV_S0_Actual_20261207.zip": {
+      "sha256": "b0977f9788f5e64b0a4b638250f3bb22f726d33c8fda6d87edd8bb5d455b2765",
+      "bytes": 66334299,
+      "checkpoint_matches": true,
+      "crc": true,
+      "entries_verified": 34
+    },
+    "EREV_S2_Actual_20261207.zip": {
+      "sha256": "eb603d06dd4e5035263ff0cf441ec6a5285237fca1aa576a7a567c7466b4df4b",
+      "bytes": 68370723,
+      "checkpoint_matches": true,
+      "crc": true,
+      "entries_verified": 35
+    },
+    "EREV_SOC_Pair_120_Grade4_720s_20261207.zip": {
+      "sha256": "af76064f7ea4ac261f19460eb1aa1ce179ce4777f0c06667cbc1f110853eb5b0",
+      "bytes": 8775252,
+      "checkpoint_matches": true,
+      "crc": true,
+      "entries_verified": 31
+    },
+    "EREV_S1_120_Grade4_720s_20261207.zip": {
+      "sha256": "943d8927e6dc1734280ee0481aa496768f710a477417463dd7345dfc75a51142",
+      "bytes": 4547479,
+      "checkpoint_matches": true,
+      "crc": true,
+      "entries_verified": 25
+    },
+    "EREV_S1_Desktop_20261223.zip": {
+      "sha256": "9a5f2527ff7fe0d88175c59e473e912a2e9509f1fde833387034a8ae26b97377",
+      "bytes": 2017544,
+      "checkpoint_matches": true,
+      "crc": true,
+      "entries_verified": 14
+    }
+  },
+  "original_files_restored_byte_identical": {
+    "S0": 7,
+    "S2": 7
+  },
+  "local_tests": [
+    "test_baseline_and_mission_failure (__main__.AuditTests.test_baseline_and_mission_failure) ... ok",
+    "test_duplicate (__main__.AuditTests.test_duplicate) ... ok",
+    "test_omitted_check (__main__.AuditTests.test_omitted_check) ... ok",
+    "test_wrong_archive (__main__.AuditTests.test_wrong_archive) ... ok",
+    "test_wrong_next (__main__.AuditTests.test_wrong_next) ... ok",
+    "test_wrong_total (__main__.AuditTests.test_wrong_total) ... ok",
+    "",
+    "----------------------------------------------------------------------",
+    "Ran 6 tests in 1.665s",
+    "",
+    "OK"
+  ],
+  "actual_jobs_started": 0,
+  "unverified": [
+    "S0 and S2 original job logs and post-execution project hashes"
+  ]
+}

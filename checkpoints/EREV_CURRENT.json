@@ -1,0 +1,120 @@
+{
+  "as_of": "2026-12-23",
+  "baseline_commit": "21830e3bb22b3122a752eab6023c1203493052f1",
+  "total": 15,
+  "accepted": [
+    {
+      "id": "120kmh_4pct_600s_S0",
+      "directory": "research/erev_s0_actual_20261207",
+      "checkpoint": "checkpoints/EREV_S0_ACTUAL_20261207.md",
+      "evidence_sha256": {
+        "RESULT.json": "ae6dfdf31cdea3de65d725396afa6173a64f8d62e99bdd81cbe00ad2afebd3b5",
+        "RUN_COUNTS.json": "0acac87d534e9f4df7fffead89667138dd4c72002f1a97be20356cc519094d8b",
+        "RECEIVED_MANIFEST.json": "f5a3a83495613d8a5aa0fbdc16c99461a9d99afa7ad7a7754b4c94044463fc1f",
+        "SOURCE_RESPONSE_REVIEW.json": "e9c7d83b45f688bade61e01e78751e37cf126f8f4b91456ab01920e62b51d0aa",
+        "WINDOW_STATISTICS.csv": "03f4a703845ba48a7e911846ea18e9d2507aa7584be22bea26779f0bdc9256b9",
+        "RESULT_KO.md": "3472684a3bfe353d0a4817116296c4c3eda2a3d8b8ed00458d334cea09f4abbd",
+        "SHA256SUMS.txt": "cdf24c897f5e118dee8959f26732d4a585d172ae1ac73f8c8eff88fb42611d07"
+      },
+      "checks": [
+        "native_full720s_10ms_aligned",
+        "initial_SOC16",
+        "target_profile",
+        "native_RE_OFF",
+        "SOC_model_domain0to100",
+        "SOC_input_matches_BMS_after_initialization",
+        "exact_hysteresis_from_observed_input",
+        "start_counter_nonnegative_monotonic",
+        "DC_balance_max0p1kW",
+        "Plus_VI_consistency",
+        "same_bus_voltage",
+        "source_load_input",
+        "source_cap26p1kW",
+        "current_accounting_in_motor_limit_main",
+        "grade_source_and_apply4pct_main",
+        "road_altitude_same4pct_past20km",
+        "grade_force_main",
+        "wheel_storage_boundary",
+        "OCV_R_voltage_residual0p5V",
+        "OCV_energy_closure0p02kWh",
+        "FL_Tomega",
+        "FR_Tomega"
+      ],
+      "raw_gzip": {
+        "BMS": "d81856e6a814d921e30d1a6383d2f840acfb747b59244f476528b5878c862aea",
+        "Vehicle": "648a820bc770115e5c747f792480b5b25ae543edb3cb32e552b524f1f13cc796",
+        "RangeExtender": "d4bea106f1b03dfacafcbd89564f8bc102c399b55ad9a96d7f30f81aa95fd638",
+        "Wheel_FL": "daae15611676f4eb4c12a45a9c107a8657ff093a22fdb36a34b09ac855fa2984",
+        "Wheel_FR": "60934e62b35c1c0af22ea47ab9a948d822346baf32725bf90ccb2fb7dca50b55",
+        "Generator": "26cf3a90e404ceb52ae839c17ff32278d188b07e9492334c93472f0344691b76",
+        "FMU_Plus": "1fc639be096caa88c04a5cfa833ebb6a5840c7e6f457c10a8ab5e0d7ed7aa3fd"
+      },
+      "job_log": "NOT_SUPPLIED",
+      "saved_project": "NOT_SUPPLIED"
+    },
+    {
+      "id": "120kmh_4pct_600s_S2",
+      "directory": "research/erev_s2_actual_20261207",
+      "checkpoint": "checkpoints/EREV_S2_ACTUAL_20261207.md",
+      "evidence_sha256": {
+        "RESULT.json": "a06327115cc58d7e4f046fa230300ef46fde5cd76b7036d801decddfee06897d",
+        "RUN_COUNTS.json": "29be53f86b1207c578f664e20e888b2467ddb146cd42685c71114e3beec98189",
+        "RECEIVED_MANIFEST.json": "b1f9d005d3f788cbf4fc24721a97b76463dd2400a8d8e3bb2362a91e42940a13",
+        "SOURCE_RESPONSE_REVIEW.json": "e5c8611d86527e9ac7aaca9ca5484f3db52f0dcdd3556b0d778c7122c559c0ad",
+        "WINDOW_STATISTICS.csv": "1327f01f810fecbadf2b5f121fafd557c33040b22ec38ec1f003b3abbf225539",
+        "RESULT_KO.md": "8f0a24e0f261c0933f93a1df296a4bf127c00a9030f99945563bebff365c0ee7",
+        "SHA256SUMS.txt": "925bb6491360c13e9256d259f1e675285ccc83ad791d24d7746d3502293df44d"
+      },
+      "checks": [
+        "native_full720s_10ms_aligned",
+        "initial_SOC16",
+        "target_profile",
+        "native_RE_OFF",
+        "SOC_model_domain0to100",
+        "SOC_input_matches_BMS_after_initialization",
+        "exact_hysteresis_from_observed_input",
+        "start_counter_nonnegative_monotonic",
+        "DC_balance_max0p1kW",
+        "Plus_VI_consistency",
+        "same_bus_voltage",
+        "source_load_input",
+        "source_cap26p1kW",
+        "current_accounting_in_motor_limit_main",
+        "grade_source_and_apply4pct_main",
+        "road_altitude_same4pct_past20km",
+        "grade_force_main",
+        "wheel_storage_boundary",
+        "OCV_R_voltage_residual0p5V",
+        "OCV_energy_closure0p02kWh",
+        "FL_Tomega",
+        "FR_Tomega"
+      ],
+      "raw_gzip": {
+        "BMS": "55a5aa354c2ec3a2eeb5ddb7bacea0bcc9ac39030e1d6c99f80109e3a28be590",
+        "Vehicle": "52b5aa4ea972697681348364d91e26468fbf21672974a3df1533fb4cc2909dd9",
+        "RangeExtender": "c90dc47f03a754981e485f1c63e5c6bfcbc8725fcf4aa1ff76fffba58e96b30c",
+        "Wheel_FL": "12246689a2b84253dea405edb3c4fd2b85da8c2229271aa2cee9eceedd1b0a67",
+        "Wheel_FR": "473a5c7447cb9edaba97f7af0e06af48e991d7b0975b97a6c6dd356a730fb99b",
+        "Generator": "098a534d3a07210b5d8486c6b4ab1dcb4d1c952e9f29b107eeb11543b86156d8",
+        "FMU_Plus": "435b8c6f4450f15aac9360ef3cc2c1e04f61092f97e2ed87d9ef304a976c8aea"
+      },
+      "job_log": "NOT_SUPPLIED",
+      "saved_project": "NOT_SUPPLIED"
+    }
+  ],
+  "not_counted": [],
+  "next": {
+    "id": "120kmh_4pct_600s_S1",
+    "project": "EREV_Grade4_120_S1_720s.proj",
+    "case": "REEV_MBE / Cycle Run / ANL61905060",
+    "end_s": 720,
+    "step_s": 0.01,
+    "rows": 72001,
+    "generator_channels": 24,
+    "issue": "research/erev_s1_ready_20261207",
+    "checkpoint": "checkpoints/EREV_S1_READY_20261207.md",
+    "source": "research/erev_s1_desktop_20261223/S1_SOURCE.json",
+    "source_sha256": "1979f385436fbde3749609706aa2d2b5e83f334a2ee49c9b6af89c542fc76953",
+    "protocol_sha256": "8254b548239aa87125db35a8c35c5f118709265b4574511237342aad84fc25b4"
+  }
+}
