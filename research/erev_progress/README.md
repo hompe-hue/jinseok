@@ -2,6 +2,8 @@
 
 [현재 진행 현황](../../checkpoints/EREV_CURRENT.md) · [진행 기록](../../checkpoints/EREV_CURRENT.json) · [횟수 집계 기준](../../checkpoints/EREV_RESUME_AND_RUN_COUNTS_20261205.md)
 
+[2026-12-23 S1 실행 전 Windows 연결 점검과 Open 재개 절차](../../checkpoints/EREV_S1_OPEN_PENDING_20261223.md)
+
 ## 재개와 저장
 
 1. 최신 main 커밋과 현재 진행 기록을 읽고 Windows의 Job 목록을 대조한다. 같은 미션과 전략이 완료됐거나 이미 실행 중이면 재제출하지 않는다.
