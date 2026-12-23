@@ -38,6 +38,7 @@ def verify_raw(path, expected, size):
             lines += piece.count(b"\n")
             last = piece[-1:]
     require(length == size and checksum.hexdigest() == expected, f"raw SHA or bytes: {path}")
+    require(length > 0, "empty backup")
     return lines + int(last != b"\n") - 2
 
 
@@ -55,6 +56,11 @@ def check_case(a, previous, seen):
     require(res["strategy"] == cid.split("_")[-1] and res["status"] == "VALID_RESEARCH_CASE", "not a valid actual case " + cid)
     checks = res["integrity_checks"]
     require(bool(checks) and set(checks) == set(a["checks"]) and all(v is True for v in checks.values()), "integrity checks " + cid)
+    if cid=="120kmh_4pct_600s_S1":
+        expect = HERE/"desktop"/"S1_CHECKS.json"
+        require(digest(expect)=="02b2deaa08786a13e393831e9137b5c8751deb4a141dc0007db93434a9a71f3f" and sorted(checks)==read(expect), "S1 frozen checks")
+        require(a["issued"]["id"]==cid and a["issued"]["protocol_sha256"]==digest(ROOT/"research/erev_s1_ready_20261207/protocol/evaluate_s1_case.py"), "S1 evaluator changed")
+        require(not review["log_markers"].get("fatal") and a["capture_sha256"]==review["capture_sha256"], "S1 job or archive")
     require(count["completed"] == previous + [cid] and count["core_valid_cases"] == len(previous)+1 and
             count["core_remaining"] == 15-len(previous)-1 and count.get("core_planned_cases", count.get("core_total")) == 15, "count history " + cid)
     require(set(sources) == set(res["input_sha256"]) == set(a["raw_gzip"]) == ROLES, "not seven exports " + cid)
@@ -79,6 +85,24 @@ def check_case(a, previous, seen):
                              abs_tol=1e-7, rel_tol=1e-8), "phase aggregation " + cid)
     require(abs(res["closure_kWh"]) <= 0.02 and res["maximum_DC_residual_kW"] <= 0.1, "energy check " + cid)
     return res
+
+
+def verify_desktop():
+    kit=HERE/"desktop"
+    old=ROOT/"research/erev_s1_desktop_20261223"
+    fixed={"S0_RESULT.json":ROOT/"research/erev_s0_actual_20261207/RESULT.json",
+           "S2_RESULT.json":ROOT/"research/erev_s2_actual_20261207/RESULT.json",
+           "S1_SOURCE.json":old/"S1_SOURCE.json", "collect_s1.py":old/"collect_s1.py",
+           "AGENTS.md":ROOT/"AGENTS.md"}
+    expected={row.split("  ",1)[1]:row.split("  ",1)[0] for row in
+              (kit/"SHA256SUMS.txt").read_text(encoding="utf-8").splitlines()}
+    for name,sha in read(old/"S1_SOURCE.json")["frozen_sha256"].items():
+        require(expected[name]==sha,"issued kit mismatch "+name)
+    for name,path in list(fixed.items())+[(q.name,q) for q in kit.iterdir() if q.is_file() and q.name!="SHA256SUMS.txt"]:
+        require(digest(path)==expected[name],"desktop package mismatch "+name)
+        if name.endswith(".py"):
+            compile(path.read_bytes(),str(path),"exec")
+    require((ROOT/"checkpoints/EREV_CONTINUOUS_20261223.md").is_file(),"missing handoff")
 
 
 def validate(state):
@@ -140,12 +164,13 @@ def render(state, verified):
         lines += ["직전 결과의 커밋을 확인하고 다음 전략의 실행 파일과 판정기를 기존 기준으로 준비합니다. 아직 발급되지 않은 프로젝트로 실행하지 않습니다."]
     else:
         lines += ["기본 비교 종료 후 종합 해석과 재현성 검토를 진행합니다."]
-    lines += ["","[원본 백업](../research/erev_progress/raw) · [검사 절차](../research/erev_progress/README.md) · [진행 기록](EREV_CURRENT.json)",""]
+    lines += ["","[데스크톱 실행 묶음과 재개 방법](EREV_CONTINUOUS_20261223.md) · [연속 실행 운영 절차](../research/erev_progress/desktop/DESKTOP_TASK_KO.md) · [원본 백업](../research/erev_progress/raw) · [검사 절차](../research/erev_progress/README.md) · [진행 기록](EREV_CURRENT.json)",""]
     return "\n".join(lines)
 
 
 def run(write=False):
     state = read(CURRENT)
+    verify_desktop()
     results = validate(state)
     expected = render(state,results)
     if write:

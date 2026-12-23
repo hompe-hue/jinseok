@@ -1,0 +1,31 @@
+{
+  "actual_S1_runs": 0,
+  "scope": "Evaluation helper regression on archived S0/S2 traces and prior values. No S1 validation or Windows access.",
+  "references": [
+    {
+      "reference": "S0",
+      "window_metrics_matched": 50,
+      "onset_s": 462.86,
+      "over_25_99kW_s": 464.67,
+      "legacy_16_channel_generator_rejected": true,
+      "truncated_trace_rejected": true
+    },
+    {
+      "reference": "S2",
+      "window_metrics_matched": 50,
+      "onset_s": 75.61,
+      "over_25_99kW_s": 77.41,
+      "legacy_16_channel_generator_rejected": true,
+      "truncated_trace_rejected": true
+    }
+  ],
+  "energy_and_SOC_differences_matched": 3,
+  "frozen_evaluator_unchanged": true,
+  "old_job_capture_and_staging_rejected": [
+    "S0",
+    "S2"
+  ],
+  "s1_integrity_keys_read_from_frozen_evaluator": 32,
+  "live_windows_access": false,
+  "actual_new_jobs": 0
+}

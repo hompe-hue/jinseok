@@ -1,0 +1,10 @@
+연속 실행은 Windows에서 CRUISE M을 실제로 제어할 수 있는 ChatGPT 데스크톱 작업에서 시작합니다.
+권장 설정은 GPT-6.3 Astra Medium입니다. 필요한 앱과 작업 폴더에만 접근을 허용합니다.
+Windows 화면이 활성화되어 있어야 합니다. 압축 파일이나 Python 코드가 직접 마우스를 움직이지 않습니다.
+
+처음 실행할 때 보낼 메시지
+
+컴퓨터 사용으로 CRUISE M을 제어해 주세요. hompe-hue/jinseok의 최신 main에서 AGENTS.md와 checkpoints/EREV_CURRENT.json을 읽고, 완료된 Job을 제외한 첫 사례부터 직접 실행, 분석, 백업, 검증, 다음 프로젝트 준비와 실행을 반복해 주세요. 프로젝트 전달이나 매회 확인은 생략하고, 실제 접근 제약이나 연구 판단이 필요한 경우만 알려 주세요.
+
+로컬 지시문은 DESKTOP_TASK_KO.md입니다. 구버전의 한 건 후 정지 안내를 대체합니다.
+https://learn.chatgpt.com/docs/computer-use

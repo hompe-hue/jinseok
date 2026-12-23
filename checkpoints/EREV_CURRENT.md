@@ -17,4 +17,4 @@ S0와 S2의 Job Log 및 실행 후 저장한 프로젝트 해시는 미확보입
 
 해당 Job이 이미 있으면 이어서 처리합니다. 결과는 같은 Job의 CSV 7개, 파일당 72,001행, Generator Monitor는 시간 포함 25열입니다. Job Log도 보존합니다.
 
-[원본 백업](../research/erev_progress/raw) · [검사 절차](../research/erev_progress/README.md) · [진행 기록](EREV_CURRENT.json)
+[데스크톱 실행 묶음과 재개 방법](EREV_CONTINUOUS_20261223.md) · [연속 실행 운영 절차](../research/erev_progress/desktop/DESKTOP_TASK_KO.md) · [원본 백업](../research/erev_progress/raw) · [검사 절차](../research/erev_progress/README.md) · [진행 기록](EREV_CURRENT.json)
