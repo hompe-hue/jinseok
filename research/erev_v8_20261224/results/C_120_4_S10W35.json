@@ -1,5 +1,6 @@
 {
  "case": "C_120_4_S10W35",
+ "latch_replay_mismatch_samples": 0,
  "kind": "climb",
  "on": 10,
  "pth_kW": 35.0,
@@ -31,7 +32,7 @@
   "OCV_R_voltage_0p5V": true,
   "SOC_in_0_100": true,
   "source_cap": true,
-  "SOC_latch_matches": true,
+  "SOC_latch_switches_at_threshold_0p1": true,
   "request_is_OR": true,
   "speed_held_2kmh": true,
   "grade_applied": true

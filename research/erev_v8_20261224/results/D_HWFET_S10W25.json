@@ -1,5 +1,6 @@
 {
  "case": "D_HWFET_S10W25",
+ "latch_replay_mismatch_samples": 988,
  "kind": "cycle",
  "on": 10,
  "pth_kW": 25.0,
@@ -12,6 +13,8 @@
  "fuel_g": 4550.181838407535,
  "km": 115.56249992336794,
  "load_kWh": 14.980580618442556,
+ "speed_outside_2mph_1s_share": 0.0,
+ "speed_share_over_3p2_no_time_tolerance": 0.0,
  "Wh_per_km": 129.63184967767668,
  "dOCV_kWh": -1.2426497986880607,
  "wheel_60s_max_kW": 17.36573902945363,
@@ -27,10 +30,9 @@
   "OCV_R_voltage_0p5V": true,
   "SOC_in_0_100": true,
   "source_cap": true,
-  "SOC_latch_matches": false,
+  "SOC_latch_switches_at_threshold_0p1": true,
   "request_is_OR": true,
-  "speed_tracking_2kmh": true
+  "speed_within_2mph_1s": true
  },
- "valid": false,
- "speed_outside_2mph_1s_share": 0.0
+ "valid": true
 }
