@@ -1,0 +1,82 @@
+{
+ "frozen": "2026-12-23 before running",
+ "criterion": "net battery DC energy (t>20 s) or steady DC power within +-10 %; same as V7; no recalibration",
+ "loss_map": {
+  "sha256": "6c0b03539f4bfdf94d6e6a6056f8b9702be366a1a7f0f98963095fc0b3dfdc78",
+  "method": "EPA MOTO (GM motor-only map) + inverter map digitised from SAE 2022-01-0678 Fig.5; ABC keeps gear/differential loss",
+  "replaces": "EPA EDU hub-boundary map (gear losses counted twice)"
+ },
+ "aux_kW": 0.4,
+ "cases": [
+  {
+   "case": "NV1_HIGHLOAD_105_G595",
+   "src": "V7 same file, only loss maps changed",
+   "sha256": "35172e7306576f7ea75dc0426d5330b8b75602793f46a2cb0f546c2faa7313e5"
+  },
+  {
+   "case": "NV2_FLAT_105",
+   "src": "V7 same file, only loss maps changed",
+   "sha256": "d9eed3449cd5c8608260182fb966a860958d1c976fb78f867cc5a2bd9a5ae0a6"
+  },
+  {
+   "case": "N058b",
+   "soc0": 93.221,
+   "on": -1,
+   "off": 200,
+   "pth_W": 1000000000.0,
+   "T": 1489,
+   "genset_kg": 0,
+   "cap_Ah": 167.79,
+   "every": 50,
+   "sha256": "d00b8e74c4819b4567519ffa0e2c0e7158b29c5dccf4894a618800461ccddd78",
+   "LV_W_mean": null,
+   "old_initial_SOC": 93.22429977538289,
+   "note": "output interval 0.1 s (1 s refused by CRUISE M, run never started); physics unchanged"
+  },
+  {
+   "case": "N059b",
+   "soc0": 88.865,
+   "on": -1,
+   "off": 200,
+   "pth_W": 1000000000.0,
+   "T": 2221,
+   "genset_kg": 0,
+   "cap_Ah": 167.79,
+   "every": 50,
+   "sha256": "a4e8e4dd0f596b0d220d1df7e76f8e7dcd564c17f0b03a1f8b1ab3445fc8f65a",
+   "LV_W_mean": null,
+   "old_initial_SOC": 88.86348443694034,
+   "note": "output interval 0.1 s (1 s refused by CRUISE M, run never started); physics unchanged"
+  },
+  {
+   "case": "N060b",
+   "soc0": 81.253,
+   "on": -1,
+   "off": 200,
+   "pth_W": 1000000000.0,
+   "T": 3150,
+   "genset_kg": 0,
+   "cap_Ah": 167.79,
+   "every": 50,
+   "sha256": "50e22e9b5594ff4e51b349f563b8476ff851cc5eedc2a9cc5d31b2e62c475c22",
+   "LV_W_mean": 335.4450819175785,
+   "old_initial_SOC": null,
+   "note": "output interval 0.1 s (1 s refused by CRUISE M, run never started); physics unchanged"
+  },
+  {
+   "case": "N066b",
+   "soc0": 92.855,
+   "on": -1,
+   "off": 200,
+   "pth_W": 1000000000.0,
+   "T": 7630,
+   "genset_kg": 0,
+   "cap_Ah": 167.79,
+   "every": 50,
+   "sha256": "b6d19cc7c490f2277332e6e2bd9bc01f8cb17bda7530d912715c4a9a4d039911",
+   "LV_W_mean": 325.78516375399744,
+   "old_initial_SOC": 92.85225410468092,
+   "note": "output interval 0.1 s (1 s refused by CRUISE M, run never started); physics unchanged"
+  }
+ ]
+}
