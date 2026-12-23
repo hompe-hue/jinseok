@@ -1,0 +1,94 @@
+{
+ "frozen": "2026-12-23, before any of these cases was run",
+ "status": "direction approved by the user 2026-12-23; advisor approval pending",
+ "objective": "minimise generator terminal energy over 0-720 s",
+ "constraints": [
+  "SOC>=5% over 120-720 s",
+  "no speed shortfall >=2 km/h for 1 s",
+  "no wheel power shortfall >1 kW for 0.1 s"
+ ],
+ "decision": "engine start SOC threshold, 0.1 %p grid, initial SOC 16%, 26 kW, stop SOC = start + 3 %p",
+ "optimality_test": "adjacent pair: lower threshold must violate SOC 5%, upper must satisfy every constraint; otherwise the predicted optimum is rejected and reported as such",
+ "prediction_accuracy_test": "|end SOC actual - predicted| <= 0.05 %p",
+ "scope": "mission duration assumed known; same pack model used by prediction and CRUISE M, so this is not vehicle validation",
+ "cases": [
+  {
+   "case": "O_100_4_5p2",
+   "V": 100,
+   "G": 4,
+   "on": 5.2,
+   "off": 8.2,
+   "T": 720,
+   "sha256": "fe45f99f73289e877aa13b258d977b2ae3163737f89cd84e34d0e97ef4a302cf",
+   "cap": 26.0,
+   "parallel": 3,
+   "predicted_end_SOC": 4.982,
+   "expected_SOC_floor_ok": false
+  },
+  {
+   "case": "O_100_4_5p3",
+   "V": 100,
+   "G": 4,
+   "on": 5.3,
+   "off": 8.3,
+   "T": 720,
+   "sha256": "de4cede01ae51dc48e44a94de30d3da009d414a60c4592707c5b2463e6d75cc5",
+   "cap": 26.0,
+   "parallel": 3,
+   "predicted_end_SOC": 5.054,
+   "expected_SOC_floor_ok": true
+  },
+  {
+   "case": "O_120_4_9p4",
+   "V": 120,
+   "G": 4,
+   "on": 9.4,
+   "off": 12.4,
+   "T": 720,
+   "sha256": "cb6ec30360d4dab263017961decdb1f6a00c25254be9b63a97a25c2ad4b9c418",
+   "cap": 26.0,
+   "parallel": 3,
+   "predicted_end_SOC": 4.993,
+   "expected_SOC_floor_ok": false
+  },
+  {
+   "case": "O_120_4_9p5",
+   "V": 120,
+   "G": 4,
+   "on": 9.5,
+   "off": 12.5,
+   "T": 720,
+   "sha256": "c4bc30f800c58d48f040775b60da38ca5a439cda914eaf2ccd5b308e966d7403",
+   "cap": 26.0,
+   "parallel": 3,
+   "predicted_end_SOC": 5.047,
+   "expected_SOC_floor_ok": true
+  },
+  {
+   "case": "O_120_6_15p7",
+   "V": 120,
+   "G": 6,
+   "on": 15.7,
+   "off": 18.7,
+   "T": 720,
+   "sha256": "2d8e0015c6ecb57dcddf8f3a21da121a5e6ed79a2ce820c13d8174c66ca02b1b",
+   "cap": 26.0,
+   "parallel": 3,
+   "predicted_end_SOC": 4.965,
+   "expected_SOC_floor_ok": false
+  },
+  {
+   "case": "O_120_6_15p8",
+   "V": 120,
+   "G": 6,
+   "on": 15.8,
+   "off": 18.8,
+   "T": 720,
+   "sha256": "b1d513ac34581e7bd5d24d4b7ffbd0a05b4ac8e227c5184b03f1402227b48094",
+   "cap": 26.0,
+   "parallel": 3,
+   "predicted_end_SOC": 5.042,
+   "expected_SOC_floor_ok": true
+  }
+ ]
+}
