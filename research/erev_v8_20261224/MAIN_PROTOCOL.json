@@ -63,16 +63,16 @@
    "sha256_v7": "b6acaaf4f750aed1bd167e2c63630780dd206502775716e8450f9c9591b4c497"
   },
   {
-   "case": "C_100_6_S50",
+   "case": "C_100_6_S50x",
    "soc0": 60,
    "on": 50,
    "off": 55,
    "pth_W": 1000000000.0,
-   "T": 4620,
+   "T": 4860,
    "genset_kg": 120.0,
    "cap_Ah": 167.79,
    "every": 500,
-   "sha256": "9999492cf927d4071a01daf30d787a317eaa707f599e177ba134c8fe4a9e3dc4",
+   "sha256": "fc894a89ea34dd8ba96c316377f1afddd12461029406374c1773dbc356c4f66c",
    "kind": "climb",
    "V": 100,
    "G": 6,
@@ -81,19 +81,20 @@
     97,
     59.17
    ],
-   "sha256_v7": "8d32ca1ad44b2b06698db02768f8428783e73388f7f6138056c7404e7b1c9fe2"
+   "sha256_v7": "8d32ca1ad44b2b06698db02768f8428783e73388f7f6138056c7404e7b1c9fe2",
+   "note": "C_100_6_S50 with a later end time only; extended before it was run"
   },
   {
-   "case": "C_100_6_S10W35",
+   "case": "C_100_6_S10W35x",
    "soc0": 60,
    "on": 10,
    "off": 15,
    "pth_W": 35000.0,
-   "T": 5040,
+   "T": 5400,
    "genset_kg": 120.0,
    "cap_Ah": 167.79,
    "every": 500,
-   "sha256": "e307071a670c4f238b05012db53c74b5cbdb5985a234596421da090548950d5b",
+   "sha256": "536d641ade0b3e2e1ecb2a1dcfe55c7ba5ecfaf8b4d6af89e9612107f85800fc",
    "kind": "climb",
    "V": 100,
    "G": 6,
@@ -102,7 +103,8 @@
     97,
     59.17
    ],
-   "sha256_v7": "95e05755f5918b6ab5be314e0af066e89b556c6eb28eaeb2e57b6dd584046f79"
+   "sha256_v7": "95e05755f5918b6ab5be314e0af066e89b556c6eb28eaeb2e57b6dd584046f79",
+   "note": "C_100_6_S10W35 with a later end time only; the 5040 s run stopped at SOC 5.50 % and is kept as a partial result"
   },
   {
    "case": "C_100_6_L10",
