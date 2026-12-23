@@ -1,0 +1,12 @@
+{
+  "source_check": "PASS",
+  "source_checkpoint": "363fd2e919e899a27ae3d97f014be7146f0c4c5d",
+  "live_AVL_runs": 0,
+  "testing_scope": "Local file checks only. Existing S2 exports were used solely for rejection and a temporary structural fixture. No S1 research results generated or retained. No GUI access.",
+  "old_16_channels_rejected": "PASS",
+  "missing_component_rejected": "PASS",
+  "truncated_export_rejected": "PASS",
+  "structure_fixture_archive_and_original_bytes": "PASS",
+  "failed_log_flagged_no_numerical_claim": "PASS",
+  "missing_log_identified": "PASS"
+}
