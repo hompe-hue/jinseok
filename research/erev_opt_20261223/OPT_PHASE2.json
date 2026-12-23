@@ -1,0 +1,121 @@
+{
+ "frozen": "2026-12-23, before any of these cases was run",
+ "L_series": "120 km/h 6% held to 1020 s, engine requested from the start (SOC<=16): largest supply the source can give. Which net generator power keeps SOC>=5%? Bracket 35.0/35.5 kW; 26 kW must fail",
+ "B2P_series": "battery 96s2P (120 Ah) instead of 96s3P (180 Ah), vehicle mass, discharge power table and all other inputs unchanged; start-SOC bracket as in phase 1",
+ "not_run": "2P at 120 km/h 6%: SOC is predicted to reach 0% before 720 s even with immediate start",
+ "criteria": "same constraints as OPT_PHASE1.json; |end SOC actual - predicted| <= 0.05 %p",
+ "limits": "generator power scaled only by the cap of the virtual DC source; no engine map, thermal limit or added mass",
+ "fmu": {
+  "26p0": {
+   "guid": "{545c3fe8-b7f7-5d78-9602-7c24a2ed334d}",
+   "path": "C:/CRUISEM/EREV_Opt_20261223/EREV_Request26p0_MS1020.fmu",
+   "cap": 26.0,
+   "sha256": "07f2d2fae70c18c0dc42f344631a9f359d971fc605a9a96badfe4b6656c25604"
+  },
+  "35p0": {
+   "guid": "{31ee45c5-db46-5d56-b65b-bca5b94f8703}",
+   "path": "C:/CRUISEM/EREV_Opt_20261223/EREV_Request35p0_MS1020.fmu",
+   "cap": 35.0,
+   "sha256": "037bc65747f6b9b31822789093b76e41b4ee843cad764f98d6940b939e78dd0e"
+  },
+  "35p5": {
+   "guid": "{6ff25130-bbb3-5177-b78e-b34ec4f516b6}",
+   "path": "C:/CRUISEM/EREV_Opt_20261223/EREV_Request35p5_MS1020.fmu",
+   "cap": 35.5,
+   "sha256": "c19596f0ee3bf409d9233da9d7d93ec53ca0b9cb533ce8b9cf49dde6891fb72d"
+  }
+ },
+ "cases": [
+  {
+   "case": "L_120_6_15min_26p0kW",
+   "V": 120,
+   "G": 6,
+   "on": 16.0,
+   "off": 19.0,
+   "T": 1020,
+   "sha256": "d8c8eee2aae681402cf1118e557b56934a4d42dd044a56e7a0beb497979b1cd9",
+   "cap": 26.0,
+   "parallel": 3,
+   "predicted_end_SOC": 0.282,
+   "expected_SOC_floor_ok": false
+  },
+  {
+   "case": "L_120_6_15min_35p0kW",
+   "V": 120,
+   "G": 6,
+   "on": 16.0,
+   "off": 19.0,
+   "T": 1020,
+   "sha256": "32e357e5681109dddcf098c1b8179c934da5baf972ac2ea32756898b12292dc5",
+   "cap": 35.0,
+   "parallel": 3,
+   "predicted_end_SOC": 4.816,
+   "expected_SOC_floor_ok": false
+  },
+  {
+   "case": "L_120_6_15min_35p5kW",
+   "V": 120,
+   "G": 6,
+   "on": 16.0,
+   "off": 19.0,
+   "T": 1020,
+   "sha256": "6cbb6f6bc795b2ebbc08c321a41fa5b6cb178749a54ec00906845e8b94abf28a",
+   "cap": 35.5,
+   "parallel": 3,
+   "predicted_end_SOC": 5.064,
+   "expected_SOC_floor_ok": true
+  },
+  {
+   "case": "B2P_100_4_7p5",
+   "V": 100,
+   "G": 4,
+   "on": 7.5,
+   "off": 10.5,
+   "T": 720,
+   "sha256": "2b54d766cc49e1415bf143e05b662002ad3ee1484720e7dcb573752a122714d5",
+   "cap": 26.0,
+   "parallel": 2,
+   "predicted_end_SOC": 4.994,
+   "expected_SOC_floor_ok": false
+  },
+  {
+   "case": "B2P_100_4_7p6",
+   "V": 100,
+   "G": 4,
+   "on": 7.6,
+   "off": 10.6,
+   "T": 720,
+   "sha256": "0a878c5e95d44098b57aed5db5e4f40a018001c4f0e02eff8dcfc94d0f67e46f",
+   "cap": 26.0,
+   "parallel": 2,
+   "predicted_end_SOC": 5.067,
+   "expected_SOC_floor_ok": true
+  },
+  {
+   "case": "B2P_120_4_15p7",
+   "V": 120,
+   "G": 4,
+   "on": 15.7,
+   "off": 18.7,
+   "T": 720,
+   "sha256": "07eb704e663a731d56f2b54ca4839b6438ce1beb6c4becef60eeb0cf34c13013",
+   "cap": 26.0,
+   "parallel": 2,
+   "predicted_end_SOC": 4.904,
+   "expected_SOC_floor_ok": false
+  },
+  {
+   "case": "B2P_120_4_15p9",
+   "V": 120,
+   "G": 4,
+   "on": 15.9,
+   "off": 18.9,
+   "T": 720,
+   "sha256": "2e734e12fa7036d92e537b34db520570f1c563de014b878eabae34e71fd1712e",
+   "cap": 26.0,
+   "parallel": 2,
+   "predicted_end_SOC": 5.127,
+   "expected_SOC_floor_ok": true
+  }
+ ]
+}
