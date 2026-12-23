@@ -19,6 +19,12 @@ f=lambda x,k=1:'-' if x is None else f'{x:.{k}f}'
 V='\n'.join(f"| {v['name']} | {v['old']} | {v['new']:+.1f} % | {'통과' if abs(v['new'])<=10 else '미달'} |" for v in val)
 C='\n'.join(f"| {n} | {'정상' if r['valid'] else '확인 필요'} | {f(r.get('hold_min'))} | {f(r.get('gen_start_s'),0)} | {f(r.get('SOC_gen_start'))} | {f(r['gen_kWh'],2)} | {f(r['load_climb_kW'])} |" for n,r in res.items() if r['kind']=='climb')
 Y='\n'.join(f"| {n} | {'정상' if r['valid'] else '확인 필요'} | {f(r['Wh_per_km'])} | {f(r['L100_corr'],2)} | {r['starts']:.0f} | {'예' if r['wheel_latch_ever'] else '아니오'} | {f(r['wheel_60s_max_kW'])} |" for n,r in res.items() if r['kind']=='cycle')
+J=lambda p:json.load(open(W/p));es=[r for r in J('v8_entry_soc.json') if 'km' in r];ev=J('v8_ev_range.json')
+(D/'figures').mkdir(exist_ok=True)
+for p in (W/'fig').glob('fig_*.png'):shutil.copy2(p,D/'figures'/p.name)
+for n in('v8_entry_soc.json','v8_ev_range.json','v8val_066seg.json'):shutil.copy2(W/n,D/'results'/n)
+ES='\n'.join(f"| {r['V']} km/h {r['G']} % | {r['km']} km ({r['minutes']:.0f}분) | {r['S10']} | {r['S10W35']} | {r['S30']} |" for r in es)
+EV='\n'.join(f"| {k} | {v['S10']:.0f} | {v['S30']:.0f} | {v['S50']:.0f} |" for k,v in ev.items())
 todo=[c['case'] for c in MP['cases'] if c['case'] not in res]
 extra=(W/'handoff8_extra.md').read_text() if (W/'handoff8_extra.md').exists() else ''
 T=f'''# EREV 연구 인계 기록 (최신) · 2026-12-24
@@ -71,6 +77,33 @@ EPA EDU 맵은 기어와 반축 손실까지 포함한다. 그런데 차량 관�
 | 사례 | 검사 | Wh/km | 연비 L/100 km (SOC 보정) | 시동 횟수 | 휠파워 시동 작동 | 60초 평균 휠파워 최대 kW |
 |---|---|---:|---:|---:|---|---:|
 {Y or '| 아직 없음 | | | | | | |'}
+
+### 등판을 끝내는 데 필요한 진입 SOC (%)
+
+CRUISE M 등판 기록의 SOC 감소 속도로 계산했다. 직접 실행한 유지 시간을 0.1분 안팎으로 재현한다.
+
+| 조건 | 등판 길이 | SOC 10 % 시동 | + 휠파워 35 kW | SOC 30 % 시동 |
+|---|---|---:|---:|---:|
+{ES}
+
+### 시동 SOC별 전기 주행거리 (km, 100 %에서 시작, CRUISE M 전비로 계산)
+
+| 사이클 | SOC 10 % | SOC 30 % | SOC 50 % |
+|---|---:|---:|---:|
+{EV}
+
+휠파워 시동은 공식 사이클에서 작동하지 않으므로 SOC 10 % 시동의 전기 주행거리가 그대로다.
+
+### 해석과 주의
+
+- 유지 시간 증가폭(예: 39.1 → 72.9분)은 SOC 약 59 %에서 등판을 시작해 1시간 넘게 오르는 조건이다. 실제 도로에는 없는 길이이므로 이 값만 앞세우지 않는다.
+- 20 km 등판에서는 필요한 진입 SOC가 2~3 %p 줄고, 40 km에서는 약 10~12 %p 준다. 10 km 이하에서는 차이가 없다.
+- 진입 SOC가 30 % 이하이면 SOC 30 % 시동이 휠파워 시동보다 약 1분 길게 버틴다(60초 확인 시간 때문). 대신 SOC 30 % 시동은 전기 주행거리가 약 20 % 짧다. 휠파워 시동의 장점은 전기 주행거리를 줄이지 않고 비슷한 등판 성능을 얻는 것이다.
+- 대가가 있다. 배터리가 충분해 끝까지 오를 수 있는 등판에서도 발전하므로 연료를 쓴다. 20 km 등판에서 120 km/h 4 % 약 1.4 L, 100 km/h 6 % 약 1.8 L다. 그만큼 등판 뒤 SOC는 7~8 %p 높게 남는다.
+- 임계점은 60초 평균이 아니라 60초 연속 초과로 판정한다. WLTC에서 연속 초과 시간은 25 kW 31초, 20 kW 82초다. 따라서 이 차량에서는 20 kW면 WLTC에서 작동한다. 등판 휠파워는 45.2 kW와 47.3 kW라서 25~45 kW 사이의 임계점은 두 등판에서 같은 결과를 낸다(등판이 시작되면 휠파워가 한 번에 올라가기 때문). 이 부분은 신호 분석이며 25 kW와 45 kW 등판을 따로 실행하지는 않았다.
+- SOC 5 % 아래와 저SOC 배터리 출력 저하는 이 모델로 검증되지 않는다.
+
+그림: `research/erev_v8_20261224/figures/`
 
 ## 5. 이어서 할 때
 
