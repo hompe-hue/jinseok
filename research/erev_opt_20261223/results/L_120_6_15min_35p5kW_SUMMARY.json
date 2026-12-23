@@ -1,0 +1,16 @@
+{
+ "case": "L_120_6_15min_35p5kW",
+ "on": 16.0,
+ "status": "VALID_RESEARCH_CASE",
+ "failed": [],
+ "goal": true,
+ "SOC_end": 5.064182097227849,
+ "predicted": 5.064,
+ "SOC5_s": null,
+ "start_s": 0.01,
+ "starts": 1.0,
+ "gen_kWh": 10.044598755199386,
+ "load_kWh": 16.49433950277255,
+ "v_min": 119.95257573618372,
+ "short_max_kW": 1.2330406420346662e-06
+}

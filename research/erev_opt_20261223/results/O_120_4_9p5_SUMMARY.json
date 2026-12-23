@@ -1,0 +1,16 @@
+{
+ "case": "O_120_4_9p5",
+ "on": 9.5,
+ "status": "VALID_RESEARCH_CASE",
+ "failed": [],
+ "goal": true,
+ "SOC_end": 5.0465991762452544,
+ "predicted": 5.047,
+ "SOC5_s": null,
+ "start_s": 315.46,
+ "starts": 1.0,
+ "gen_kWh": 2.9133937087595263,
+ "load_kWh": 9.323494434860194,
+ "v_min": 119.96902723712527,
+ "short_max_kW": 8.160248938793302e-07
+}

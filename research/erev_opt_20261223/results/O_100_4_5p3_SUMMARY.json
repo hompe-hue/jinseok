@@ -1,0 +1,16 @@
+{
+ "case": "O_100_4_5p3",
+ "on": 5.3,
+ "status": "VALID_RESEARCH_CASE",
+ "failed": [],
+ "goal": true,
+ "SOC_end": 5.053886296610029,
+ "predicted": 5.054,
+ "SOC5_s": null,
+ "start_s": 671.75,
+ "starts": 1.0,
+ "gen_kWh": 0.34017422185872237,
+ "load_kWh": 6.758388308874038,
+ "v_min": 99.90636377951571,
+ "short_max_kW": 6.154911602607172e-07
+}

@@ -1,0 +1,16 @@
+{
+ "case": "B2P_100_4_7p5",
+ "on": 7.5,
+ "status": "VALID_RESEARCH_CASE",
+ "failed": [],
+ "goal": false,
+ "SOC_end": 4.993041392474852,
+ "predicted": 4.994,
+ "SOC5_s": 719.0376297298608,
+ "start_s": 374.87,
+ "starts": 1.0,
+ "gen_kWh": 2.4843363459497323,
+ "load_kWh": 6.758388308874038,
+ "v_min": 99.90636377951571,
+ "short_max_kW": 6.154911602607172e-07
+}
