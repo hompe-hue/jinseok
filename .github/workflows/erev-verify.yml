@@ -1,0 +1,27 @@
+name: EREV evidence check
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'checkpoints/EREV_*'
+      - 'research/erev_*/*'
+      - 'research/erev_*/**'
+      - 'README.md'
+      - 'AGENTS.md'
+      - '.github/workflows/erev-verify.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - name: Read the committed evidence
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - name: Compare run counts, frozen rules and original exports
+        run: python3 -B research/erev_progress/audit.py
+      - name: Check failure handling
+        run: python3 -B research/erev_progress/test_audit.py
