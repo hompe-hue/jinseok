@@ -1,0 +1,167 @@
+{
+ "issued": "2026-12-23 before results",
+ "rule_note": "120/6 target is 15 min; physical end kept 720 s because SOC 5% is predicted before 720 s for every strategy and model SOC reaches 0 before 1020 s",
+ "limit_A": "min(existing table, 530A*min(1,SOC/30)*(OCV-I*R)); assumption recorded in the 2026-10-17 deck, NOT measured",
+ "cases": [
+  {
+   "case": "E_120_4_S3",
+   "strategy": "S3",
+   "speed_kmh": 120,
+   "grade_pct": 4,
+   "limit": "M0",
+   "end_s": 720,
+   "source": "EREV_Grade4_120_S1_720s.proj.1.backup",
+   "sha256": "716791fe561761bb3e55b57e354791250c3e0d4d45c4fabbdbe344d33fd17567"
+  },
+  {
+   "case": "E_120_4_S4",
+   "strategy": "S4",
+   "speed_kmh": 120,
+   "grade_pct": 4,
+   "limit": "M0",
+   "end_s": 720,
+   "source": "EREV_Grade4_120_S1_720s.proj.1.backup",
+   "sha256": "3288458dd385832073d03b288919360c1d641707b0a16da1996eadb458555f10"
+  },
+  {
+   "case": "E_100_4_S1",
+   "strategy": "S1",
+   "speed_kmh": 100,
+   "grade_pct": 4,
+   "limit": "M0",
+   "end_s": 720,
+   "source": "EREV_Grade4_120_S1_720s.proj.1.backup",
+   "sha256": "f1bd9e101f57536a90acabd7aee3f8706d80762f0ad6eecfdf520566ea0414f8"
+  },
+  {
+   "case": "E_100_4_S2",
+   "strategy": "S2",
+   "speed_kmh": 100,
+   "grade_pct": 4,
+   "limit": "M0",
+   "end_s": 720,
+   "source": "EREV_Grade4_120_S0_720s.proj.1.backup",
+   "sha256": "373ea936f9919a4e47e8ad25c7d805be2f927087e3a2da3edcb299851a2c83be"
+  },
+  {
+   "case": "E_100_4_S3",
+   "strategy": "S3",
+   "speed_kmh": 100,
+   "grade_pct": 4,
+   "limit": "M0",
+   "end_s": 720,
+   "source": "EREV_Grade4_120_S1_720s.proj.1.backup",
+   "sha256": "50df62780cf970d0577eca591ffe78ed20d58375e4516a1e095028b1252d999a"
+  },
+  {
+   "case": "E_100_4_S4",
+   "strategy": "S4",
+   "speed_kmh": 100,
+   "grade_pct": 4,
+   "limit": "M0",
+   "end_s": 720,
+   "source": "EREV_Grade4_120_S1_720s.proj.1.backup",
+   "sha256": "aff1b783b63af6a77c0dd6f69bae656324710a5eca56186ab937a3604adce4ed"
+  },
+  {
+   "case": "E_120_6_S0",
+   "strategy": "S0",
+   "speed_kmh": 120,
+   "grade_pct": 6,
+   "limit": "M0",
+   "end_s": 720,
+   "source": "EREV_Grade4_120_S0_720s.proj.1.backup",
+   "sha256": "45b4662d672ff653cea1f6b73acf7dc13590bb193da3c90f90cb94b0c136e849"
+  },
+  {
+   "case": "E_120_6_S1",
+   "strategy": "S1",
+   "speed_kmh": 120,
+   "grade_pct": 6,
+   "limit": "M0",
+   "end_s": 720,
+   "source": "EREV_Grade4_120_S1_720s.proj.1.backup",
+   "sha256": "3e855f26ecd06c0a2f5072e3cd71291c01fd1676e2255c719ef06dd360b7863e"
+  },
+  {
+   "case": "E_120_6_S2",
+   "strategy": "S2",
+   "speed_kmh": 120,
+   "grade_pct": 6,
+   "limit": "M0",
+   "end_s": 720,
+   "source": "EREV_Grade4_120_S0_720s.proj.1.backup",
+   "sha256": "57efa71be35b08b7ce1c21acdb7192c9f457e48c28c3c26ed7196b0da6e1f47a"
+  },
+  {
+   "case": "E_120_6_S3",
+   "strategy": "S3",
+   "speed_kmh": 120,
+   "grade_pct": 6,
+   "limit": "M0",
+   "end_s": 720,
+   "source": "EREV_Grade4_120_S1_720s.proj.1.backup",
+   "sha256": "72391e27e9fb4b446c19b3e5a34f328d6a310524db040d423e31cb87af65239c"
+  },
+  {
+   "case": "E_120_6_S4",
+   "strategy": "S4",
+   "speed_kmh": 120,
+   "grade_pct": 6,
+   "limit": "M0",
+   "end_s": 720,
+   "source": "EREV_Grade4_120_S1_720s.proj.1.backup",
+   "sha256": "23d834d5a9e751125d0d39005f364054533e634557a1235eb12bdd19116452f0"
+  },
+  {
+   "case": "E_120_4_S0_LimA",
+   "strategy": "S0",
+   "speed_kmh": 120,
+   "grade_pct": 4,
+   "limit": "A",
+   "end_s": 720,
+   "source": "EREV_Grade4_120_S0_720s.proj.1.backup",
+   "sha256": "80e681bdd553a0be677b9b58ccbd41b1d3b8b8637ca616d8c3f7e216ce78bfb5"
+  },
+  {
+   "case": "E_120_4_S1_LimA",
+   "strategy": "S1",
+   "speed_kmh": 120,
+   "grade_pct": 4,
+   "limit": "A",
+   "end_s": 720,
+   "source": "EREV_Grade4_120_S1_720s.proj.1.backup",
+   "sha256": "1dfdc324169d68337f4eebfeb1785ab60cc135bbd82f4fd2c3b457d8b8c61f89"
+  },
+  {
+   "case": "E_120_4_S2_LimA",
+   "strategy": "S2",
+   "speed_kmh": 120,
+   "grade_pct": 4,
+   "limit": "A",
+   "end_s": 720,
+   "source": "EREV_Grade4_120_S0_720s.proj.1.backup",
+   "sha256": "992e48e8f8389385545d0f33aec6058586ca69672904934b280281bb7c8c0fb7"
+  },
+  {
+   "case": "E_120_4_S3_LimA",
+   "strategy": "S3",
+   "speed_kmh": 120,
+   "grade_pct": 4,
+   "limit": "A",
+   "end_s": 720,
+   "source": "EREV_Grade4_120_S1_720s.proj.1.backup",
+   "sha256": "30fd328cd1160948caedaf3eb61ebd8756b98832db0165638a725facac7335bc"
+  },
+  {
+   "case": "E_120_4_S4_LimA",
+   "strategy": "S4",
+   "speed_kmh": 120,
+   "grade_pct": 4,
+   "limit": "A",
+   "end_s": 720,
+   "source": "EREV_Grade4_120_S1_720s.proj.1.backup",
+   "sha256": "bdd6f710a5f289521ef1b52c73eab7d6a27bff73f992e11a6f25a0fb2f88ddba"
+  }
+ ]
+}

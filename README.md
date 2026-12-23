@@ -1,5 +1,7 @@
 ## EREV 연구 재개
 
+> **2026-12-23 최신 인계:** [전략 비교 진행 상황과 이어서 할 일](checkpoints/EREV_HANDOFF_LATEST.md) · 원계획 4/15건, 출력 제한 민감도 0/5건 완료. 아래 현황보다 이 문서를 먼저 읽습니다.
+
 **[현재 완료 현황과 다음 실행](checkpoints/EREV_CURRENT.md)** · [진행 기록](checkpoints/EREV_CURRENT.json) · [검사 절차](research/erev_progress/README.md)
 
 실행 전에 최신 main과 해당 Job을 확인하고, 결과 분석과 원본 백업을 검증한 다음 이어갑니다. 아래 기록은 작성 당시의 이력입니다.

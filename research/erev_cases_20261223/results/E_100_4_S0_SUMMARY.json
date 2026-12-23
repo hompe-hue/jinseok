@@ -1,0 +1,23 @@
+{
+ "case": "E_100_4_S0",
+ "strategy": "S0",
+ "V": 100.0,
+ "G": 4.0,
+ "limit": "M0",
+ "status": "VALID_RESEARCH_CASE",
+ "failed": [],
+ "checks": 23,
+ "SOC_end": 5.56194935377809,
+ "SOC5_s": null,
+ "starts": 1.0,
+ "gen_kWh": 0.6304353065241078,
+ "bat_kWh": 6.127952995591729,
+ "load_kWh": 6.758388308874038,
+ "v_min": 99.90636377951571,
+ "speed_fail": null,
+ "wheel_short": null,
+ "short_s": 0.0,
+ "short_max_kW": 6.154911602607172e-07,
+ "I2R": 0.15298695469428844,
+ "OCV": 6.28096770514761
+}
