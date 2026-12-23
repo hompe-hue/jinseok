@@ -1,0 +1,92 @@
+{
+  "status": "VALID_RESEARCH_CASE",
+  "strategy": "S3",
+  "integrity_checks": {
+    "native_full720s_10ms_aligned": true,
+    "initial_SOC16": true,
+    "target_profile": true,
+    "native_RE_OFF": true,
+    "SOC_model_domain0to100": true,
+    "SOC_input_matches_BMS_after_initialization": true,
+    "request_rule_from_observed_signals": true,
+    "start_counter_nonnegative_monotonic": true,
+    "DC_balance_max0p1kW": true,
+    "Plus_VI_consistency": true,
+    "same_bus_voltage": true,
+    "source_load_input": true,
+    "source_cap26p1kW": true,
+    "current_accounting_in_motor_limit_main": true,
+    "grade_source_and_apply4pct_main": true,
+    "road_altitude_same4pct_past20km": true,
+    "grade_force_main": true,
+    "wheel_storage_boundary": true,
+    "OCV_R_voltage_residual0p5V": true,
+    "OCV_energy_closure0p02kWh": true,
+    "discharge_table_as_issued": true,
+    "FL_Tomega": true,
+    "FR_Tomega": true
+  },
+  "mission_outcome": {
+    "SOC5_reference_time_s": 623.5391536639929,
+    "SOC5_reference_elapsed_from120_s": 503.5391536639929,
+    "SOC_reserve5_satisfied_entire_main": false,
+    "persistent_speed_failure_atleast2kmh_1s": {
+      "first_time_s": 483.01,
+      "confirmed_last_s": 484.85,
+      "duration_s": 1.8400000000000318
+    },
+    "goal_reference_wheel_shortfall_over1kW_0p1s": {
+      "first_time_s": 384.95,
+      "confirmed_last_s": 390.5,
+      "duration_s": 5.550000000000011
+    },
+    "qualified_DC_infeasibility_over1kW_0p1s": null,
+    "qualified_DC_main_coverage_fraction": 0.8135697738371027,
+    "speed_event_scope": "None means no observed persistent event through720s, not infinite endurance",
+    "wheel_reference_scope": "Offline same-goal steady mission reference, not a live prelimit wheel signal; not provided to either controller",
+    "SOC5_scope": "Reserve criterion, not a forced model stop or proof of physical speed failure"
+  },
+  "mission_goal_all_satisfied": false,
+  "observed_reserve_speed_wheel_goal_satisfied": false,
+  "aggregate_unknown_rule": "null if the observed base goals pass but DC qualification coverage is below95%; unknown is not success",
+  "initial_end_SOC_pct": [
+    16.0,
+    3.9336063156688543
+  ],
+  "starts": 15.0,
+  "phase_energy": {
+    "approach": {
+      "battery_terminal_kWh": 1.135441200309309,
+      "generator_terminal_kWh": 0.0,
+      "load_terminal_kWh": 1.1354411998052534
+    },
+    "sustained": {
+      "battery_terminal_kWh": 5.899455116734472,
+      "generator_terminal_kWh": 2.2876910411774767,
+      "load_terminal_kWh": 8.187146268827227
+    },
+    "whole": {
+      "battery_terminal_kWh": 7.034896317043781,
+      "generator_terminal_kWh": 2.2876910411774767,
+      "load_terminal_kWh": 9.322587468632479
+    }
+  },
+  "OCV_draw_kWh": 7.242792411043274,
+  "I2R_kWh": 0.2078545010774559,
+  "closure_kWh": -4.159292203631537e-05,
+  "maximum_DC_residual_kW": 3.32297203442522e-06,
+  "fuel": "NOT_EVALUATED; native RE fuel0 is not zero virtual-source fuel",
+  "terminal_SOC_comparison_rule": "If pair difference exceeds0.1pp, report OCV storage difference; do not compare fuel as equal terminal resource",
+  "forecast_scope": "Separate offline predictions; no post-fit correction of actual traces",
+  "provenance": "Current Job Log/saved project hash review separate from numeric case integrity",
+  "count_rule": "A valid complete case counts toward15 even if its mission reserve goal fails; invalid data/controller integrity does not count",
+  "input_sha256": {
+    "BMS": "92efeaa3a12377726dba2291eb11d711801da03020d15dd0f3797024e9a71f61",
+    "Vehicle": "d5b081195607921d98878b2a79af1180d292e35450b27d935be680bb45865a34",
+    "RangeExtender": "448a5cb88470b0bd38e2f059d122f4d7e3537e1a09312db18e6b9bdd4aef4614",
+    "Wheel_FL": "e7bf661b6eb3ee38580bf4c875716af4e1d9d2aa8edd7f553691454b68bff652",
+    "Wheel_FR": "80916c16aaa7d8e8dbc7c18a568d1dd355b9a22ef20652fdf6ea9f3b30e3a388",
+    "Generator": "f9c8b8666dae30b4a6074af3ba1988129be694ed4348fecc3c25b262292d02c3",
+    "FMU_Plus": "45c0f95d9afd0bc14c6310c5b7dd2fc77992fa0d4d86bd35f1966fd7de90ad70"
+  }
+}

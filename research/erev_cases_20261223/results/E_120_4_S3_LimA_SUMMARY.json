@@ -1,0 +1,31 @@
+{
+ "case": "E_120_4_S3_LimA",
+ "strategy": "S3",
+ "V": 120.0,
+ "G": 4.0,
+ "limit": "A",
+ "status": "VALID_RESEARCH_CASE",
+ "failed": [],
+ "checks": 23,
+ "SOC_end": 3.9336063156688543,
+ "SOC5_s": 623.5391536639929,
+ "starts": 15.0,
+ "gen_kWh": 2.2876910411774767,
+ "bat_kWh": 7.034896317043781,
+ "load_kWh": 9.322587468632479,
+ "v_min": 117.03607103074305,
+ "speed_fail": {
+  "first_time_s": 483.01,
+  "confirmed_last_s": 484.85,
+  "duration_s": 1.8400000000000318
+ },
+ "wheel_short": {
+  "first_time_s": 384.95,
+  "confirmed_last_s": 390.5,
+  "duration_s": 5.550000000000011
+ },
+ "short_s": 71.75,
+ "short_max_kW": 13.842010541893334,
+ "I2R": 0.2078545010774559,
+ "OCV": 7.242792411043274
+}
