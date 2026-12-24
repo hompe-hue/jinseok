@@ -1,0 +1,17 @@
+{
+ "job": "TR_D_WLTC_W40_T30",
+ "seq": 29,
+ "source": "D_WLTC_S10W25",
+ "source_sha256": "d7be8bf354cb7cc6f37712a1a75de009db31a03a39898e3d29d405e5ab1fe806",
+ "project_sha256": "a4f28fced443c83433d7cd98da3eb119897eeea0785fc13e99137906d7f69ef1",
+ "changed_statements": [
+  "-        if (s1_wheel > 25000.0)",
+  "+        if (s1_wheel > 40000.0)",
+  "-            if (realTime - y[9] + 0.000000001 >= 60.0) { y[8] = 1.0; y[9] = -1.0; }",
+  "+            if (realTime - y[9] + 0.000000001 >= 30.0) { y[8] = 1.0; y[9] = -1.0; }",
+  "-        if (s1_wheel < 20000.0)",
+  "+        if (s1_wheel < 35000.0)"
+ ],
+ "only_request_function_differs": true,
+ "prepared": "2026-12-24 14:46 KST"
+}
