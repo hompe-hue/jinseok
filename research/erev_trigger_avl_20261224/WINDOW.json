@@ -1,0 +1,168 @@
+{
+ "longest_s_above_H": {
+  "25": {
+   "WLTC": 32.0,
+   "US06": 17.3,
+   "FTP75": 10.8,
+   "HWFET": 4.6,
+   "accel_to_100_before_climb": 18.1,
+   "accel_to_120_before_climb": 28.2
+  },
+  "30": {
+   "WLTC": 25.3,
+   "US06": 14.3,
+   "FTP75": 4.0,
+   "HWFET": 2.5,
+   "accel_to_100_before_climb": 12.3,
+   "accel_to_120_before_climb": 23.4
+  },
+  "35": {
+   "WLTC": 19.4,
+   "US06": 13.2,
+   "FTP75": 2.8,
+   "HWFET": 0.0,
+   "accel_to_100_before_climb": 7.4,
+   "accel_to_120_before_climb": 18.8
+  },
+  "40": {
+   "WLTC": 12.9,
+   "US06": 9.6,
+   "FTP75": 1.0,
+   "HWFET": 0.0,
+   "accel_to_100_before_climb": 2.8,
+   "accel_to_120_before_climb": 15.1
+  },
+  "45": {
+   "WLTC": 7.2,
+   "US06": 8.7,
+   "FTP75": 0.0,
+   "HWFET": 0.0,
+   "accel_to_100_before_climb": 0.0,
+   "accel_to_120_before_climb": 11.6
+  }
+ },
+ "T_at_5pct_SOC_s": {
+  "25": {
+   "P_100_6": 117.9,
+   "P_120_4": 147.5
+  },
+  "30": {
+   "P_100_6": 117.7,
+   "P_120_4": 147.3
+  },
+  "35": {
+   "P_100_6": 117.4,
+   "P_120_4": 147.0
+  },
+  "40": {
+   "P_100_6": 117.0,
+   "P_120_4": 146.6
+  },
+  "45": {
+   "P_100_6": 115.8,
+   "P_120_4": 145.8
+  }
+ },
+ "fuel_two_climbs_g": {
+  "H25_T15": {
+   "raw": 2899.9,
+   "battery_energy_used_kWh": 9.967,
+   "corrected": 5734.1
+  },
+  "H30_T15": {
+   "raw": 2762.7,
+   "battery_energy_used_kWh": 10.475,
+   "corrected": 5741.4
+  },
+  "H35_T15": {
+   "raw": 2753.9,
+   "battery_energy_used_kWh": 10.509,
+   "corrected": 5742.3
+  },
+  "H40_T15": {
+   "raw": 2746.1,
+   "battery_energy_used_kWh": 10.539,
+   "corrected": 5743.0
+  },
+  "H45_T15": {
+   "raw": 2642.0,
+   "battery_energy_used_kWh": 10.929,
+   "corrected": 5749.7
+  },
+  "H25_T30": {
+   "raw": 2589.8,
+   "battery_energy_used_kWh": 11.129,
+   "corrected": 5754.3
+  },
+  "H30_T30": {
+   "raw": 2589.0,
+   "battery_energy_used_kWh": 11.132,
+   "corrected": 5754.4
+  },
+  "H35_T30": {
+   "raw": 2587.9,
+   "battery_energy_used_kWh": 11.136,
+   "corrected": 5754.5
+  },
+  "H40_T30": {
+   "raw": 2586.2,
+   "battery_energy_used_kWh": 11.143,
+   "corrected": 5754.7
+  },
+  "H45_T30": {
+   "raw": 2582.2,
+   "battery_energy_used_kWh": 11.158,
+   "corrected": 5755.0
+  },
+  "H25_T60": {
+   "raw": 2470.3,
+   "battery_energy_used_kWh": 11.586,
+   "corrected": 5764.9
+  },
+  "H30_T60": {
+   "raw": 2469.5,
+   "battery_energy_used_kWh": 11.589,
+   "corrected": 5764.9
+  },
+  "H35_T60": {
+   "raw": 2468.4,
+   "battery_energy_used_kWh": 11.594,
+   "corrected": 5765.0
+  },
+  "H40_T60": {
+   "raw": 2466.7,
+   "battery_energy_used_kWh": 11.6,
+   "corrected": 5765.2
+  },
+  "H45_T60": {
+   "raw": 2462.7,
+   "battery_energy_used_kWh": 11.615,
+   "corrected": 5765.5
+  },
+  "H25_T90": {
+   "raw": 2350.8,
+   "battery_energy_used_kWh": 12.044,
+   "corrected": 5775.5
+  },
+  "H30_T90": {
+   "raw": 2349.9,
+   "battery_energy_used_kWh": 12.047,
+   "corrected": 5775.5
+  },
+  "H35_T90": {
+   "raw": 2348.8,
+   "battery_energy_used_kWh": 12.051,
+   "corrected": 5775.6
+  },
+  "H40_T90": {
+   "raw": 2347.1,
+   "battery_energy_used_kWh": 12.058,
+   "corrected": 5775.8
+  },
+  "H45_T90": {
+   "raw": 2343.2,
+   "battery_energy_used_kWh": 12.073,
+   "corrected": 5776.1
+  }
+ }
+}
