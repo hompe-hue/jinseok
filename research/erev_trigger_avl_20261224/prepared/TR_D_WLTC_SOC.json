@@ -1,0 +1,15 @@
+{
+ "job": "TR_D_WLTC_SOC",
+ "seq": 1,
+ "source": "D_WLTC_S10W25",
+ "source_sha256": "d7be8bf354cb7cc6f37712a1a75de009db31a03a39898e3d29d405e5ab1fe806",
+ "project_sha256": "be9fba7c52dd7b2b02f3b97269da40a2555bf7a94e5a66833681cc8482b1284e",
+ "changed_statements": [
+  "-        if (s1_wheel > 25000.0)",
+  "+        if (s1_wheel > 1000000000.0)",
+  "-        if (s1_wheel < 20000.0)",
+  "+        if (s1_wheel < 999995000.0)"
+ ],
+ "only_request_function_differs": true,
+ "prepared": "2026-12-24 11:36 KST"
+}

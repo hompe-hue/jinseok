@@ -1,10 +1,10 @@
 {
   "study": "TR_20261224",
   "base_commit": "736460fbc2953fa295739cd55633a797f30b3c05",
-  "phase": "PREFLIGHT",
+  "phase": "RUNNING",
   "next_seq": 1,
   "next_job": "TR_D_WLTC_SOC",
-  "active_job": null,
+  "active_job": "TR_D_WLTC_SOC",
   "queue_rows": 64,
   "new_runs_planned_before_confirmation": 61,
   "new_runs_verified": 0,
@@ -12,5 +12,6 @@
   "selected": null,
   "confirmation": [],
   "last_verified": null,
-  "note": "Plan only. Reconcile local jobs and remote results before any run."
+  "note": "Plan only. Reconcile local jobs and remote results before any run.",
+  "new_runs_remaining": 61
 }
