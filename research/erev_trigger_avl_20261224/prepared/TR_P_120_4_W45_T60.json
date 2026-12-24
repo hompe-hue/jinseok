@@ -1,0 +1,15 @@
+{
+ "job": "TR_P_120_4_W45_T60",
+ "seq": 19,
+ "source": "P_120_4_S10W35",
+ "source_sha256": "73fc959d873e800d72be81961fb156b9611187a0f31bde4789db5035d9152dae",
+ "project_sha256": "1d6ccb0274cba3349bafb5185e09cf97f576eda4c1a2d34e18d379789913b6a5",
+ "changed_statements": [
+  "-        if (s1_wheel > 35000.0)",
+  "+        if (s1_wheel > 45000.0)",
+  "-        if (s1_wheel < 30000.0)",
+  "+        if (s1_wheel < 40000.0)"
+ ],
+ "only_request_function_differs": true,
+ "prepared": "2026-12-24 13:44 KST"
+}
