@@ -1,0 +1,87 @@
+{
+  "validation_pct": [
+    7.77,
+    1.02,
+    1.23,
+    4.25,
+    5.17,
+    1.58
+  ],
+  "main_valid": 24,
+  "additional_valid": 4,
+  "cycle_power_latch_hits": 0,
+  "SOC_replay_disagreements": {
+    "D_HWFET_S10W25": 988,
+    "D_HWFET_S30W25": 978,
+    "D_US06_S50W25": 698
+  },
+  "protocol_map_hash": "6c0b03539f4bfdf94d6e6a6056f8b9702be366a1a7f0f98963095fc0b3dfdc78",
+  "rounded_csv_hash": "3c7118e57b771944ecdbd3d5c4d7fc0c6ee93e3d6df63e0735d4bfc844f87f96",
+  "drive4_mean_pct": 3.0575,
+  "drive4_sample_sd_pp": 1.9499978632466926,
+  "radius_rpm_relative_pct": 2.866242038216571,
+  "pairs": {
+    "120_4": {
+      "entry_pct": 15.028433611649497,
+      "pre_pct": [
+        4.755640350949112,
+        6.582383248439304
+      ],
+      "post_pct": [
+        4.3728913663979885,
+        6.202442330569173
+      ],
+      "post_delta_pp": 1.829550964171185,
+      "W35_margin_pp": 1.2024423305691734,
+      "accel_draw_pp": [
+        0.3827489845511236,
+        0.3799409178701305
+      ],
+      "gen_mean_accel_window_kW": [
+        26.0,
+        26.0
+      ],
+      "delta_whole_run_gen_kWh": 0.9531455555555559,
+      "delta_fuel_L_if_equal_starts": 0.35146605231729067,
+      "additional_L_per_retained_pp": 0.1921050898281537,
+      "above25kW_s_after_grade": [
+        194.29999999999998,
+        62.400000000000006
+      ],
+      "approx_fixed_comparator_pct": 13.413537794012191,
+      "low_entry_pct": 11.741057691296513,
+      "low_entry_gain_s": 6.993489104363473
+    },
+    "100_6": {
+      "entry_pct": 15.01877583547771,
+      "pre_pct": [
+        4.139355632081601,
+        6.119835808999644
+      ],
+      "post_pct": [
+        3.808253460725233,
+        5.791342920952572
+      ],
+      "post_delta_pp": 1.983089460227339,
+      "W35_margin_pp": 0.7913429209525722,
+      "accel_draw_pp": [
+        0.3311021713563682,
+        0.3284928880470721
+      ],
+      "gen_mean_accel_window_kW": [
+        26.0,
+        26.0
+      ],
+      "delta_whole_run_gen_kWh": 1.0361433333333339,
+      "delta_fuel_L_if_equal_starts": 0.3820709280748665,
+      "additional_L_per_retained_pp": 0.19266449433454522,
+      "above25kW_s_after_grade": [
+        206.00000000000003,
+        62.5
+      ],
+      "approx_fixed_comparator_pct": 13.49608899218957,
+      "low_entry_pct": 12.057421284181792,
+      "low_entry_gain_s": 28.25696903761834
+    }
+  }
+}
