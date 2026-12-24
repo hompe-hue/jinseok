@@ -1,0 +1,17 @@
+{
+ "job": "TR_D_HWFET_W45_T90",
+ "seq": 67,
+ "source": "D_HWFET_S10W25",
+ "source_sha256": "6cf0c03b87b110ac04ef4631601649d2b8f5c3172522ba5c359aade4fc2ca427",
+ "project_sha256": "d892a7cc28acbea30fe5439825545019c273652d1fcb26aed76261cd7f9bd747",
+ "changed_statements": [
+  "-        if (s1_wheel > 25000.0)",
+  "+        if (s1_wheel > 45000.0)",
+  "-            if (realTime - y[9] + 0.000000001 >= 60.0) { y[8] = 1.0; y[9] = -1.0; }",
+  "+            if (realTime - y[9] + 0.000000001 >= 90.0) { y[8] = 1.0; y[9] = -1.0; }",
+  "-        if (s1_wheel < 20000.0)",
+  "+        if (s1_wheel < 40000.0)"
+ ],
+ "only_request_function_differs": true,
+ "prepared": "2026-12-24 19:23 KST"
+}
