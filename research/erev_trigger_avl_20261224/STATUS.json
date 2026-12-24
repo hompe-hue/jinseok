@@ -4,7 +4,7 @@
   "phase": "RUNNING",
   "next_seq": 63,
   "next_job": "TR_P_100_6_W45_T90",
-  "active_job": null,
+  "active_job": "TR_P_100_6_W45_T90",
   "queue_rows": 64,
   "new_runs_planned_before_confirmation": 61,
   "new_runs_verified": 59,
