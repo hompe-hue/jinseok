@@ -1,0 +1,28 @@
+{
+ "case": "P_100_6_S10W35",
+ "SOC_climb_start": 15.01877583547771,
+ "climb_km_at_accel": 20.020938902094336,
+ "SOC_before_accel": 6.119835808999644,
+ "SOC_after_accel": 5.791342920952572,
+ "gen_start_s_after_climb": 62.5,
+ "SOC5_min_after_climb": null,
+ "battery_peak_kW": 74.93043382733693,
+ "load_peak_kW": 100.93014654697947,
+ "gen_kW_during_accel": 26.0,
+ "battery_energy_accel_SOC": 0.3284928880470721,
+ "available_kW_model": 152.29497369235227,
+ "speed_reached": 119.96810130361352,
+ "speed_dev_max": 1.3458527540841487,
+ "speed_ok": true,
+ "gen_kWh": 4.9040622222222225,
+ "checks": {
+  "log": true,
+  "end": true,
+  "soc0": true,
+  "balance": true,
+  "request_OR": true,
+  "source_cap": true
+ },
+ "pass": true,
+ "valid": true
+}

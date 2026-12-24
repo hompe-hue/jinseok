@@ -1,0 +1,28 @@
+{
+ "case": "P_120_4_S10W35",
+ "SOC_climb_start": 15.028433611649497,
+ "climb_km_at_accel": 20.02683254892515,
+ "SOC_before_accel": 6.582383248439304,
+ "SOC_after_accel": 6.202442330569173,
+ "gen_start_s_after_climb": 62.400000000000006,
+ "SOC5_min_after_climb": null,
+ "battery_peak_kW": 86.08673500817696,
+ "load_peak_kW": 112.08641913388489,
+ "gen_kW_during_accel": 26.0,
+ "battery_energy_accel_SOC": 0.3799409178701305,
+ "available_kW_model": 152.55976679790226,
+ "speed_reached": 139.91229059773752,
+ "speed_dev_max": 1.5776080238607193,
+ "speed_ok": true,
+ "gen_kWh": 4.038551111111111,
+ "checks": {
+  "log": true,
+  "end": true,
+  "soc0": true,
+  "balance": true,
+  "request_OR": true,
+  "source_cap": true
+ },
+ "pass": true,
+ "valid": true
+}

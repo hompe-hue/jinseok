@@ -5,8 +5,8 @@ R=Path('/home/claude/jinseok');D=R/'research/erev_v8_20261224';(D/'code').mkdir(
 W=Path('/home/claude/work');O=Path('/mnt/user-data/outputs/EREV_V8_20261223')
 CK=R/'checkpoints';old=CK/'EREV_HANDOFF_20261223_BEFORE_V8.md'
 if not old.exists():shutil.copy2(CK/'EREV_HANDOFF_LATEST.md',old)
-for n in('VALIDATION_PROTOCOL.json','MAIN_PROTOCOL.json'):shutil.copy2(O/n,D/n)
-for n in('v7_build.py','v8_read.py','v8_proc.py','decode.py','gh8.py'):shutil.copy2(W/n,D/'code'/n)
+for n in('VALIDATION_PROTOCOL.json','MAIN_PROTOCOL.json','OVERTAKE_PROTOCOL.json'):shutil.copy2(O/n,D/n)
+for n in('v7_build.py','v8_read.py','v8_proc.py','v8_over.py','decode.py','gh8.py'):shutil.copy2(W/n,D/'code'/n)
 m=np.load(W/'map/motor_inverter_v2.npz')
 pd.DataFrame(dict(rpm=np.r_[m['r1'],m['r2']],torque_Nm=np.r_[m['t1'],m['t2']],old_EPA_EDU_loss_kW=np.r_[m['l1'],m['l2']],new_motor_inverter_loss_kW=np.r_[m['n1'],m['n2']])).round(5).to_csv(D/'LOSS_MAP.csv',index=False)
 val=json.load(open(W/'v8val.json')) if (W/'v8val.json').exists() else []
@@ -25,6 +25,9 @@ for p in (W/'fig').glob('fig_*.png'):shutil.copy2(p,D/'figures'/p.name)
 for n in('v8_entry_soc.json','v8_ev_range.json','v8val_066seg.json'):shutil.copy2(W/n,D/'results'/n)
 ES='\n'.join(f"| {r['V']} km/h {r['G']} % | {r['km']} km ({r['minutes']:.0f}분) | {r['S10']} | {r['S10W35']} | {r['S30']} |" for r in es)
 EV='\n'.join(f"| {k} | {v['S10']:.0f} | {v['S30']:.0f} | {v['S50']:.0f} |" for k,v in ev.items())
+OV=[J(f"v8res/{c['case']}.json") for c in json.load(open(O/'OVERTAKE_PROTOCOL.json'))['cases']]
+for r in OV:json.dump(r,open(D/'results'/(r['case']+'.json'),'w'),indent=1)
+OT='\n'.join(f"| {r['case']} | {r['SOC_climb_start']:.1f} | {r['SOC_before_accel']:.1f} | {r['SOC_after_accel']:.1f} | {r['battery_peak_kW']:.0f} | {'도달' if r['speed_ok'] else '미달'} | {'합격' if r['pass'] else '불합격'} |" for r in OV)
 todo=[c['case'] for c in MP['cases'] if c['case'] not in res]
 extra=(W/'handoff8_extra.md').read_text() if (W/'handoff8_extra.md').exists() else ''
 T=f'''# EREV 연구 인계 기록 (최신) · 2026-12-24
@@ -93,6 +96,19 @@ CRUISE M 등판 기록의 SOC 감소 속도로 계산했다. 직접 실행한 �
 {EV}
 
 휠파워 시동은 공식 사이클에서 작동하지 않으므로 SOC 10 % 시동의 전기 주행거리가 그대로다.
+
+### 20 km 등판 후 추월 가속 (주 결과로 쓸 것)
+
+등판 시작 SOC 15 %, 20 km 등판 뒤 같은 경사에서 10초 동안 +20 km/h. 합격 기준은 실행 전에 고정했다: 가속이 끝날 때 SOC 5 % 이상이고 목표 속도 추종.
+
+| 사례 | 등판 시작 SOC | 추월 직전 SOC | 추월 직후 SOC | 배터리 최대 kW | 목표 속도 | 판정 |
+|---|---:|---:|---:|---:|---|---|
+{OT}
+
+- 순간 출력(추월)은 배터리의 최대 출력 문제이고, 연속 출력(등판)은 남은 에너지 문제다. 휠파워 시동은 60초 조건 때문에 추월 자체를 돕지 않는다. 등판 중 SOC를 지켜 그 뒤 추월할 여유를 남긴다.
+- 불합격 사례도 모델에서는 목표 속도에 도달했다. 모델에 저SOC 출력 저하가 없기 때문이다. 불합격은 SOC 하한 기준으로 판정한 것이며, 실제로 속도가 떨어진다는 결과가 아니다.
+- SOC 15 %는 효과가 나타나는 구간에서 고른 조건이다. 진입 SOC가 약 17 % 이상이면 두 방식 모두 20 km를 마치고, 약 13.5 % 이하이면 둘 다 부족하다.
+- 70~80분 유지 시간은 전략의 한계를 비교하는 참고값으로만 쓴다.
 
 ### 해석과 주의
 

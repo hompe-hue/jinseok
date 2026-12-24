@@ -1,0 +1,28 @@
+{
+ "case": "P_100_6_S10",
+ "SOC_climb_start": 15.01877583547771,
+ "climb_km_at_accel": 20.020938902094336,
+ "SOC_before_accel": 4.139355632081601,
+ "SOC_after_accel": 3.808253460725233,
+ "gen_start_s_after_climb": 206.00000000000003,
+ "SOC5_min_after_climb": 10.7585575751332,
+ "battery_peak_kW": 74.93044206031672,
+ "load_peak_kW": 100.93014654697947,
+ "gen_kW_during_accel": 26.0,
+ "battery_energy_accel_SOC": 0.3311021713563682,
+ "available_kW_model": 150.9570570499356,
+ "speed_reached": 119.96810130361352,
+ "speed_dev_max": 1.3458527540841487,
+ "speed_ok": true,
+ "gen_kWh": 3.8679188888888887,
+ "checks": {
+  "log": true,
+  "end": true,
+  "soc0": true,
+  "balance": true,
+  "request_OR": true,
+  "source_cap": true
+ },
+ "pass": false,
+ "valid": true
+}

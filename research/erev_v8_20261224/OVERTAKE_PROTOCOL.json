@@ -1,0 +1,153 @@
+{
+ "frozen": "2026-12-24 10:2x KST, before running",
+ "question": "can the car finish a 20 km climb entered at SOC 15 % and still overtake (+20 km/h in 10 s) on the grade",
+ "pass_rule": "SOC >= 5 % at the end of the acceleration AND speed within 2 mph / 1 s of the target",
+ "note": "the battery model has no low-SOC power fade, so SOC 5 % is the floor; no tuning after results",
+ "fuel": {
+  "g_per_kWh_net_DC": 275.82,
+  "start_g": 0.9,
+  "density_g_per_L": 748.0,
+  "engine_rpm": 3000,
+  "engine_Nm": 98,
+  "mga_rpm": 6000,
+  "mga_Nm": -48.02,
+  "point_net_kW": 25.959,
+  "source": "L3A: Castellano & Cammalleri 2021 Fig.4 (digitised, LHV 43 MJ/kg assumed); MGA/TPIM-A: Yadav Fig.3.14/3.16, 406 V generating quadrant (digitised); starts: about 1.2 mL per warm start of a 1.5 L engine",
+  "limits": "warm steady point, no cold start; ramps use the same specific fuel; applied to the generated energy after each run, not by a CRUISE M engine block"
+ },
+ "loss_map": {
+  "sha256": "6c0b03539f4bfdf94d6e6a6056f8b9702be366a1a7f0f98963095fc0b3dfdc78",
+  "method": "EPA MOTO (GM motor-only map) + inverter map digitised from SAE 2022-01-0678 Fig.5; ABC keeps gear/differential loss",
+  "replaces": "EPA EDU hub-boundary map (gear losses counted twice)"
+ },
+ "cases": [
+  {
+   "case": "P_120_4_S10",
+   "soc0": 16.26,
+   "on": 10,
+   "off": 15,
+   "pth_W": 1000000000.0,
+   "T": 706,
+   "genset_kg": 120.0,
+   "cap_Ah": 167.79,
+   "every": 50,
+   "sha256": "013c1b4465d92b20f568dc0ed985b972c54adc268b534286c043ce8679c8b481",
+   "kind": "climb_overtake",
+   "V": 120,
+   "G": 4,
+   "t_climb_nominal": 86,
+   "t_accel_start": 686.0,
+   "t_accel_end": 696.0,
+   "speed_t": [
+    0,
+    50,
+    686.0,
+    696.0,
+    716.0
+   ],
+   "speed_v": [
+    0,
+    120,
+    120,
+    140,
+    140
+   ]
+  },
+  {
+   "case": "P_120_4_S10W35",
+   "soc0": 16.26,
+   "on": 10,
+   "off": 15,
+   "pth_W": 35000.0,
+   "T": 706,
+   "genset_kg": 120.0,
+   "cap_Ah": 167.79,
+   "every": 50,
+   "sha256": "73fc959d873e800d72be81961fb156b9611187a0f31bde4789db5035d9152dae",
+   "kind": "climb_overtake",
+   "V": 120,
+   "G": 4,
+   "t_climb_nominal": 86,
+   "t_accel_start": 686.0,
+   "t_accel_end": 696.0,
+   "speed_t": [
+    0,
+    50,
+    686.0,
+    696.0,
+    716.0
+   ],
+   "speed_v": [
+    0,
+    120,
+    120,
+    140,
+    140
+   ]
+  },
+  {
+   "case": "P_100_6_S10",
+   "soc0": 15.94,
+   "on": 10,
+   "off": 15,
+   "pth_W": 1000000000.0,
+   "T": 838,
+   "genset_kg": 120.0,
+   "cap_Ah": 167.79,
+   "every": 50,
+   "sha256": "b4f9770ac501dce45117a69916ae0f1a602a927fb7c03c9b05cc9e90c2bc0341",
+   "kind": "climb_overtake",
+   "V": 100,
+   "G": 6,
+   "t_climb_nominal": 98,
+   "t_accel_start": 818.0,
+   "t_accel_end": 828.0,
+   "speed_t": [
+    0,
+    50,
+    818.0,
+    828.0,
+    848.0
+   ],
+   "speed_v": [
+    0,
+    100,
+    100,
+    120,
+    120
+   ]
+  },
+  {
+   "case": "P_100_6_S10W35",
+   "soc0": 15.94,
+   "on": 10,
+   "off": 15,
+   "pth_W": 35000.0,
+   "T": 838,
+   "genset_kg": 120.0,
+   "cap_Ah": 167.79,
+   "every": 50,
+   "sha256": "babf69b29a84801d5282eed172d7b6d90b0ca1e30869d5348b428c5060a612bb",
+   "kind": "climb_overtake",
+   "V": 100,
+   "G": 6,
+   "t_climb_nominal": 98,
+   "t_accel_start": 818.0,
+   "t_accel_end": 828.0,
+   "speed_t": [
+    0,
+    50,
+    818.0,
+    828.0,
+    848.0
+   ],
+   "speed_v": [
+    0,
+    100,
+    100,
+    120,
+    120
+   ]
+  }
+ ]
+}
