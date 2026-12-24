@@ -1,0 +1,15 @@
+{
+ "job": "TR_D_HWFET_SOC",
+ "seq": 4,
+ "source": "D_HWFET_S10W25",
+ "source_sha256": "6cf0c03b87b110ac04ef4631601649d2b8f5c3172522ba5c359aade4fc2ca427",
+ "project_sha256": "b4dc938d56c9d9a82f50fa6efb0494c57378d1a390419658b6ab6bf36982014e",
+ "changed_statements": [
+  "-        if (s1_wheel > 25000.0)",
+  "+        if (s1_wheel > 1000000000.0)",
+  "-        if (s1_wheel < 20000.0)",
+  "+        if (s1_wheel < 999995000.0)"
+ ],
+ "only_request_function_differs": true,
+ "prepared": "2026-12-24 12:16 KST"
+}
