@@ -2,19 +2,19 @@
   "study": "TR_20261224",
   "base_commit": "736460fbc2953fa295739cd55633a797f30b3c05",
   "phase": "RUNNING",
-  "next_seq": 40,
-  "next_job": "TR_P_120_4_W30_T15",
-  "active_job": "TR_P_120_4_W30_T15",
+  "next_seq": 41,
+  "next_job": "TR_D_WLTC_W35_T15",
+  "active_job": null,
   "queue_rows": 64,
   "new_runs_planned_before_confirmation": 61,
-  "new_runs_verified": 36,
+  "new_runs_verified": 37,
   "reuse_rows_verified": 3,
   "selected": null,
   "confirmation": [],
   "last_verified": {
-    "job": "TR_P_100_6_W30_T15",
-    "at": "2026-12-24 16:11 KST"
+    "job": "TR_P_120_4_W30_T15",
+    "at": "2026-12-24 16:14 KST"
   },
   "note": "Plan only. Reconcile local jobs and remote results before any run.",
-  "new_runs_remaining": 25
+  "new_runs_remaining": 24
 }
