@@ -1,0 +1,15 @@
+{
+ "job": "TR_D_WLTC_W40_T60",
+ "seq": 14,
+ "source": "D_WLTC_S10W25",
+ "source_sha256": "d7be8bf354cb7cc6f37712a1a75de009db31a03a39898e3d29d405e5ab1fe806",
+ "project_sha256": "fb3c12d5ab4dfb17a59538ffc3471966860f7c1d6fba0779260fc8da1cccda1c",
+ "changed_statements": [
+  "-        if (s1_wheel > 25000.0)",
+  "+        if (s1_wheel > 40000.0)",
+  "-        if (s1_wheel < 20000.0)",
+  "+        if (s1_wheel < 35000.0)"
+ ],
+ "only_request_function_differs": true,
+ "prepared": "2026-12-24 13:10 KST"
+}
