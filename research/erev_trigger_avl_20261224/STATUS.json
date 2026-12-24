@@ -1,7 +1,7 @@
 {
   "study": "TR_20261224",
   "base_commit": "736460fbc2953fa295739cd55633a797f30b3c05",
-  "phase": "RUNNING",
+  "phase": "CONFIRMATION_FIXED",
   "next_seq": null,
   "next_job": null,
   "active_job": null,
@@ -9,13 +9,25 @@
   "new_runs_planned_before_confirmation": 61,
   "new_runs_verified": 61,
   "reuse_rows_verified": 3,
-  "selected": null,
-  "confirmation": [],
+  "selected": {
+    "kW": 45,
+    "seconds": 90,
+    "fuel_P_sum_g": 2343.1841871333336,
+    "min_end_SOC": 5.142039949082452,
+    "SOC_after_100_6": 5.35587256851883,
+    "SOC_after_120_4": 5.770811321170977,
+    "fixed_at": "2026-12-24 18:56 KST"
+  },
+  "confirmation": [
+    "TR_D_US06_W45_T90",
+    "TR_D_FTP75_W45_T90",
+    "TR_D_HWFET_W45_T90"
+  ],
   "last_verified": {
     "job": "TR_P_120_4_W45_T90",
     "at": "2026-12-24 18:56 KST"
   },
-  "note": "Plan only. Reconcile local jobs and remote results before any run.",
+  "note": "The 64-row grid is finished. Selected combination and the three confirmation cycles were fixed in this file before any confirmation run.",
   "new_runs_remaining": 0,
   "confirmation_runs_remaining": 0
 }
