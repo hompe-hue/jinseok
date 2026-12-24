@@ -78,5 +78,6 @@
  },
  "stage": "GRID",
  "analyzed": "2026-12-24 18:49 KST",
- "project_sha256": "52b0ada125cae8c67c63e0f070099de65dcf23b0a28840126531c5c2850d1b31"
+ "project_sha256": "52b0ada125cae8c67c63e0f070099de65dcf23b0a28840126531c5c2850d1b31",
+ "rerun_note": "The same project was run a second time by mistake at 2026-12-24 18:50 KST (the open step of the next case was rejected and Run was pressed on this one). Identical project and inputs. The six result files used here are byte-identical to the first run, so the values are unchanged. It is not counted as a new run. The first-run files are kept in a separate backup folder on the PC."
 }
