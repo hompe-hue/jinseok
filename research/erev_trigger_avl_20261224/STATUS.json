@@ -1,10 +1,10 @@
 {
   "study": "TR_20261224",
   "base_commit": "736460fbc2953fa295739cd55633a797f30b3c05",
-  "phase": "CONFIRMATION_FIXED",
-  "next_seq": null,
-  "next_job": null,
-  "active_job": null,
+  "phase": "RUNNING",
+  "next_seq": 65,
+  "next_job": "TR_D_US06_W45_T90",
+  "active_job": "TR_D_US06_W45_T90",
   "queue_rows": 64,
   "new_runs_planned_before_confirmation": 61,
   "new_runs_verified": 61,
@@ -29,5 +29,5 @@
   },
   "note": "The 64-row grid is finished. Selected combination and the three confirmation cycles were fixed in this file before any confirmation run.",
   "new_runs_remaining": 0,
-  "confirmation_runs_remaining": 0
+  "confirmation_runs_remaining": 3
 }
