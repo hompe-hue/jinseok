@@ -1,9 +1,8 @@
 """TR job analysis. Reads one finished CRUISE M job (no CSV export, no AVL call) and applies the V8 functions unchanged.
 Needs the V8 code folder, the two V8 protocols and the raw job folder; paths are arguments. Nothing here replaces a CRUISE M run."""
-import sys,json,hashlib,re,argparse
+import sys,json,hashlib,re,html
 from pathlib import Path
 import numpy as np
-FILES=['log/cruise.log','results/summary.xml','results/results.ppd']
 def longest_run(t,w,th):
     best=0.;runs=[];s=None
     for i in range(len(t)):
@@ -37,6 +36,12 @@ def analyze(row,root,work,tmpl=None):
         try:
             _,p,u,_=load[1]('Electric power (Range Extender/Generator)');re_max=float(np.abs(p).max());checks['native_range_extender_off']=re_max<1.
         except FileNotFoundError:re_max=None
+    asix=Path(v8_read.ROOT.format(folder))/'input/model.asix'
+    if asix.is_file():
+        m=[html.unescape(q) for q in re.findall(r'<main_code t="string" v="([^"]*s1_wheel[^"]*)"',asix.read_text(encoding='utf8',errors='replace'))];m=[q for q in m if 'realTime' in q and 'y[9]' in q]
+        n=r'([0-9.]+)\s*\)';got=[float(re.search(r'if\s*\(s1_wheel\s*'+k+r'\s*'+n,m[0])[1]) for k in '><']+[float(q) for q in re.findall(r'if\s*\(realTime\s*-\s*y\[9\][^)]*?>=\s*'+n,m[0])]
+        checks['executed_input_has_H_and_T']=len(m)==1 and got==[H,H-5000.,T,60.]
+    elif not reuse:checks['executed_input_has_H_and_T']=False
     st=float(d.starts.max());gk=float(d.Egen.iloc[-1]/3.6e6);FU=v8_proc.FU
     out=dict(seq=row['seq'],job=job,source=src,new_run=not reuse,route=src.rsplit('_',1)[0],kW=row['kW'],seconds=row['seconds'],end_s=row['end_s'],soc0=row['soc0'],sample_s=dt,
      wheel_latch_first_ON_s=tt(ip),wheel_latch_ON_count=int((np.diff(d.reqP.to_numpy())>.5).sum()),wheel_latch_ON_total_s=float(((d.reqP>.5)*dt).sum()),
