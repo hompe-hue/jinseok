@@ -54,7 +54,8 @@
   "initial_SOC_row": true,
   "end_time_row": true,
   "native_range_extender_off": true,
-  "executed_input_has_H_and_T": true
+  "executed_input_has_H_and_T": true,
+  "executed_model_equals_V8_except_wheel_function": true
  },
  "valid": true,
  "log_warnings_by_kind": {
