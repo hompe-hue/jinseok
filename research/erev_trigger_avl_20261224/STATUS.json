@@ -4,7 +4,7 @@
   "phase": "RUNNING",
   "next_seq": 41,
   "next_job": "TR_D_WLTC_W35_T15",
-  "active_job": null,
+  "active_job": "TR_D_WLTC_W35_T15",
   "queue_rows": 64,
   "new_runs_planned_before_confirmation": 61,
   "new_runs_verified": 37,
