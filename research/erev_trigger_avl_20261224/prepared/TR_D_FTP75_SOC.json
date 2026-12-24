@@ -1,0 +1,15 @@
+{
+ "job": "TR_D_FTP75_SOC",
+ "seq": 3,
+ "source": "D_FTP75_S10W25",
+ "source_sha256": "5bdd6d5b46c2ad257c98f92c9f342d5550dbefdee99d23f688ecfad897ce34a5",
+ "project_sha256": "2654d100c536481a65b08da3144da1c93242fff0d0f5ea6d8a744ebc50c1b716",
+ "changed_statements": [
+  "-        if (s1_wheel > 25000.0)",
+  "+        if (s1_wheel > 1000000000.0)",
+  "-        if (s1_wheel < 20000.0)",
+  "+        if (s1_wheel < 999995000.0)"
+ ],
+ "only_request_function_differs": true,
+ "prepared": "2026-12-24 12:02 KST"
+}

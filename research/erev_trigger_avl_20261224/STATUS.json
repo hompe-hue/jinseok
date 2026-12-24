@@ -4,7 +4,7 @@
   "phase": "RUNNING",
   "next_seq": 3,
   "next_job": "TR_D_FTP75_SOC",
-  "active_job": null,
+  "active_job": "TR_D_FTP75_SOC",
   "queue_rows": 64,
   "new_runs_planned_before_confirmation": 61,
   "new_runs_verified": 2,
