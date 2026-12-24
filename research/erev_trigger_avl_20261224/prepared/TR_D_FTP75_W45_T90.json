@@ -1,0 +1,17 @@
+{
+ "job": "TR_D_FTP75_W45_T90",
+ "seq": 66,
+ "source": "D_FTP75_S10W25",
+ "source_sha256": "5bdd6d5b46c2ad257c98f92c9f342d5550dbefdee99d23f688ecfad897ce34a5",
+ "project_sha256": "abd39928216590a9a25bc2e550cd70f52490938d3618091669f237b89966e9ca",
+ "changed_statements": [
+  "-        if (s1_wheel > 25000.0)",
+  "+        if (s1_wheel > 45000.0)",
+  "-            if (realTime - y[9] + 0.000000001 >= 60.0) { y[8] = 1.0; y[9] = -1.0; }",
+  "+            if (realTime - y[9] + 0.000000001 >= 90.0) { y[8] = 1.0; y[9] = -1.0; }",
+  "-        if (s1_wheel < 20000.0)",
+  "+        if (s1_wheel < 40000.0)"
+ ],
+ "only_request_function_differs": true,
+ "prepared": "2026-12-24 19:09 KST"
+}
