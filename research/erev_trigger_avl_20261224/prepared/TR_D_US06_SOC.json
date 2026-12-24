@@ -1,0 +1,15 @@
+{
+ "job": "TR_D_US06_SOC",
+ "seq": 2,
+ "source": "D_US06_S10W25",
+ "source_sha256": "85c54927e40e2bb484e5c88af246120d504f9635ea8bb5c0c86939d2fe2752b7",
+ "project_sha256": "4b2613989bea25e2bea1d4bf1a63705af3f7c19d5fb86ec65d6ee2653461e8ad",
+ "changed_statements": [
+  "-        if (s1_wheel > 25000.0)",
+  "+        if (s1_wheel > 1000000000.0)",
+  "-        if (s1_wheel < 20000.0)",
+  "+        if (s1_wheel < 999995000.0)"
+ ],
+ "only_request_function_differs": true,
+ "prepared": "2026-12-24 11:49 KST"
+}

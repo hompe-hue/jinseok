@@ -4,7 +4,7 @@
   "phase": "RUNNING",
   "next_seq": 2,
   "next_job": "TR_D_US06_SOC",
-  "active_job": null,
+  "active_job": "TR_D_US06_SOC",
   "queue_rows": 64,
   "new_runs_planned_before_confirmation": 61,
   "new_runs_verified": 1,
