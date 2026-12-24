@@ -1,0 +1,13 @@
+{
+ "job": "TR_D_WLTC_W25_T15",
+ "seq": 35,
+ "source": "D_WLTC_S10W25",
+ "source_sha256": "d7be8bf354cb7cc6f37712a1a75de009db31a03a39898e3d29d405e5ab1fe806",
+ "project_sha256": "8aa74751df0e43e69afa211ffb70663b000f80de931ff049844757666b01e484",
+ "changed_statements": [
+  "-            if (realTime - y[9] + 0.000000001 >= 60.0) { y[8] = 1.0; y[9] = -1.0; }",
+  "+            if (realTime - y[9] + 0.000000001 >= 15.0) { y[8] = 1.0; y[9] = -1.0; }"
+ ],
+ "only_request_function_differs": true,
+ "prepared": "2026-12-24 15:36 KST"
+}
