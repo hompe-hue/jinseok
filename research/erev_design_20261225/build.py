@@ -18,7 +18,7 @@ for c in P['cases']:
         x=x[:m.start(1)]+html.escape(q,quote=False)+x[m.end(1):]
         if c['G']!=c['source_G']:
             enc=lambda g:base64.b64encode(struct.pack('<3d',0.,0.,round(398000*g/100,6))).decode()
-            i=x.index('cruise.props.tasks.environment.Inclination');i0=x.rfind('<str>inclination</str>',0,i);k=x.index('road_slope_selection',i);seg=x[i0:k];x=x[:i0]+one(seg,enc(c['source_G']),enc(c['G']))+x[k:]
+            x=one(x,enc(c['source_G'])+'</numpy_array>',enc(c['G'])+'</numpy_array>')  # altitude at 0, 2000 and 400000 m
         t=dst/(c['job']+'.proj')
         with zipfile.ZipFile(t,'x') as o:
             o.comment=z.comment
