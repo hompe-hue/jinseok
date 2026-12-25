@@ -1,0 +1,103 @@
+{
+ "study": "DS_20261225",
+ "frozen": "2026-12-25 KST, before running",
+ "model": "V8, unchanged vehicle, battery and genset",
+ "questions": [
+  "Does raising the SOC start threshold to 15 % give the same climb margin as the wheel rule (H 35 kW, T 60 s)?",
+  "Does H separate cases when the sustained wheel request lies between 35 and 45 kW?",
+  "Does the energy-balance formula predict cases it has not seen?"
+ ],
+ "criteria": {
+  "formula": "|formula - CRUISE M| of SOC at end of acceleration <= 0.3 %-points in all four",
+  "H": "H 45 kW must not latch and H 35 kW must latch near 62 s after the foot of the climb; report the difference in SOC, energy and fuel. SOC 5 % is a secondary, study-set floor",
+  "SOC15": "report as is. If SOC 15 % ends equal or higher, the thesis must not claim a better climb for the wheel rule; its only remaining benefit is the electric range kept in normal driving (WLTC 381 km at 10 % vs about 361 km at 15 %, interpolated)"
+ },
+ "notes": [
+  "Chosen after the TR grid was seen: T 60 s and H 35 kW replace the pre-fixed 45 kW/90 s because its fuel criterion was invalid. Both are to be reported.",
+  "A run with H 45 kW that never latches is the SOC-only result for that climb, so no separate SOC-only run is made.",
+  "Grade 5.6 % puts the wheel request at 43.2 kW, above the critical load for a 20 km climb entered at SOC 15 % (41.4 kW by the formula) and below 45 kW.",
+  "No retuning and no extra cases after the results."
+ ],
+ "cases": [
+  {
+   "seq": 1,
+   "job": "DS_P_100_6_SOC15",
+   "source": "P_100_6_S10",
+   "source_sha256": "b4f9770ac501dce45117a69916ae0f1a602a927fb7c03c9b05cc9e90c2bc0341",
+   "V": 100,
+   "G": 6.0,
+   "source_G": 6.0,
+   "on": 15.0,
+   "off": 20.0,
+   "H_kW": 0,
+   "T_s": 0,
+   "end_s": 838,
+   "soc0": 15.94,
+   "predicted": {
+    "wheel_kW": 45.23,
+    "gen_start_after_climb_s": 0.8,
+    "SOC_after_accel": 6.45
+   }
+  },
+  {
+   "seq": 2,
+   "job": "DS_P_120_4_SOC15",
+   "source": "P_120_4_S10",
+   "source_sha256": "013c1b4465d92b20f568dc0ed985b972c54adc268b534286c043ce8679c8b481",
+   "V": 120,
+   "G": 4.0,
+   "source_G": 4.0,
+   "on": 15.0,
+   "off": 20.0,
+   "H_kW": 0,
+   "T_s": 0,
+   "end_s": 706,
+   "soc0": 16.26,
+   "predicted": {
+    "wheel_kW": 47.32,
+    "gen_start_after_climb_s": 1.2,
+    "SOC_after_accel": 6.87
+   }
+  },
+  {
+   "seq": 3,
+   "job": "DS_P_100_G56_H35_T60",
+   "source": "P_100_6_S10W35",
+   "source_sha256": "babf69b29a84801d5282eed172d7b6d90b0ca1e30869d5348b428c5060a612bb",
+   "V": 100,
+   "G": 5.6,
+   "source_G": 6.0,
+   "on": 10.0,
+   "off": 15.0,
+   "H_kW": 35,
+   "T_s": 60,
+   "end_s": 838,
+   "soc0": 15.94,
+   "predicted": {
+    "wheel_kW": 43.18,
+    "gen_start_after_climb_s": 62,
+    "SOC_after_accel": 6.43
+   }
+  },
+  {
+   "seq": 4,
+   "job": "DS_P_100_G56_H45_T60",
+   "source": "P_100_6_S10W35",
+   "source_sha256": "babf69b29a84801d5282eed172d7b6d90b0ca1e30869d5348b428c5060a612bb",
+   "V": 100,
+   "G": 5.6,
+   "source_G": 6.0,
+   "on": 10.0,
+   "off": 15.0,
+   "H_kW": 45,
+   "T_s": 60,
+   "end_s": 838,
+   "soc0": 15.94,
+   "predicted": {
+    "wheel_kW": 43.18,
+    "gen_start_after_climb_s": 213.9,
+    "SOC_after_accel": 4.42
+   }
+  }
+ ]
+}
