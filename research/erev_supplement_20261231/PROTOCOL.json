@@ -110,7 +110,11 @@
    },
    "source_sha256": "b4f9770ac501dce45117a69916ae0f1a602a927fb7c03c9b05cc9e90c2bc0341",
    "project_sha256": "7a7e6927ba6eb995af965fcd56103e48b49cb227516e17468dad53581f6124b7",
-   "changed_lines": 2
+   "changed_lines": 2,
+   "predicted_corrected": {
+    "gen_start_s_after_climb": 408.3,
+    "SOC_after_accel": 6.13
+   }
   },
   {
    "seq": 5,
@@ -138,7 +142,11 @@
    },
    "source_sha256": "f0aafeb001c094762555e2d0b74dc0cd974773d16053bc01db995cf85df8f3dc",
    "project_sha256": "fd834faf17fcf5eca703883583423a894cc4e6cd38221c6944788ab75a4e8326",
-   "changed_lines": 2
+   "changed_lines": 2,
+   "predicted_corrected": {
+    "gen_start_s_after_climb": 204.8,
+    "SOC_after_accel": 8.82
+   }
   },
   {
    "seq": 6,
@@ -166,7 +174,11 @@
    },
    "source_sha256": "babf69b29a84801d5282eed172d7b6d90b0ca1e30869d5348b428c5060a612bb",
    "project_sha256": "8edc397e8fb0b37222fd466d0aae3d3a0eb5e0d3459a18d465b6df7a40447b7c",
-   "changed_lines": 2
+   "changed_lines": 2,
+   "predicted_corrected": {
+    "gen_start_s_after_climb": 61.0,
+    "SOC_after_accel": 10.73
+   }
   },
   {
    "seq": 7,
@@ -194,7 +206,11 @@
    },
    "source_sha256": "013c1b4465d92b20f568dc0ed985b972c54adc268b534286c043ce8679c8b481",
    "project_sha256": "f68ec66b0582e75f55ba9158fc352b9dcd38c63b746674cadfc2db07e6fc9e56",
-   "changed_lines": 2
+   "changed_lines": 2,
+   "predicted_corrected": {
+    "gen_start_s_after_climb": 385.1,
+    "SOC_after_accel": 6.85
+   }
   },
   {
    "seq": 8,
@@ -222,7 +238,11 @@
    },
    "source_sha256": "1e9d9b8d4aedc1a146625cb565a1f5bd5bad160587101823113c6f6780f79f52",
    "project_sha256": "fa113e52131927c80879bf635c5ce52b87875ad6c4ea62b5d94ba6decb96d44e",
-   "changed_lines": 2
+   "changed_lines": 2,
+   "predicted_corrected": {
+    "gen_start_s_after_climb": 193.1,
+    "SOC_after_accel": 9.39
+   }
   },
   {
    "seq": 9,
@@ -250,7 +270,11 @@
    },
    "source_sha256": "73fc959d873e800d72be81961fb156b9611187a0f31bde4789db5035d9152dae",
    "project_sha256": "ee7c307171df349f9f91c4253bcbc09f373a38cab3a64fb9c45e9844e8099e15",
-   "changed_lines": 2
+   "changed_lines": 2,
+   "predicted_corrected": {
+    "gen_start_s_after_climb": 61.0,
+    "SOC_after_accel": 11.14
+   }
   },
   {
    "seq": 10,
@@ -275,7 +299,11 @@
    },
    "source_sha256": "b4f9770ac501dce45117a69916ae0f1a602a927fb7c03c9b05cc9e90c2bc0341",
    "project_sha256": "cc4566a3262745973df510e54673498ec97fa7acfcc2a14be0642759ad819e40",
-   "changed_lines": 7
+   "changed_lines": 7,
+   "predicted_corrected": {
+    "start_request_s_after_climb": 238.0,
+    "SOC_at_summit": 6.23
+   }
   },
   {
    "seq": 11,
@@ -300,7 +328,11 @@
    },
    "source_sha256": "f0aafeb001c094762555e2d0b74dc0cd974773d16053bc01db995cf85df8f3dc",
    "project_sha256": "fd8f34cb9d89205a0d6488c3a42eff158b2e1628af340c3b7edc89f811ccd68c",
-   "changed_lines": 7
+   "changed_lines": 7,
+   "predicted_corrected": {
+    "start_request_s_after_climb": 1.0,
+    "SOC_at_summit": 9.37
+   }
   },
   {
    "seq": 12,
@@ -325,7 +357,11 @@
    },
    "source_sha256": "babf69b29a84801d5282eed172d7b6d90b0ca1e30869d5348b428c5060a612bb",
    "project_sha256": "bfb3fa609ecdda6d3154b8561a6dffc4e7a0ec7ca70ad30a5f30a80950bc7a0e",
-   "changed_lines": 7
+   "changed_lines": 7,
+   "predicted_corrected": {
+    "start_request_s_after_climb": 114.0,
+    "SOC_at_summit": 7.87
+   }
   },
   {
    "seq": 13,
@@ -357,7 +393,11 @@
    },
    "source_sha256": "babf69b29a84801d5282eed172d7b6d90b0ca1e30869d5348b428c5060a612bb",
    "project_sha256": "88b9b440d7e4448cd70e74a1e327734ef7370baa110c81aff1f2eac571cc65a4",
-   "changed_lines": 3
+   "changed_lines": 3,
+   "predicted_corrected": {
+    "gen_start_s_after_climb": 61.0,
+    "SOC_after_accel": 4.58
+   }
   },
   {
    "seq": 14,
@@ -398,7 +438,11 @@
    },
    "source_sha256": "babf69b29a84801d5282eed172d7b6d90b0ca1e30869d5348b428c5060a612bb",
    "project_sha256": "6a301448d1ab9b0c9574516bcc099d140a1f72884fcccd51ae1d18accf3e60d3",
-   "changed_lines": 5
+   "changed_lines": 5,
+   "predicted_corrected": {
+    "gen_start_s_after_climb": 61.0,
+    "SOC_after_accel": 3.51
+   }
   },
   {
    "seq": 15,
@@ -431,5 +475,6 @@
    "project_sha256": "1bbfa2f8a72f46c101dd04b8263396e2cf812f265d1ec987b11e4a206ab03eb4",
    "changed_lines": 29
   }
- ]
+ ],
+ "correction_before_running": "2026-12-31: the generator reaches 26 kW 1.8 s after the request (0.5 s delay, 20 kW/s ramp). The predictions first registered (field predicted) used an equivalent delay of 5.5 s and T + 2 s by mistake. predicted_corrected uses 1.15 s and T + 1 s. Project files, cases and criteria are unchanged. Both are compared with the runs."
 }

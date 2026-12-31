@@ -3,6 +3,7 @@ P = Pw/eta + Paux ; e = C*U/1e5 [kWh per SOC point] ; the generator gives Pg aft
 SOC_end = S0 - (P*t_climb - Pg*(t_climb - t_start - t_d))/3600/e - d_acc
 SOC start rule: t_start = (S0 - S_on)*e/P ; wheel rule: t_start = T + 2 s (threshold crossing at the foot of the climb)
 Constants: C = 167.79 Ah, U = 325 V (typical pack voltage at 5-15 % SOC, not fitted), Pg = 26 kW, Paux = 0.4 kW, t_d = 5.5 s (0.5 s delay + half of the 10 s ramp).
+CORRECTION 2026-12-31: t_d = 5.5 s is wrong (the 10 s minimum running time was misread as the ramp). The model needs 0.5 s + 26 kW / 20 kW/s, equivalent delay 1.15 s. This file is kept as registered; the corrected version is ../erev_supplement_20261231/predict.py.
 Pw, eta and d_acc come from one V8 climb per speed, so agreement with those same climbs is not an independent check."""
 C,U,PG,AUX,TD=167.79,325.,26.,.4,5.5;E=C*U/1e5
 REF={100:dict(Pw=45.23,G=6.,eta=45.23/47.83,acc=.33),120:dict(Pw=47.32,G=4.,eta=47.32/50.73,acc=.385)}
