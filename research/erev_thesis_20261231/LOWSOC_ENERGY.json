@@ -1,0 +1,166 @@
+{
+ "test": 61905064,
+ "samples": 102,
+ "SOC_from_to": [
+  80.8,
+  0.8
+ ],
+ "current_A": [
+  1.2,
+  61.7
+ ],
+ "bands": [
+  {
+   "SOC": "80->60",
+   "U_meas": 363.2,
+   "U_model": 369.1,
+   "Ah_per_pct_meas": 1.577,
+   "Ah_per_pct_model": 1.6779,
+   "kWh_per_pct_meas": 0.5729,
+   "kWh_per_pct_model": 0.6193,
+   "diff_pct": 8.1
+  },
+  {
+   "SOC": "60->40",
+   "U_meas": 346.8,
+   "U_model": 355.7,
+   "Ah_per_pct_meas": 1.728,
+   "Ah_per_pct_model": 1.6779,
+   "kWh_per_pct_meas": 0.5994,
+   "kWh_per_pct_model": 0.5969,
+   "diff_pct": -0.4
+  },
+  {
+   "SOC": "40->20",
+   "U_meas": 336.8,
+   "U_model": 344.7,
+   "Ah_per_pct_meas": 1.783,
+   "Ah_per_pct_model": 1.6779,
+   "kWh_per_pct_meas": 0.6005,
+   "kWh_per_pct_model": 0.5784,
+   "diff_pct": -3.7
+  },
+  {
+   "SOC": "20->10",
+   "U_meas": 327.4,
+   "U_model": 334.2,
+   "Ah_per_pct_meas": 1.731,
+   "Ah_per_pct_model": 1.6779,
+   "kWh_per_pct_meas": 0.5667,
+   "kWh_per_pct_model": 0.5607,
+   "diff_pct": -1.1
+  },
+  {
+   "SOC": "15->5",
+   "U_meas": 322.9,
+   "U_model": 329.5,
+   "Ah_per_pct_meas": 1.789,
+   "Ah_per_pct_model": 1.6779,
+   "kWh_per_pct_meas": 0.5776,
+   "kWh_per_pct_model": 0.5529,
+   "diff_pct": -4.3
+  },
+  {
+   "SOC": "5->1",
+   "U_meas": 300.1,
+   "U_model": 321.8,
+   "Ah_per_pct_meas": 1.825,
+   "Ah_per_pct_model": 1.6779,
+   "kWh_per_pct_meas": 0.5475,
+   "kWh_per_pct_model": 0.5399,
+   "diff_pct": -1.4
+  },
+  {
+   "SOC": "80->10",
+   "U_meas": 345.3,
+   "U_model": 353.3,
+   "Ah_per_pct_meas": 1.701,
+   "Ah_per_pct_model": 1.6779,
+   "kWh_per_pct_meas": 0.5875,
+   "kWh_per_pct_model": 0.5928,
+   "diff_pct": 0.9
+  }
+ ],
+ "voltage_error_V_full_data": {
+  "SOC 0-5 %": {
+   "n": 5440,
+   "mean": 23.34,
+   "rmse": 25.74
+  },
+  "SOC 5-10 %": {
+   "n": 6172,
+   "mean": 6.52,
+   "rmse": 6.56
+  },
+  "SOC 10-20 %": {
+   "n": 12400,
+   "mean": 6.56,
+   "rmse": 6.57
+  },
+  "SOC 20-40 %": {
+   "n": 25681,
+   "mean": 7.91,
+   "rmse": 7.94
+  },
+  "SOC 40-60 %": {
+   "n": 25713,
+   "mean": 8.76,
+   "rmse": 8.77
+  },
+  "SOC 60-80 %": {
+   "n": 24952,
+   "mean": 5.76,
+   "rmse": 5.82
+  },
+  "SOC 80-95 %": {
+   "n": 693,
+   "mean": 3.73,
+   "rmse": 3.91
+  },
+  "SOC 5-95 %": {
+   "n": 95611,
+   "mean": 7.28,
+   "rmse": 7.41
+  },
+  "mean SOC 5-20 %": 6.55
+ },
+ "climb_with_measured_energy_per_pct": {
+  "note": "formula, not a simulation: energy per SOC point raised by the 15->5 % ratio; the SOC-based start is then reached later",
+  "A": {
+   "SOC10": [
+    3.82,
+    4.18
+   ],
+   "SOC10_H35T60": [
+    5.72,
+    6.11
+   ],
+   "shift": [
+    0.36,
+    0.4
+   ],
+   "gain": [
+    1.9,
+    1.93
+   ]
+  },
+  "B": {
+   "SOC10": [
+    4.39,
+    4.73
+   ],
+   "SOC10_H35T60": [
+    6.13,
+    6.51
+   ],
+   "shift": [
+    0.35,
+    0.38
+   ],
+   "gain": [
+    1.74,
+    1.78
+   ]
+  }
+ }
+}
