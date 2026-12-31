@@ -15,5 +15,5 @@ for c in('WLTC','US06','FTP75','HWFET'):
     km=json.loads((Path(__file__).resolve().parent.parent/f'erev_v8_20261224/results/D_{c}_S10W25.json').read_text())['km'];e=E/3.6e6/km
     eta=np.array([E/np.trapezoid(U(s)*(U(s)-np.sqrt(U(s)**2-4*R(s)*P))/2/R(s),t) for s in S]);f=eta*U(S)*Q/1e5/e
     def rng(on):x=np.linspace(on,100,4001);return float(np.trapezoid(np.interp(x,S,f),x))
-    out[c]=dict(e_kWh_per_km=round(e,6),eta_b={int(s):round(float(np.interp(s,S,eta)),5) for s in range(10,101,10)},range_km={str(s):round(rng(s),1) for s in(10,13.5,15,18.5,20,23.5,28.5,30,50)})
+    out[c]=dict(e_kWh_per_km=round(e,6),eta_b={int(s):round(float(np.interp(s,S,eta)),5) for s in range(10,101,10)},range_km={str(s):round(rng(s),1) for s in(10,13.5,15,18.5,20,23.5,28.5,30,50)},curve_km={str(s):round(rng(s),2) for s in range(10,51)})
 (Path(__file__).with_name('RANGE.json')).write_text(json.dumps(out,indent=1));print(json.dumps(out,indent=1))

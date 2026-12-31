@@ -1,0 +1,466 @@
+{
+ "load_from_loss_map_kW": {
+  "A: 100 km/h 6.0 %": {
+   "wheel": 45.23,
+   "load": 48.22,
+   "used_in_formula": 48.23
+  },
+  "B: 120 km/h 4.0 %": {
+   "wheel": 47.32,
+   "load": 51.12,
+   "used_in_formula": 51.13
+  },
+  "C: 100 km/h 5.6 %": {
+   "wheel": 43.19,
+   "load": 46.09,
+   "used_in_formula": 46.07
+  },
+  "BEV level 105 km/h (CRUISE M 18.07)": 18.11,
+  "level 100 km/h": {
+   "wheel": 14.59,
+   "load": 16.35,
+   "battery": -9.65
+  },
+  "level 110 km/h": {
+   "wheel": 18.37,
+   "load": 20.58,
+   "battery": -5.42
+  },
+  "level 120 km/h": {
+   "wheel": 22.79,
+   "load": 25.53,
+   "battery": -0.47
+  },
+  "level 131.3 km/h": {
+   "wheel": 28.63,
+   "load": 32.03,
+   "battery": 6.03
+  }
+ },
+ "level_131.3": {
+  "battery_kW": 6.03,
+  "min_per_SOC_point": 5.4,
+  "min_10_to_5": 27.0,
+  "km_10_to_5": 59.0
+ },
+ "level_speed_held_by_generator_kmh": 121.0,
+ "wheel_kW_held_by_generator": {
+  "80": 24.2,
+  "100": 23.9,
+  "120": 23.2
+ },
+ "wheel_radius_0.314_effect_kW": {
+  "A": 0.06,
+  "B": 0.15,
+  "C": 0.06
+ },
+ "start_SOC_enough": {
+  "A": {
+   "12": {
+    "start_SOC": 10.2,
+    "WLTC_km": 379.4,
+    "lost_km": 0.8,
+    "lost_pct": 0.2
+   },
+   "15": {
+    "start_SOC": 11.5,
+    "WLTC_km": 374.4,
+    "lost_km": 5.8,
+    "lost_pct": 1.5
+   },
+   "20": {
+    "start_SOC": 13.5,
+    "WLTC_km": 366.6,
+    "lost_km": 13.5,
+    "lost_pct": 3.6
+   },
+   "25": {
+    "start_SOC": 15.5,
+    "WLTC_km": 358.9,
+    "lost_km": 21.3,
+    "lost_pct": 5.6
+   },
+   "30": {
+    "start_SOC": 17.6,
+    "WLTC_km": 350.6,
+    "lost_km": 29.5,
+    "lost_pct": 7.8
+   },
+   "40": {
+    "start_SOC": 21.6,
+    "WLTC_km": 334.9,
+    "lost_km": 45.2,
+    "lost_pct": 11.9
+   }
+  },
+  "B": {
+   "12": {
+    "start_SOC": 10.0,
+    "WLTC_km": 380.1,
+    "lost_km": 0.0,
+    "lost_pct": 0.0
+   },
+   "15": {
+    "start_SOC": 11.2,
+    "WLTC_km": 375.5,
+    "lost_km": 4.6,
+    "lost_pct": 1.2
+   },
+   "20": {
+    "start_SOC": 13.1,
+    "WLTC_km": 368.2,
+    "lost_km": 11.9,
+    "lost_pct": 3.1
+   },
+   "25": {
+    "start_SOC": 15.0,
+    "WLTC_km": 360.8,
+    "lost_km": 19.3,
+    "lost_pct": 5.1
+   },
+   "30": {
+    "start_SOC": 16.9,
+    "WLTC_km": 353.4,
+    "lost_km": 26.7,
+    "lost_pct": 7.0
+   },
+   "40": {
+    "start_SOC": 20.8,
+    "WLTC_km": 338.1,
+    "lost_km": 42.1,
+    "lost_pct": 11.1
+   }
+  }
+ },
+ "charge_sustaining_10_15": {
+  "A": {
+   "entry_needed_with_wheel": 14.3,
+   "share_of_band": 14.0,
+   "end_SOC_with_wheel_from_10": 1.5,
+   "end_SOC_start13_5_from_13_5": 5.0
+  },
+  "B": {
+   "entry_needed_with_wheel": 13.9,
+   "share_of_band": 22.0,
+   "end_SOC_with_wheel_from_10": 1.92,
+   "end_SOC_start13_5_from_13_5": 5.42
+  }
+ },
+ "longest_climb_km_keeping_5pct": {
+  "A": {
+   "15": {
+    "SOC10": 17.0,
+    "SOC15": 24.0,
+    "SOC10+H35T60": 22.0
+   },
+   "20": {
+    "SOC10": 23.0,
+    "SOC15": 29.0,
+    "SOC10+H35T60": 34.0
+   },
+   "25": {
+    "SOC10": 28.0,
+    "SOC15": 35.0,
+    "SOC10+H35T60": 46.0
+   },
+   "30": {
+    "SOC10": 34.0,
+    "SOC15": 41.0,
+    "SOC10+H35T60": 59.0
+   }
+  },
+  "B": {
+   "15": {
+    "SOC10": 18.0,
+    "SOC15": 25.0,
+    "SOC10+H35T60": 23.0
+   },
+   "20": {
+    "SOC10": 25.0,
+    "SOC15": 31.0,
+    "SOC10+H35T60": 36.0
+   },
+   "25": {
+    "SOC10": 31.0,
+    "SOC15": 38.0,
+    "SOC10+H35T60": 49.0
+   },
+   "30": {
+    "SOC10": 38.0,
+    "SOC15": 44.0,
+    "SOC10+H35T60": 62.0
+   }
+  }
+ },
+ "11km_climb_from_15": {
+  "A": [
+   7.5,
+   9.4,
+   10.2
+  ],
+  "B": [
+   7.8,
+   9.6,
+   10.4
+  ]
+ },
+ "gain_vs_length_A": {
+  "8": 1.9,
+  "10": 1.9,
+  "15": 1.9,
+  "20": 1.9,
+  "25": 1.9
+ },
+ "AZ68_entry15": {
+  "SOC10": {
+   "summit": 6.22,
+   "after_10s_accel": 5.89,
+   "wheel_condition_s": null
+  },
+  "SOC15": {
+   "summit": 9.37,
+   "after_10s_accel": 9.04,
+   "wheel_condition_s": null
+  },
+  "SOC10+H35T60": {
+   "summit": 7.85,
+   "after_10s_accel": 7.52,
+   "wheel_condition_s": 114.0
+  },
+  "rise_m": 914.0,
+  "mean_wheel_kW": 40.0,
+  "condition_A_rise_m": 1198.0,
+  "critical_wheel_kW_18.4km": 43.4
+ },
+ "floor": {
+  "4": {
+   "T_max_s": {
+    "A": 189.0,
+    "B": 222.0
+   },
+   "critical_wheel_kW": {
+    "100": 44.6,
+    "120": 48.7
+   }
+  },
+  "5": {
+   "T_max_s": {
+    "A": 114.0,
+    "B": 146.0
+   },
+   "critical_wheel_kW": {
+    "100": 41.5,
+    "120": 45.0
+   }
+  },
+  "6": {
+   "T_max_s": {
+    "A": 38.0,
+    "B": 71.0
+   },
+   "critical_wheel_kW": {
+    "100": 38.3,
+    "120": 41.2
+   }
+  }
+ },
+ "integrated_model_end_of_climb": {
+  "rows": [
+   {
+    "case": "A",
+    "rule": "SOC10",
+    "integrated": 4.146,
+    "cruise_m_end_of_climb": 4.139,
+    "diff": 0.007
+   },
+   {
+    "case": "A",
+    "rule": "SOC10+H35T60",
+    "integrated": 6.12,
+    "cruise_m_end_of_climb": 6.12,
+    "diff": 0.0
+   },
+   {
+    "case": "A",
+    "rule": "SOC15",
+    "integrated": 6.947,
+    "cruise_m_end_of_climb": 6.938,
+    "diff": 0.009
+   },
+   {
+    "case": "B",
+    "rule": "SOC10",
+    "integrated": 4.763,
+    "cruise_m_end_of_climb": 4.756,
+    "diff": 0.007
+   },
+   {
+    "case": "B",
+    "rule": "SOC10+H35T60",
+    "integrated": 6.581,
+    "cruise_m_end_of_climb": 6.582,
+    "diff": -0.001
+   },
+   {
+    "case": "B",
+    "rule": "SOC15",
+    "integrated": 7.406,
+    "cruise_m_end_of_climb": 7.396,
+    "diff": 0.01
+   },
+   {
+    "case": "C",
+    "rule": "SOC10+H35T60",
+    "integrated": 6.925,
+    "cruise_m_end_of_climb": 6.915,
+    "diff": 0.01
+   },
+   {
+    "case": "C",
+    "rule": "SOC10+H45T60",
+    "integrated": 4.827,
+    "cruise_m_end_of_climb": 4.814,
+    "diff": 0.013
+   }
+  ],
+  "max_abs_diff": 0.013
+ },
+ "integrated_model": {
+  "same_result_entry_SOC": {
+   "A": 16.5,
+   "B": 16.6
+  },
+  "needed_entry_SOC": {
+   "A": {
+    "20": {
+     "SOC10": 17.6,
+     "SOC15": 13.4,
+     "SOC10+H35T60": 14.3
+    },
+    "30": {
+     "SOC10": 26.2,
+     "SOC15": 20.3,
+     "SOC10+H35T60": 18.2
+    },
+    "40": {
+     "SOC10": 34.7,
+     "SOC15": 28.9,
+     "SOC10+H35T60": 22.1
+    }
+   },
+   "B": {
+    "20": {
+     "SOC10": 16.3,
+     "SOC15": 13.0,
+     "SOC10+H35T60": 13.9
+    },
+    "30": {
+     "SOC10": 24.0,
+     "SOC15": 18.7,
+     "SOC10+H35T60": 17.6
+    },
+    "40": {
+     "SOC10": 31.5,
+     "SOC15": 26.4,
+     "SOC10+H35T60": 21.3
+    }
+   }
+  },
+  "formula_needed_entry_SOC": {
+   "A": {
+    "20": {
+     "SOC10": 17.6,
+     "SOC15": 13.5,
+     "SOC10+H35T60": 14.3
+    },
+    "30": {
+     "SOC10": 26.4,
+     "SOC15": 20.6,
+     "SOC10+H35T60": 18.4
+    },
+    "40": {
+     "SOC10": 35.3,
+     "SOC15": 29.4,
+     "SOC10+H35T60": 22.5
+    }
+   },
+   "B": {
+    "20": {
+     "SOC10": 16.3,
+     "SOC15": 13.1,
+     "SOC10+H35T60": 13.9
+    },
+    "30": {
+     "SOC10": 24.1,
+     "SOC15": 18.9,
+     "SOC10+H35T60": 17.7
+    },
+    "40": {
+     "SOC10": 31.9,
+     "SOC15": 26.7,
+     "SOC10+H35T60": 21.6
+    }
+   }
+  },
+  "entry20_A": [
+   6.15,
+   8.92,
+   10.89
+  ],
+  "T_max_s": {
+   "A": 117.0,
+   "B": 146.0
+  },
+  "start_SOC_enough": {
+   "A": {
+    "20": 13.4,
+    "30": 17.4,
+    "40": 21.3
+   },
+   "B": {
+    "20": 13.0,
+    "30": 16.8,
+    "40": 20.5
+   }
+  }
+ },
+ "gain_range": {
+  "A": {
+   "load_mass_generator_battery_length": [
+    1.61,
+    2.06
+   ],
+   "entry_SOC_pm1": [
+    1.36,
+    2.44
+   ]
+  },
+  "B": {
+   "load_mass_generator_battery_length": [
+    1.52,
+    1.92
+   ],
+   "entry_SOC_pm1": [
+    1.24,
+    2.26
+   ]
+  }
+ },
+ "critical_wheel_from_runs_kW": 41.7,
+ "why_gain_exceeds_energy": {
+  "battery_A_without_and_with_generator": [
+   148.0,
+   68.0
+  ],
+  "ohmic_drop_V": [
+   11.5,
+   5.4
+  ],
+  "ohmic_loss_kWh": [
+   0.15,
+   0.095
+  ],
+  "ohmic_loss_saved_as_SOC": 0.1,
+  "gain_integrated": 1.98
+ }
+}
