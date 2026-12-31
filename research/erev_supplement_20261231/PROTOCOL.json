@@ -1,0 +1,435 @@
+{
+ "study": "EREV SU: supplement runs that close gaps found in the thesis review",
+ "frozen": "2026-12-31 KST, before any of these runs",
+ "why": {
+  "A": "35 kW / 60 s had been run directly only on WLTC; the other three cycles were inferred from 25 kW / 60 s and 45 kW / 90 s",
+  "B": "the claim that the order of the two rules reverses above about 16.5 % entry SOC rested on the formula only",
+  "C": "every climb so far had a constant grade; on a real road the wheel power dips below the threshold and restarts the 60 s timer",
+  "D": "no run with heater/air-conditioning load or extra payload",
+  "E": "electric range was calculated from cycle consumption, and the 15 % value was interpolated"
+ },
+ "criteria": {
+  "all": "log without error, end time, initial SOC, DC balance within 0.1 kW, start request = SOC OR wheel, generator <= 26.1 kW, executed inputs differ from the source only as listed, target speed within 2 mph / 1 s",
+  "A": "wheel latch never ON; starts, generated energy and final SOC equal to the SOC-only run",
+  "B": "|formula - CRUISE M| <= 0.3 %p for SOC after acceleration; the order of the three rules is reported whatever it is",
+  "C": "reported, no pass mark: latch time, SOC at the summit (18.4 km), difference between rules, difference from the point model and from the constant-grade formula",
+  "D": "|formula - CRUISE M| <= 0.3 %p; whether SOC 5 % is kept is reported whatever it is",
+  "E": "distance at SOC 30, 15 and 10 %; the earlier calculated ranges are replaced by these values"
+ },
+ "fixed": "vehicle, battery, generator, H = 35 kW, T = 60 s and all earlier results stay as they are; no tuning and no extra cases after seeing these results",
+ "cases": [
+  {
+   "seq": 1,
+   "job": "SU_D_US06_W35_T60",
+   "group": "A",
+   "kind": "cycle",
+   "source": "D_US06_S10W25",
+   "source_on": 10,
+   "on": 10,
+   "source_H_kW": 25,
+   "H_kW": 35,
+   "T_s": 60,
+   "end_s": 5400,
+   "soc0": 10.5,
+   "change": {},
+   "predicted": {
+    "wheel_latch": "never",
+    "same_as": "TR_D_US06_SOC"
+   },
+   "source_sha256": "85c54927e40e2bb484e5c88af246120d504f9635ea8bb5c0c86939d2fe2752b7",
+   "project_sha256": "9ce4d8a97b43b43ca26578813638c54b4988d8f6b9de326e84cddfa47cdbda86",
+   "changed_lines": 4
+  },
+  {
+   "seq": 2,
+   "job": "SU_D_FTP75_W35_T60",
+   "group": "A",
+   "kind": "cycle",
+   "source": "D_FTP75_S10W25",
+   "source_on": 10,
+   "on": 10,
+   "source_H_kW": 25,
+   "H_kW": 35,
+   "T_s": 60,
+   "end_s": 5622,
+   "soc0": 10.5,
+   "change": {},
+   "predicted": {
+    "wheel_latch": "never",
+    "same_as": "TR_D_FTP75_SOC"
+   },
+   "source_sha256": "5bdd6d5b46c2ad257c98f92c9f342d5550dbefdee99d23f688ecfad897ce34a5",
+   "project_sha256": "60605b791ab5921ae256057556ecfe32f73d105de2eba0aa0a70876e2d57e17d",
+   "changed_lines": 4
+  },
+  {
+   "seq": 3,
+   "job": "SU_D_HWFET_W35_T60",
+   "group": "A",
+   "kind": "cycle",
+   "source": "D_HWFET_S10W25",
+   "source_on": 10,
+   "on": 10,
+   "source_H_kW": 25,
+   "H_kW": 35,
+   "T_s": 60,
+   "end_s": 5355,
+   "soc0": 10.5,
+   "change": {},
+   "predicted": {
+    "wheel_latch": "never",
+    "same_as": "TR_D_HWFET_SOC"
+   },
+   "source_sha256": "6cf0c03b87b110ac04ef4631601649d2b8f5c3172522ba5c359aade4fc2ca427",
+   "project_sha256": "900ae860c35eae117b9c15b5e172fc6c7d32050d56a929ca314420ef973219f7",
+   "changed_lines": 4
+  },
+  {
+   "seq": 4,
+   "job": "SU_P_100_6_E20_S10",
+   "group": "B",
+   "kind": "climb",
+   "source": "P_100_6_S10",
+   "source_on": 10,
+   "on": 10,
+   "source_H_kW": 0,
+   "H_kW": 0,
+   "T_s": null,
+   "end_s": 838,
+   "soc0": 20.94,
+   "change": {
+    "soc0": [
+     15.94,
+     20.94
+    ]
+   },
+   "predicted": {
+    "SOC_climb_start": 20.03,
+    "gen_start_s_after_climb": 408.3,
+    "SOC_after_accel": 6.07
+   },
+   "source_sha256": "b4f9770ac501dce45117a69916ae0f1a602a927fb7c03c9b05cc9e90c2bc0341",
+   "project_sha256": "7a7e6927ba6eb995af965fcd56103e48b49cb227516e17468dad53581f6124b7",
+   "changed_lines": 2
+  },
+  {
+   "seq": 5,
+   "job": "SU_P_100_6_E20_S15",
+   "group": "B",
+   "kind": "climb",
+   "source": "DS_P_100_6_SOC15",
+   "source_on": 15,
+   "on": 15,
+   "source_H_kW": 0,
+   "H_kW": 0,
+   "T_s": null,
+   "end_s": 838,
+   "soc0": 20.94,
+   "change": {
+    "soc0": [
+     15.94,
+     20.94
+    ]
+   },
+   "predicted": {
+    "SOC_climb_start": 20.03,
+    "gen_start_s_after_climb": 204.8,
+    "SOC_after_accel": 8.76
+   },
+   "source_sha256": "f0aafeb001c094762555e2d0b74dc0cd974773d16053bc01db995cf85df8f3dc",
+   "project_sha256": "fd834faf17fcf5eca703883583423a894cc4e6cd38221c6944788ab75a4e8326",
+   "changed_lines": 2
+  },
+  {
+   "seq": 6,
+   "job": "SU_P_100_6_E20_W35",
+   "group": "B",
+   "kind": "climb",
+   "source": "P_100_6_S10W35",
+   "source_on": 10,
+   "on": 10,
+   "source_H_kW": 35,
+   "H_kW": 35,
+   "T_s": 60,
+   "end_s": 838,
+   "soc0": 20.94,
+   "change": {
+    "soc0": [
+     15.94,
+     20.94
+    ]
+   },
+   "predicted": {
+    "SOC_climb_start": 20.03,
+    "gen_start_s_after_climb": 62.0,
+    "SOC_after_accel": 10.65
+   },
+   "source_sha256": "babf69b29a84801d5282eed172d7b6d90b0ca1e30869d5348b428c5060a612bb",
+   "project_sha256": "8edc397e8fb0b37222fd466d0aae3d3a0eb5e0d3459a18d465b6df7a40447b7c",
+   "changed_lines": 2
+  },
+  {
+   "seq": 7,
+   "job": "SU_P_120_4_E20_S10",
+   "group": "B",
+   "kind": "climb",
+   "source": "P_120_4_S10",
+   "source_on": 10,
+   "on": 10,
+   "source_H_kW": 0,
+   "H_kW": 0,
+   "T_s": null,
+   "end_s": 706,
+   "soc0": 21.26,
+   "change": {
+    "soc0": [
+     16.26,
+     21.26
+    ]
+   },
+   "predicted": {
+    "SOC_climb_start": 20.03,
+    "gen_start_s_after_climb": 385.1,
+    "SOC_after_accel": 6.79
+   },
+   "source_sha256": "013c1b4465d92b20f568dc0ed985b972c54adc268b534286c043ce8679c8b481",
+   "project_sha256": "f68ec66b0582e75f55ba9158fc352b9dcd38c63b746674cadfc2db07e6fc9e56",
+   "changed_lines": 2
+  },
+  {
+   "seq": 8,
+   "job": "SU_P_120_4_E20_S15",
+   "group": "B",
+   "kind": "climb",
+   "source": "DS_P_120_4_SOC15",
+   "source_on": 15,
+   "on": 15,
+   "source_H_kW": 0,
+   "H_kW": 0,
+   "T_s": null,
+   "end_s": 706,
+   "soc0": 21.26,
+   "change": {
+    "soc0": [
+     16.26,
+     21.26
+    ]
+   },
+   "predicted": {
+    "SOC_climb_start": 20.03,
+    "gen_start_s_after_climb": 193.1,
+    "SOC_after_accel": 9.33
+   },
+   "source_sha256": "1e9d9b8d4aedc1a146625cb565a1f5bd5bad160587101823113c6f6780f79f52",
+   "project_sha256": "fa113e52131927c80879bf635c5ce52b87875ad6c4ea62b5d94ba6decb96d44e",
+   "changed_lines": 2
+  },
+  {
+   "seq": 9,
+   "job": "SU_P_120_4_E20_W35",
+   "group": "B",
+   "kind": "climb",
+   "source": "P_120_4_S10W35",
+   "source_on": 10,
+   "on": 10,
+   "source_H_kW": 35,
+   "H_kW": 35,
+   "T_s": 60,
+   "end_s": 706,
+   "soc0": 21.26,
+   "change": {
+    "soc0": [
+     16.26,
+     21.26
+    ]
+   },
+   "predicted": {
+    "SOC_climb_start": 20.03,
+    "gen_start_s_after_climb": 62.0,
+    "SOC_after_accel": 11.07
+   },
+   "source_sha256": "73fc959d873e800d72be81961fb156b9611187a0f31bde4789db5035d9152dae",
+   "project_sha256": "ee7c307171df349f9f91c4253bcbc09f373a38cab3a64fb9c45e9844e8099e15",
+   "changed_lines": 2
+  },
+  {
+   "seq": 10,
+   "job": "SU_R_AZ68_S10",
+   "group": "C",
+   "kind": "road",
+   "source": "P_100_6_S10",
+   "source_on": 10,
+   "on": 10,
+   "source_H_kW": 0,
+   "H_kW": 0,
+   "T_s": null,
+   "end_s": 838,
+   "soc0": 15.94,
+   "change": {
+    "road": "ROAD_AZ68.csv, 100 km/h constant, no final acceleration"
+   },
+   "predicted": {
+    "SOC_climb_start": 15.02,
+    "start_request_s_after_climb": 238.0,
+    "SOC_at_summit": 6.17
+   },
+   "source_sha256": "b4f9770ac501dce45117a69916ae0f1a602a927fb7c03c9b05cc9e90c2bc0341",
+   "project_sha256": "cc4566a3262745973df510e54673498ec97fa7acfcc2a14be0642759ad819e40",
+   "changed_lines": 7
+  },
+  {
+   "seq": 11,
+   "job": "SU_R_AZ68_S15",
+   "group": "C",
+   "kind": "road",
+   "source": "DS_P_100_6_SOC15",
+   "source_on": 15,
+   "on": 15,
+   "source_H_kW": 0,
+   "H_kW": 0,
+   "T_s": null,
+   "end_s": 838,
+   "soc0": 15.94,
+   "change": {
+    "road": "ROAD_AZ68.csv, 100 km/h constant, no final acceleration"
+   },
+   "predicted": {
+    "SOC_climb_start": 15.02,
+    "start_request_s_after_climb": 1.0,
+    "SOC_at_summit": 9.31
+   },
+   "source_sha256": "f0aafeb001c094762555e2d0b74dc0cd974773d16053bc01db995cf85df8f3dc",
+   "project_sha256": "fd8f34cb9d89205a0d6488c3a42eff158b2e1628af340c3b7edc89f811ccd68c",
+   "changed_lines": 7
+  },
+  {
+   "seq": 12,
+   "job": "SU_R_AZ68_W35",
+   "group": "C",
+   "kind": "road",
+   "source": "P_100_6_S10W35",
+   "source_on": 10,
+   "on": 10,
+   "source_H_kW": 35,
+   "H_kW": 35,
+   "T_s": 60,
+   "end_s": 838,
+   "soc0": 15.94,
+   "change": {
+    "road": "ROAD_AZ68.csv, 100 km/h constant, no final acceleration"
+   },
+   "predicted": {
+    "SOC_climb_start": 15.02,
+    "start_request_s_after_climb": 114.0,
+    "SOC_at_summit": 7.82
+   },
+   "source_sha256": "babf69b29a84801d5282eed172d7b6d90b0ca1e30869d5348b428c5060a612bb",
+   "project_sha256": "bfb3fa609ecdda6d3154b8561a6dffc4e7a0ec7ca70ad30a5f30a80950bc7a0e",
+   "changed_lines": 7
+  },
+  {
+   "seq": 13,
+   "job": "SU_P_100_6_AUX3_W35",
+   "group": "D",
+   "kind": "climb",
+   "source": "P_100_6_S10W35",
+   "source_on": 10,
+   "on": 10,
+   "source_H_kW": 35,
+   "H_kW": 35,
+   "T_s": 60,
+   "end_s": 838,
+   "soc0": 16.09,
+   "change": {
+    "soc0": [
+     15.94,
+     16.09
+    ],
+    "aux_kW": [
+     0.4,
+     3.4
+    ]
+   },
+   "predicted": {
+    "SOC_climb_start": 15.0,
+    "gen_start_s_after_climb": 62.0,
+    "SOC_after_accel": 4.51
+   },
+   "source_sha256": "babf69b29a84801d5282eed172d7b6d90b0ca1e30869d5348b428c5060a612bb",
+   "project_sha256": "88b9b440d7e4448cd70e74a1e327734ef7370baa110c81aff1f2eac571cc65a4",
+   "changed_lines": 3
+  },
+  {
+   "seq": 14,
+   "job": "SU_P_100_6_M300_W35",
+   "group": "D",
+   "kind": "climb",
+   "source": "P_100_6_S10W35",
+   "source_on": 10,
+   "on": 10,
+   "source_H_kW": 35,
+   "H_kW": 35,
+   "T_s": 60,
+   "end_s": 838,
+   "soc0": 16.04,
+   "change": {
+    "soc0": [
+     15.94,
+     16.04
+    ],
+    "payload_kg": [
+     252.6704,
+     552.6704
+    ],
+    "road_load_A_N": [
+     134.954285,
+     156.516261
+    ],
+    "gross_kg": [
+     1877.6704,
+     2177.6704
+    ]
+   },
+   "predicted": {
+    "SOC_climb_start": 15.0,
+    "gen_start_s_after_climb": 62.0,
+    "SOC_after_accel": 3.44,
+    "climb_wheel_kW": 50.72
+   },
+   "source_sha256": "babf69b29a84801d5282eed172d7b6d90b0ca1e30869d5348b428c5060a612bb",
+   "project_sha256": "6a301448d1ab9b0c9574516bcc099d140a1f72884fcccd51ae1d18accf3e60d3",
+   "changed_lines": 5
+  },
+  {
+   "seq": 15,
+   "job": "SU_WLTC_DEPLETION",
+   "group": "E",
+   "kind": "depletion",
+   "source": "D_WLTC_S10W25",
+   "source_on": 10,
+   "on": -1,
+   "source_H_kW": 25,
+   "H_kW": 0,
+   "T_s": null,
+   "end_s": 30600,
+   "soc0": 100.0,
+   "change": {
+    "soc0": [
+     10.5,
+     100.0
+    ],
+    "repeat_WLTC": 17
+   },
+   "predicted": {
+    "range_km_to_SOC_30": 302,
+    "range_km_to_SOC_15": 361,
+    "range_km_to_SOC_10": 381,
+    "note": "earlier values from cycle consumption and open-circuit energy"
+   },
+   "source_sha256": "d7be8bf354cb7cc6f37712a1a75de009db31a03a39898e3d29d405e5ab1fe806",
+   "fmu_sha256": "ccd3e1f14471d353b65a7efb47730fe24b3786c49672bfc46542aa48fcff85f4",
+   "project_sha256": "1bbfa2f8a72f46c101dd04b8263396e2cf812f265d1ec987b11e4a206ab03eb4",
+   "changed_lines": 29
+  }
+ ]
+}
